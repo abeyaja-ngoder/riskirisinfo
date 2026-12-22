@@ -2,610 +2,587 @@
 
 export const MEDICARE_GUIDES = [
   {
-    "id": "medicare-medigap-vs-medicare-advantage",
-    "title": "Medigap vs. Medicare Advantage: a decision framework, with the 2027 numbers",
-    "summary": "The choice you make at 65 is hard to reverse. Compare Original Medicare with Medigap against Medicare Advantage on cost, networks, prior authorization and your right to switch later.",
+    "id": "retirement-contribution-limits-2027",
+    "title": "2027 401(k) and IRA limits: what to change before January",
+    "summary": "The new IRS numbers, what they mean per paycheck and how to prioritize.",
     "category": "medicare",
-    "minutes": 12,
-    "updated": "2026-12-16",
+    "minutes": 8,
+    "updated": "2026-12-22",
     "sections": [
       {
-        "heading": "The decision that is easier to make than to undo",
+        "heading": "The 2027 numbers",
         "blocks": [
           {
             "type": "p",
-            "text": "When you become eligible for Medicare, you choose between two broad paths. Original Medicare (Parts A and B) with an optional Medigap supplement and a separate Part D drug plan, or a Medicare Advantage plan (Part C), which replaces Original Medicare with a private plan that usually includes drug coverage. Both are legitimate choices. The difference is that one choice is much easier to reverse than the other, and that surprises many people."
-          }
-        ],
-        "paragraphs": [
-          "When you become eligible for Medicare, you choose between two broad paths. Original Medicare (Parts A and B) with an optional Medigap supplement and a separate Part D drug plan, or a Medicare Advantage plan (Part C), which replaces Original Medicare with a private plan that usually includes drug coverage. Both are legitimate choices. The difference is that one choice is much easier to reverse than the other, and that surprises many people."
-        ]
-      },
-      {
-        "heading": "How each path works",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Original Medicare covers hospital and medical services nationwide at any provider who accepts Medicare. But it leaves gaps: Part A has a deductible per benefit period, and Part B has an annual deductible and 20% coinsurance with no out-of-pocket cap."
+            "text": "The IRS announced these limits on November 12, 2026."
           },
-          {
-            "type": "p",
-            "text": "A Medigap policy is sold by private insurers and pays some or all of those gaps. Standard plans are labeled by letter and cover the same benefits no matter which company sells them, so you compare mainly on price and the company's reputation. Plan G is among the most popular, covering most cost sharing except the Part B deductible."
-          },
-          {
-            "type": "p",
-            "text": "A Medicare Advantage plan bundles Parts A and B, and usually Part D, under one private plan. You still pay the Part B premium. The plan sets its own copays, uses a network, and may require referrals and prior authorization. By law, it must cap your yearly in-network out-of-pocket costs for Part A and B services, and it often adds extras such as dental or vision allowances."
-          }
-        ],
-        "paragraphs": [
-          "Original Medicare covers hospital and medical services nationwide at any provider who accepts Medicare. But it leaves gaps: Part A has a deductible per benefit period, and Part B has an annual deductible and 20% coinsurance with no out-of-pocket cap.",
-          "A Medigap policy is sold by private insurers and pays some or all of those gaps. Standard plans are labeled by letter and cover the same benefits no matter which company sells them, so you compare mainly on price and the company's reputation. Plan G is among the most popular, covering most cost sharing except the Part B deductible.",
-          "A Medicare Advantage plan bundles Parts A and B, and usually Part D, under one private plan. You still pay the Part B premium. The plan sets its own copays, uses a network, and may require referrals and prior authorization. By law, it must cap your yearly in-network out-of-pocket costs for Part A and B services, and it often adds extras such as dental or vision allowances."
-        ]
-      },
-      {
-        "heading": "2027 numbers that frame the choice",
-        "blocks": [
           {
             "type": "table",
             "head": [
-              "Item",
-              "2027 figure"
+              "Limit",
+              "2026",
+              "2027"
             ],
             "rows": [
               [
-                "Standard Part B premium",
-                "$209.40 a month (higher with higher incomes)"
+                "401(k), 403(b), most 457 plans and TSP employee contributions",
+                "$24,500",
+                "$25,500"
               ],
               [
-                "Part B annual deductible",
-                "$292"
+                "IRA, traditional and Roth combined",
+                "$7,500",
+                "$7,500"
               ],
               [
-                "Out-of-pocket cap in Original Medicare",
-                "None"
-              ],
-              [
-                "Medicare Advantage out-of-pocket maximum (in-network, set by law)",
-                "Up to $9,850, and many plans set it lower"
-              ],
-              [
-                "Part D deductible (maximum)",
-                "$700"
-              ],
-              [
-                "Part D out-of-pocket cap",
-                "$2,400"
+                "IRA catch-up, age 50 and older",
+                "$1,100",
+                "$1,100"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Medigap premiums are separate and vary widely by age, location, and the company's rating method. Medicare Advantage plans often have a $0 premium beyond the Part B premium, but that tells you nothing about what you will pay when you use care."
+            "text": "For most workplace plans, the standard catch-up for people 50 and older rises to $8,500, for a total of $34,000. Special rules apply to some ages and plans, so confirm yours with the plan administrator. Income limits can restrict Roth IRA contributions and traditional IRA deductions."
           }
         ],
         "paragraphs": [
-          "Medigap premiums are separate and vary widely by age, location, and the company's rating method. Medicare Advantage plans often have a $0 premium beyond the Part B premium, but that tells you nothing about what you will pay when you use care."
+          "The IRS announced these limits on November 12, 2026.",
+          "For most workplace plans, the standard catch-up for people 50 and older rises to $8,500, for a total of $34,000. Special rules apply to some ages and plans, so confirm yours with the plan administrator. Income limits can restrict Roth IRA contributions and traditional IRA deductions."
         ]
       },
       {
-        "heading": "The timing rule that matters most: Medigap guaranteed issue",
+        "heading": "What the maximum means per paycheck",
         "blocks": [
           {
             "type": "p",
-            "text": "Your Medigap open enrollment period lasts six months, starting the month you are 65 or older and enrolled in Part B. During this window, an insurer must sell you any Medigap policy it offers, regardless of health conditions, and cannot charge more because of them."
-          },
-          {
-            "type": "p",
-            "text": "After the window, in most states insurers can ask health questions and decline you or charge more. A few states provide extra protections, such as annual or continuous guaranteed issue for some people, so check your state's rules before you assume either way."
-          },
-          {
-            "type": "p",
-            "text": "There are additional guaranteed-issue situations, such as losing certain coverage or having a Medicare Advantage plan you joined at first eligibility. If you try Medicare Advantage when you first become eligible and decide within the first year to leave, you generally have a trial right to move to Original Medicare and buy a Medigap policy without health underwriting."
-          },
-          {
-            "type": "p",
-            "text": "The practical consequence: switching from Medicare Advantage to Original Medicare with Medigap years later can be hard if you have developed health conditions, while switching from Medigap to Medicare Advantage is usually allowed, though you may not be able to return to Medigap."
+            "text": "Reaching $25,500 takes about $981 per paycheck if you are paid 26 times a year, or $2,125 if paid monthly. Most people will contribute less, and that is fine."
           }
         ],
         "paragraphs": [
-          "Your Medigap open enrollment period lasts six months, starting the month you are 65 or older and enrolled in Part B. During this window, an insurer must sell you any Medigap policy it offers, regardless of health conditions, and cannot charge more because of them.",
-          "After the window, in most states insurers can ask health questions and decline you or charge more. A few states provide extra protections, such as annual or continuous guaranteed issue for some people, so check your state's rules before you assume either way.",
-          "There are additional guaranteed-issue situations, such as losing certain coverage or having a Medicare Advantage plan you joined at first eligibility. If you try Medicare Advantage when you first become eligible and decide within the first year to leave, you generally have a trial right to move to Original Medicare and buy a Medigap policy without health underwriting.",
-          "The practical consequence: switching from Medicare Advantage to Original Medicare with Medigap years later can be hard if you have developed health conditions, while switching from Medigap to Medicare Advantage is usually allowed, though you may not be able to return to Medigap."
+          "Reaching $25,500 takes about $981 per paycheck if you are paid 26 times a year, or $2,125 if paid monthly. Most people will contribute less, and that is fine."
         ]
       },
       {
-        "heading": "Comparing the two on what matters",
-        "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Question",
-              "Original Medicare with Medigap",
-              "Medicare Advantage"
-            ],
-            "rows": [
-              [
-                "Choice of doctors",
-                "Any provider who accepts Medicare, nationwide",
-                "Plan network, sometimes out-of-area limits"
-              ],
-              [
-                "Prior authorization",
-                "Rare for most services",
-                "Common for many services"
-              ],
-              [
-                "Premium",
-                "Medigap premium plus Part B plus Part D",
-                "Part B plus a plan premium that is often low"
-              ],
-              [
-                "Cost when you are very sick",
-                "Predictable, usually low",
-                "Capped by the out-of-pocket maximum, which can be high"
-              ],
-              [
-                "Travel and second homes",
-                "Works anywhere in the U.S.",
-                "Depends on plan type, emergencies are covered"
-              ],
-              [
-                "Extras such as dental or vision",
-                "Generally not included",
-                "Often included in limited amounts"
-              ],
-              [
-                "Ability to switch later",
-                "Medigap may require health review",
-                "You can switch plans each year during enrollment periods"
-              ]
-            ]
-          }
-        ],
-        "paragraphs": []
-      },
-      {
-        "heading": "Questions to ask before you pick",
+        "heading": "A sensible order",
         "blocks": [
           {
             "type": "ol",
             "items": [
-              "Which doctors, hospitals and specialists do I use, and are they in the Advantage plan's network for next year?",
-              "What happens if I need a major procedure: what would my share of costs be under each option?",
-              "Do I spend part of the year in another state?",
-              "Can I afford a high-cost year under the Advantage out-of-pocket maximum?",
-              "Which drugs do I take, and does each Part D plan cover them at an acceptable price?",
-              "Am I comfortable with prior authorization and referrals?"
+              "Contribute enough to get the full employer match, if your plan offers one.",
+              "Pay down high-interest debt and keep a starter emergency fund.",
+              "Raise contributions by one percentage point, then review in a few months.",
+              "Consider an IRA if it suits your tax situation or investment choice."
             ]
           }
         ],
         "paragraphs": []
       },
       {
-        "heading": "A cost illustration",
+        "heading": "Year-end checklist",
         "blocks": [
-          {
-            "type": "p",
-            "text": "Imagine a hospital stay and follow-up care that generates large Medicare-approved charges. Under Original Medicare with Plan G, your costs are likely limited to the Part B deductible and your monthly premiums. Under a typical Advantage plan, you might pay daily hospital copays and specialist copays, up to the plan's maximum, which could reach several thousand dollars. In a healthy year the Advantage plan may cost much less. In a bad year, Medigap tends to cost less. Neither is always cheaper, so weigh your likely use and your tolerance for risk."
-          }
-        ],
-        "paragraphs": [
-          "Imagine a hospital stay and follow-up care that generates large Medicare-approved charges. Under Original Medicare with Plan G, your costs are likely limited to the Part B deductible and your monthly premiums. Under a typical Advantage plan, you might pay daily hospital copays and specialist copays, up to the plan's maximum, which could reach several thousand dollars. In a healthy year the Advantage plan may cost much less. In a bad year, Medigap tends to cost less. Neither is always cheaper, so weigh your likely use and your tolerance for risk."
-        ]
-      },
-      {
-        "heading": "Annual changes",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Medicare Advantage plans can change networks, benefits and costs every year. Review your plan's Annual Notice of Change, which arrives in the fall, and compare plans during the annual enrollment period from October 15 to December 7. People in Medicare Advantage also have a window from January 1 to March 31 to switch to another Advantage plan or return to Original Medicare, and to join a standalone Part D plan."
-          }
-        ],
-        "paragraphs": [
-          "Medicare Advantage plans can change networks, benefits and costs every year. Review your plan's Annual Notice of Change, which arrives in the fall, and compare plans during the annual enrollment period from October 15 to December 7. People in Medicare Advantage also have a window from January 1 to March 31 to switch to another Advantage plan or return to Original Medicare, and to join a standalone Part D plan."
-        ]
-      }
-    ],
-    "faq": [
-      {
-        "q": "Can I have both Medigap and Medicare Advantage?",
-        "a": "No. Medigap works only with Original Medicare, and it is illegal to sell you a Medigap policy if you are enrolled in a Medicare Advantage plan."
-      },
-      {
-        "q": "Do I need a separate drug plan with Medigap?",
-        "a": "Yes. Medigap policies sold today do not include drug coverage, so you generally need a standalone Part D plan."
-      },
-      {
-        "q": "Is a $0 premium Advantage plan really free?",
-        "a": "You still pay the Part B premium and any copays and coinsurance. The plan's value depends on how you use care."
-      },
-      {
-        "q": "Will my Medigap premium rise?",
-        "a": "Often yes. Depending on how the policy is priced, premiums can rise with age, with inflation, or with the insurer's claims experience."
-      }
-    ]
-  },
-  {
-    "id": "medicare-part-d-cap-and-payment-plan",
-    "title": "Medicare Part D in 2027: the $2,400 cap, the deductible and the monthly payment option",
-    "summary": "Part D now has a yearly cap on what you pay for covered drugs. See how the deductible, the 25% coinsurance and the cap work together, and when the Medicare Prescription Payment Plan can smooth your costs.",
-    "category": "medicare",
-    "minutes": 10,
-    "updated": "2026-12-16",
-    "sections": [
-      {
-        "heading": "The cap changed what Part D means",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "For many years, Medicare drug coverage had a \"donut hole,\" a stretch of high costs before catastrophic coverage kicked in. That gap has been eliminated and replaced with a hard cap on the amount you pay out of pocket for covered drugs each year. The cap applies to standalone Part D plans and to Medicare Advantage plans with drug coverage, and it rises with program spending."
-          }
-        ],
-        "paragraphs": [
-          "For many years, Medicare drug coverage had a \"donut hole,\" a stretch of high costs before catastrophic coverage kicked in. That gap has been eliminated and replaced with a hard cap on the amount you pay out of pocket for covered drugs each year. The cap applies to standalone Part D plans and to Medicare Advantage plans with drug coverage, and it rises with program spending."
-        ]
-      },
-      {
-        "heading": "How the benefit works in 2027",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "There are three stages, and the structure is the same for every plan, although the details inside the first stage can differ."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Stage",
-              "What you pay in 2027"
-            ],
-            "rows": [
-              [
-                "Deductible",
-                "Up to $700 (plans may have a lower deductible or none)"
-              ],
-              [
-                "Initial coverage",
-                "25% coinsurance on covered drugs, or a plan copay that is equal or better"
-              ],
-              [
-                "After you reach the cap",
-                "$0 for covered Part D drugs for the rest of the year"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "The out-of-pocket cap for 2027 is $2,400, up from $2,100 in 2026. It counts what you pay for covered drugs, including the deductible and coinsurance, plus certain payments on your behalf. It does not count your monthly premium or drugs that your plan does not cover."
-          }
-        ],
-        "paragraphs": [
-          "There are three stages, and the structure is the same for every plan, although the details inside the first stage can differ.",
-          "The out-of-pocket cap for 2027 is $2,400, up from $2,100 in 2026. It counts what you pay for covered drugs, including the deductible and coinsurance, plus certain payments on your behalf. It does not count your monthly premium or drugs that your plan does not cover."
-        ]
-      },
-      {
-        "heading": "A worked example",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Suppose you take a brand-name drug that costs $900 a month, and your plan has the maximum $700 deductible and 25% coinsurance."
-          },
           {
             "type": "ul",
             "items": [
-              "January: you pay the $700 deductible plus 25% of the remaining $200, or $50. Total $750.",
-              "February: 25% of $900, or $225. Running total $975.",
-              "Each month after that: $225.",
-              "You reach $2,400 around the ninth month, and pay nothing for covered drugs after that."
+              "Log in to payroll and confirm your 2027 contribution rate.",
+              "Check whether front-loading contributions would cost you part of the match.",
+              "Update beneficiaries.",
+              "Check fund fees and your investment mix."
             ]
-          },
-          {
-            "type": "p",
-            "text": "Your annual cost is capped at $2,400 no matter how expensive the drug or how many drugs you take. If you take several expensive drugs, you may hit the cap in the first half of the year, and the January to June months will be the costly ones."
           }
         ],
-        "paragraphs": [
-          "Suppose you take a brand-name drug that costs $900 a month, and your plan has the maximum $700 deductible and 25% coinsurance.",
-          "Your annual cost is capped at $2,400 no matter how expensive the drug or how many drugs you take. If you take several expensive drugs, you may hit the cap in the first half of the year, and the January to June months will be the costly ones."
-        ]
+        "paragraphs": []
       },
       {
-        "heading": "The Medicare Prescription Payment Plan",
+        "heading": "Sources",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "IRS news release IR-2026-136: irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Traditional or Roth",
         "blocks": [
           {
             "type": "p",
-            "text": "The cap protects your annual total, but a large share can land in a single month, especially in January when the deductible applies. The Medicare Prescription Payment Plan allows you to spread your out-of-pocket costs across the year in monthly bills instead of paying at the pharmacy counter."
+            "text": "A traditional 401(k) contribution generally lowers taxable income now, and withdrawals are taxed later. A Roth contribution is made with taxed money, and qualified withdrawals are tax free. The 401(k) limit is shared between the two, so splitting your contribution does not double it."
           },
           {
             "type": "p",
-            "text": "How it works: you opt in through your Part D plan, and the pharmacy then charges you nothing at the counter for covered drugs. Your plan pays the pharmacy and sends you a monthly bill. There are no interest charges or fees. Your payments are spread over the remaining months in the year."
+            "text": "The choice depends on your tax rate today compared with the rate you expect later, which nobody knows with certainty. Early in a career with a modest income, Roth may appeal. In a high earning year, a deduction may be worth more. Using both gives you some flexibility."
+          }
+        ],
+        "paragraphs": [
+          "A traditional 401(k) contribution generally lowers taxable income now, and withdrawals are taxed later. A Roth contribution is made with taxed money, and qualified withdrawals are tax free. The 401(k) limit is shared between the two, so splitting your contribution does not double it.",
+          "The choice depends on your tax rate today compared with the rate you expect later, which nobody knows with certainty. Early in a career with a modest income, Roth may appeal. In a high earning year, a deduction may be worth more. Using both gives you some flexibility."
+        ]
+      },
+      {
+        "heading": "Understand your match",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Match formulas differ. Suppose you earn $60,000 and your employer adds 50 cents for each dollar you contribute, up to 6% of pay. Contributing 6%, or $3,600, earns a $1,800 match. Contributing 3% earns only $900."
           },
+          {
+            "type": "p",
+            "text": "Also check the vesting schedule. Your own contributions belong to you, but employer money may vest over several years. This matters if you expect to change jobs."
+          }
+        ],
+        "paragraphs": [
+          "Match formulas differ. Suppose you earn $60,000 and your employer adds 50 cents for each dollar you contribute, up to 6% of pay. Contributing 6%, or $3,600, earns a $1,800 match. Contributing 3% earns only $900.",
+          "Also check the vesting schedule. Your own contributions belong to you, but employer money may vest over several years. This matters if you expect to change jobs."
+        ]
+      },
+      {
+        "heading": "What one extra point costs",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On a $60,000 salary, one percentage point is $600 a year, or about $23 per paycheck with 26 pay periods. With pre-tax contributions, take-home pay usually falls by less than that. A practical method is to raise the rate by one point each time you receive a raise."
+          }
+        ],
+        "paragraphs": [
+          "On a $60,000 salary, one percentage point is $600 a year, or about $23 per paycheck with 26 pay periods. With pre-tax contributions, take-home pay usually falls by less than that. A practical method is to raise the rate by one point each time you receive a raise."
+        ]
+      },
+      {
+        "heading": "Per paycheck targets",
+        "blocks": [
           {
             "type": "table",
             "head": [
-              "Situation",
-              "Is it a good fit?"
+              "Annual goal",
+              "12 paychecks",
+              "24 paychecks",
+              "26 paychecks"
             ],
             "rows": [
               [
-                "One expensive drug that you start in January",
-                "Often yes, since it smooths a large early bill"
+                "$6,000",
+                "$500.00",
+                "$250.00",
+                "$230.77"
               ],
               [
-                "Very low drug costs all year",
-                "Usually no benefit"
+                "$12,000",
+                "$1,000.00",
+                "$500.00",
+                "$461.54"
               ],
               [
-                "Your costs will reach the cap early in the year",
-                "Helpful for cash flow, not for total cost"
-              ],
-              [
-                "You have trouble paying monthly bills on time",
-                "Be careful: missed payments can lead to removal from the program"
+                "$25,500",
+                "$2,125.00",
+                "$1,062.50",
+                "$980.77"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "The payment plan does not reduce what you owe. It only changes when you pay it. If you fail to pay the monthly bill, your plan can remove you from the program after a grace period, and you would still owe the amounts you have not yet paid. You can opt in at any time during the year, and you can opt out."
+            "text": "Payroll systems may only accept whole percentages, so check the first paycheck of January and adjust."
           }
         ],
         "paragraphs": [
-          "The cap protects your annual total, but a large share can land in a single month, especially in January when the deductible applies. The Medicare Prescription Payment Plan allows you to spread your out-of-pocket costs across the year in monthly bills instead of paying at the pharmacy counter.",
-          "How it works: you opt in through your Part D plan, and the pharmacy then charges you nothing at the counter for covered drugs. Your plan pays the pharmacy and sends you a monthly bill. There are no interest charges or fees. Your payments are spread over the remaining months in the year.",
-          "The payment plan does not reduce what you owe. It only changes when you pay it. If you fail to pay the monthly bill, your plan can remove you from the program after a grace period, and you would still owe the amounts you have not yet paid. You can opt in at any time during the year, and you can opt out."
+          "Payroll systems may only accept whole percentages, so check the first paycheck of January and adjust."
         ]
       },
       {
-        "heading": "Extra Help for lower incomes",
+        "heading": "The front-loading trap",
         "blocks": [
           {
             "type": "p",
-            "text": "Medicare offers Extra Help, also called the Low-Income Subsidy, to people with limited income and resources. It reduces or eliminates premiums and deductibles and lowers copays. Check eligibility on the Social Security Administration's website. If you qualify, it is typically worth much more than any plan comparison."
+            "text": "If you reach the annual limit in, say, September, your contributions stop. Some plans calculate the match each pay period, which means no contribution brings no match for the remaining months. Other plans correct this with a year-end true-up. Ask your administrator which applies."
           }
         ],
         "paragraphs": [
-          "Medicare offers Extra Help, also called the Low-Income Subsidy, to people with limited income and resources. It reduces or eliminates premiums and deductibles and lowers copays. Check eligibility on the Social Security Administration's website. If you qualify, it is typically worth much more than any plan comparison."
+          "If you reach the annual limit in, say, September, your contributions stop. Some plans calculate the match each pay period, which means no contribution brings no match for the remaining months. Other plans correct this with a year-end true-up. Ask your administrator which applies."
         ]
       },
       {
-        "heading": "What else is changing around Part D",
+        "heading": "IRA details that catch people out",
         "blocks": [
           {
             "type": "p",
-            "text": "Part D plans have been changing. The temporary program that limited premium increases for standalone drug plans is ending after 2026, and many beneficiaries will see fewer standalone plan options and higher premiums. Medicare also began applying negotiated prices for a first set of drugs in 2026, and a second set takes effect in 2027, which can lower costs for specific medications."
-          },
-          {
-            "type": "p",
-            "text": "Because every plan has its own formulary, a plan that was cheapest last year may no longer cover your drug the same way. Check formulary and pharmacy options each year."
+            "text": "The $7,500 limit covers all your traditional and Roth IRAs together, not each account. You generally need earned income, although a spouse may be able to contribute based on a joint return. Contributions for a tax year can usually be made until the filing deadline of the following year, so label the year correctly. Putting money in is only the first step: confirm that it has been invested as you intended and is not sitting in cash by accident."
           }
         ],
         "paragraphs": [
-          "Part D plans have been changing. The temporary program that limited premium increases for standalone drug plans is ending after 2026, and many beneficiaries will see fewer standalone plan options and higher premiums. Medicare also began applying negotiated prices for a first set of drugs in 2026, and a second set takes effect in 2027, which can lower costs for specific medications.",
-          "Because every plan has its own formulary, a plan that was cheapest last year may no longer cover your drug the same way. Check formulary and pharmacy options each year."
+          "The $7,500 limit covers all your traditional and Roth IRAs together, not each account. You generally need earned income, although a spouse may be able to contribute based on a joint return. Contributions for a tax year can usually be made until the filing deadline of the following year, so label the year correctly. Putting money in is only the first step: confirm that it has been invested as you intended and is not sitting in cash by accident."
         ]
       },
       {
-        "heading": "How to compare plans for 2027",
+        "heading": "If you change jobs",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The employee limit applies to you across employers. If you contribute to two plans in 2027, add them up yourself, because the new employer may not know what you have already deferred. If you go over, contact a plan administrator promptly, since there are deadlines for correcting excess deferrals."
+          }
+        ],
+        "paragraphs": [
+          "The employee limit applies to you across employers. If you contribute to two plans in 2027, add them up yourself, because the new employer may not know what you have already deferred. If you go over, contact a plan administrator promptly, since there are deadlines for correcting excess deferrals."
+        ]
+      },
+      {
+        "heading": "Choosing what to hold",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A contribution limit says nothing about investment quality. Look at the fees and the mix. A target date fund adjusts its mix over time and can be a simple option, though funds with the same year can differ in risk. If you build your own mix, decide how much goes to stocks and bonds based on when you need the money and how much loss you can bear."
+          }
+        ],
+        "paragraphs": [
+          "A contribution limit says nothing about investment quality. Look at the fees and the mix. A target date fund adjusts its mix over time and can be a simple option, though funds with the same year can differ in risk. If you build your own mix, decide how much goes to stocks and bonds based on when you need the money and how much loss you can bear."
+        ]
+      },
+      {
+        "heading": "When maximizing is not the priority",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Retirement saving competes with real needs. If you carry card debt at high rates, have no cash buffer or struggle with essentials, contributing the maximum may force you to borrow. Money in retirement accounts can also be costly to withdraw early. A modest rate you can sustain for years is more useful than an ambitious one you cancel in March."
+          }
+        ],
+        "paragraphs": [
+          "Retirement saving competes with real needs. If you carry card debt at high rates, have no cash buffer or struggle with essentials, contributing the maximum may force you to borrow. Money in retirement accounts can also be costly to withdraw early. A modest rate you can sustain for years is more useful than an ambitious one you cancel in March."
+        ]
+      },
+      {
+        "heading": "A fifteen minute plan for January",
         "blocks": [
           {
             "type": "ol",
             "items": [
-              "Use Medicare's plan finder and enter every drug, dose and pharmacy.",
-              "Compare total estimated annual costs, not just premiums.",
-              "Look at the plan's deductible, and whether your drugs fall in the deductible stage.",
-              "Check whether your pharmacy is \"preferred\" in the plan's network.",
-              "Check prior authorization, step therapy and quantity limits for your drugs.",
-              "Decide whether to opt in to the payment plan if you will have a heavy January."
+              "Write down your current contribution rate and match formula.",
+              "Choose a 2027 rate you can afford.",
+              "Decide on traditional, Roth or both.",
+              "Check the investment selection and fees.",
+              "Confirm the change on your first pay stub.",
+              "Set a reminder to review it in July."
             ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Three situations",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A new worker earns $40,000 and receives the match formula described above. Saving 6%, or $2,400, brings $1,200 from the employer. Reaching $25,500 would take almost 64% of pay, which is not realistic for most people. The match is the sensible first target."
           },
           {
             "type": "p",
-            "text": "The annual enrollment period runs from October 15 to December 7. If you missed it, you may qualify for a special enrollment period, or you may be able to use the Medicare Advantage open enrollment period from January 1 through March 31 if you are in an Advantage plan."
+            "text": "A mid-career household earns more but carries a car loan and irregular child costs. Their best move may be a one or two point increase, combined with sinking funds, so that a school bill does not push them to a credit card or to stop contributing."
+          },
+          {
+            "type": "p",
+            "text": "A worker aged 55 who is behind on savings may look at the catch-up amount. With the $25,500 base and the $8,500 standard catch-up, the total is $34,000, or about $1,308 per paycheck with 26 pay periods. Before committing, they should confirm plan rules, including whether catch-up contributions must be made as Roth at their income level, and check that cash flow can carry the amount."
           }
         ],
         "paragraphs": [
-          "The annual enrollment period runs from October 15 to December 7. If you missed it, you may qualify for a special enrollment period, or you may be able to use the Medicare Advantage open enrollment period from January 1 through March 31 if you are in an Advantage plan."
+          "A new worker earns $40,000 and receives the match formula described above. Saving 6%, or $2,400, brings $1,200 from the employer. Reaching $25,500 would take almost 64% of pay, which is not realistic for most people. The match is the sensible first target.",
+          "A mid-career household earns more but carries a car loan and irregular child costs. Their best move may be a one or two point increase, combined with sinking funds, so that a school bill does not push them to a credit card or to stop contributing.",
+          "A worker aged 55 who is behind on savings may look at the catch-up amount. With the $25,500 base and the $8,500 standard catch-up, the total is $34,000, or about $1,308 per paycheck with 26 pay periods. Before committing, they should confirm plan rules, including whether catch-up contributions must be made as Roth at their income level, and check that cash flow can carry the amount."
+        ]
+      },
+      {
+        "heading": "Do not judge progress by the limit",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The legal maximum is a ceiling, not a benchmark for what you should have saved. A better measure is your own projected spending in retirement, the income you expect from other sources and the years you have left. Use your plan's calculator, then test a lower investment return and an earlier retirement date to see how sensitive the result is. Projections rest on assumptions, so revisit them each year. If the gap looks large, you have several levers: save somewhat more, work somewhat longer, plan to spend less or combine all three. Taking much more investment risk is not a dependable way to close it, because a large loss near retirement leaves little time to recover."
+          }
+        ],
+        "paragraphs": [
+          "The legal maximum is a ceiling, not a benchmark for what you should have saved. A better measure is your own projected spending in retirement, the income you expect from other sources and the years you have left. Use your plan's calculator, then test a lower investment return and an earlier retirement date to see how sensitive the result is. Projections rest on assumptions, so revisit them each year. If the gap looks large, you have several levers: save somewhat more, work somewhat longer, plan to spend less or combine all three. Taking much more investment risk is not a dependable way to close it, because a large loss near retirement leaves little time to recover."
+        ]
+      },
+      {
+        "heading": "Common mistakes to avoid",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The first is assuming that last year's percentage still produces the amount you want after a pay change. A raise, bonus or unpaid leave alters the total, so check the year-to-date figure on a pay stub in the middle of the year and again in autumn."
+          },
+          {
+            "type": "p",
+            "text": "The second is enrolling and never looking at the account. Confirm that each contribution and match has arrived, and keep your contact details current. Keep a note of old workplace plans from earlier jobs so they are not forgotten."
+          },
+          {
+            "type": "p",
+            "text": "The third is treating the account as an emergency fund. Loans and early withdrawals may be available in some plans, but they can carry taxes, penalties or repayment terms, and money taken out stops growing. Leaving a job with an outstanding plan loan can also create a deadline you did not expect. Building even a small cash reserve alongside retirement saving lowers the chance that you will need to touch it."
+          },
+          {
+            "type": "p",
+            "text": "The last is copying a colleague's choice. Two people with the same salary can have different debts, dependents, pensions and timelines, so the right contribution rate can differ widely."
+          }
+        ],
+        "paragraphs": [
+          "The first is assuming that last year's percentage still produces the amount you want after a pay change. A raise, bonus or unpaid leave alters the total, so check the year-to-date figure on a pay stub in the middle of the year and again in autumn.",
+          "The second is enrolling and never looking at the account. Confirm that each contribution and match has arrived, and keep your contact details current. Keep a note of old workplace plans from earlier jobs so they are not forgotten.",
+          "The third is treating the account as an emergency fund. Loans and early withdrawals may be available in some plans, but they can carry taxes, penalties or repayment terms, and money taken out stops growing. Leaving a job with an outstanding plan loan can also create a deadline you did not expect. Building even a small cash reserve alongside retirement saving lowers the chance that you will need to touch it.",
+          "The last is copying a colleague's choice. Two people with the same salary can have different debts, dependents, pensions and timelines, so the right contribution rate can differ widely."
         ]
       }
     ],
     "faq": [
       {
-        "q": "Does the cap include my monthly premium?",
-        "a": "No. Premiums are separate. The cap covers cost sharing for covered drugs."
+        "q": "Does the employer match count toward $25,500?",
+        "a": "No. That figure limits your own deferrals. A separate, higher limit covers combined contributions."
       },
       {
-        "q": "What happens after I reach the cap?",
-        "a": "You pay $0 for covered Part D drugs for the rest of the calendar year, and the cap resets in January."
+        "q": "I live outside the United States. Does this apply?",
+        "a": "No. Check your country's tax authority for local limits."
       },
       {
-        "q": "Is the Prescription Payment Plan a loan?",
-        "a": "It is a way to spread payments. There is no interest, but the total you owe is unchanged."
+        "q": "Can I contribute to both a 401(k) and an IRA?",
+        "a": "Yes, the limits are separate, though deduction and Roth eligibility rules can apply."
       },
       {
-        "q": "Can I switch drug plans mid-year?",
-        "a": "Usually only during specific enrollment periods or with a special enrollment period. Check your options before the plan year starts."
+        "q": "Can I change my contribution rate during the year?",
+        "a": "Many plans allow it, but timing rules differ. Check with your administrator."
       }
     ]
   },
   {
-    "id": "medicare-observation-status-vs-inpatient",
-    "title": "Observation status vs. inpatient admission: the Medicare distinction that can cost you thousands",
-    "summary": "Being \"in the hospital\" does not always mean being admitted. Learn why observation status can block skilled nursing coverage, what notice you are owed, and how to ask the right questions at the bedside.",
+    "id": "social-security-cola-2027",
+    "title": "Social Security's 3.6% raise for 2027: how to budget the real increase",
+    "summary": "What the COLA means, why your deposit may differ and how to plan it.",
     "category": "medicare",
-    "minutes": 9,
-    "updated": "2026-12-09",
+    "minutes": 4,
+    "updated": "2026-12-22",
     "sections": [
       {
-        "heading": "Two patients in the same hospital bed",
+        "heading": "The announcement",
         "blocks": [
           {
             "type": "p",
-            "text": "Imagine two patients in neighboring beds, both with chest pain, both staying three nights. One is an inpatient and the other is under observation. To them the experience is identical. To Medicare it is not, and the difference can decide how much each pays for the stay and whether Medicare will cover rehabilitation afterward."
-          },
-          {
-            "type": "p",
-            "text": "Observation status is an outpatient service. The hospital uses it to decide whether you need to be admitted or can go home. If you stay overnight, or for several nights, in observation, you are technically an outpatient even though you are in a hospital bed."
+            "text": "On October 14, 2026, the Social Security Administration announced a 3.6% cost-of-living adjustment (COLA), starting with January 2027 benefits. The agency said the average retirement benefit would rise by about $75 a month."
           }
         ],
         "paragraphs": [
-          "Imagine two patients in neighboring beds, both with chest pain, both staying three nights. One is an inpatient and the other is under observation. To them the experience is identical. To Medicare it is not, and the difference can decide how much each pays for the stay and whether Medicare will cover rehabilitation afterward.",
-          "Observation status is an outpatient service. The hospital uses it to decide whether you need to be admitted or can go home. If you stay overnight, or for several nights, in observation, you are technically an outpatient even though you are in a hospital bed."
+          "On October 14, 2026, the Social Security Administration announced a 3.6% cost-of-living adjustment (COLA), starting with January 2027 benefits. The agency said the average retirement benefit would rise by about $75 a month."
         ]
       },
       {
-        "heading": "Why it matters financially",
+        "heading": "Estimate your gross increase",
         "blocks": [
-          {
-            "type": "p",
-            "text": "Under Original Medicare, inpatient hospital care is covered by Part A, with a deductible for each benefit period. Observation care is covered by Part B, which means a 20% coinsurance for each service after the Part B deductible, with no cap on that coinsurance in Original Medicare."
-          },
-          {
-            "type": "p",
-            "text": "Prescription drugs are another difference. Hospitals often charge patients in observation for self-administered medications, such as a daily pill, because Part B does not usually cover them. You may get a separate bill, or you may be asked to pay and then submit the claim to your Part D plan for possible reimbursement."
-          }
-        ],
-        "paragraphs": [
-          "Under Original Medicare, inpatient hospital care is covered by Part A, with a deductible for each benefit period. Observation care is covered by Part B, which means a 20% coinsurance for each service after the Part B deductible, with no cap on that coinsurance in Original Medicare.",
-          "Prescription drugs are another difference. Hospitals often charge patients in observation for self-administered medications, such as a daily pill, because Part B does not usually cover them. You may get a separate bill, or you may be asked to pay and then submit the claim to your Part D plan for possible reimbursement."
-        ]
-      },
-      {
-        "heading": "The skilled nursing facility rule",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "The most expensive effect comes after discharge. Original Medicare covers skilled nursing facility care, for example rehabilitation after a fall, only if you first had a qualifying inpatient hospital stay of at least three consecutive days. Days spent in observation do not count toward the three days, and neither does the day of discharge."
-          },
           {
             "type": "table",
             "head": [
-              "Scenario",
-              "Skilled nursing coverage under Original Medicare"
+              "Current monthly benefit",
+              "Approximate 3.6% increase"
             ],
             "rows": [
               [
-                "Three midnights as an inpatient, then a covered SNF stay",
-                "Covered, with cost sharing after day 20"
+                "$1,200",
+                "$43"
               ],
               [
-                "Three nights in observation, then discharge to a nursing facility",
-                "Not covered under this rule, so you may pay the full cost"
+                "$2,000",
+                "$72"
               ],
               [
-                "Two nights as an inpatient",
-                "Not enough days, so the SNF stay is not covered"
+                "$3,000",
+                "$108"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Some Medicare Advantage plans waive the three-day requirement. Check your plan's rules, and confirm in writing before you transfer to a facility."
+            "text": "These are estimates. Your official notice gives the exact figure."
           }
         ],
         "paragraphs": [
-          "The most expensive effect comes after discharge. Original Medicare covers skilled nursing facility care, for example rehabilitation after a fall, only if you first had a qualifying inpatient hospital stay of at least three consecutive days. Days spent in observation do not count toward the three days, and neither does the day of discharge.",
-          "Some Medicare Advantage plans waive the three-day requirement. Check your plan's rules, and confirm in writing before you transfer to a facility."
+          "These are estimates. Your official notice gives the exact figure."
         ]
       },
       {
-        "heading": "The Two-Midnight rule",
+        "heading": "Why the deposit may differ",
         "blocks": [
           {
             "type": "p",
-            "text": "Medicare generally considers inpatient admission appropriate when the doctor expects the patient to need hospital care that crosses two midnights, based on medical need. Shorter stays are usually outpatient unless special circumstances apply. The rule is a guide, not a guarantee, and decisions depend on the physician's judgment and documentation."
+            "text": "Medicare premiums and tax withholding can be taken from your benefit, so the amount reaching your bank may rise by less than 3.6%. Read your notice in your my Social Security account or the mailed letter."
           }
         ],
         "paragraphs": [
-          "Medicare generally considers inpatient admission appropriate when the doctor expects the patient to need hospital care that crosses two midnights, based on medical need. Shorter stays are usually outpatient unless special circumstances apply. The rule is a guide, not a guarantee, and decisions depend on the physician's judgment and documentation."
+          "Medicare premiums and tax withholding can be taken from your benefit, so the amount reaching your bank may rise by less than 3.6%. Read your notice in your my Social Security account or the mailed letter."
         ]
       },
       {
-        "heading": "The notice you are owed",
+        "heading": "Will it match your own inflation?",
         "blocks": [
           {
             "type": "p",
-            "text": "If you receive observation services as an outpatient for more than 24 hours, the hospital must give you a written notice called the Medicare Outpatient Observation Notice (MOON), no later than 36 hours after observation services begin. The notice explains that you are an outpatient, why, and how that may affect your costs, including coverage of skilled nursing care."
-          },
-          {
-            "type": "p",
-            "text": "You must be given the notice before you leave, and you will be asked to sign that you received it. Signing does not waive any rights. Ask the staff to explain it, and take a copy."
+            "text": "The COLA is based on a consumer price index for urban wage earners and clerical workers. Your costs may rise faster or slower, especially if health care, rent or insurance takes a large share of your budget."
           }
         ],
         "paragraphs": [
-          "If you receive observation services as an outpatient for more than 24 hours, the hospital must give you a written notice called the Medicare Outpatient Observation Notice (MOON), no later than 36 hours after observation services begin. The notice explains that you are an outpatient, why, and how that may affect your costs, including coverage of skilled nursing care.",
-          "You must be given the notice before you leave, and you will be asked to sign that you received it. Signing does not waive any rights. Ask the staff to explain it, and take a copy."
+          "The COLA is based on a consumer price index for urban wage earners and clerical workers. Your costs may rise faster or slower, especially if health care, rent or insurance takes a large share of your budget."
         ]
       },
       {
-        "heading": "Questions to ask at the hospital",
+        "heading": "Plan the extra money",
         "blocks": [
           {
             "type": "ol",
             "items": [
-              "Am I admitted as an inpatient, or am I here under observation?",
-              "If I am in observation, what is the reason, and when will a decision be made about admission?",
-              "If I will need rehabilitation or skilled nursing after this, how will observation status affect coverage?",
-              "Who can review whether an inpatient admission order is appropriate?"
+              "Compare your January deposit with December's.",
+              "Check which regular bills are going up.",
+              "Cover those increases first.",
+              "Put any remainder toward high-interest debt or a cash reserve."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Watch for scams",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "You do not need to pay or \"activate\" anything to receive a COLA. Treat calls or messages asking for fees or your Social Security number as suspicious."
+          }
+        ],
+        "paragraphs": [
+          "You do not need to pay or \"activate\" anything to receive a COLA. Treat calls or messages asking for fees or your Social Security number as suspicious."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Social Security Administration press release: ssa.gov/news/en/press/releases/2026-10-14.html"
+            ]
+          }
+        ],
+        "paragraphs": []
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I need to apply for the increase?",
+        "a": "No. It is applied automatically."
+      },
+      {
+        "q": "Does a COLA help people who have not claimed yet?",
+        "a": "Adjustments are reflected in benefits from age 62, even if you claim later. Check your statement for your own estimate."
+      }
+    ]
+  },
+  {
+    "id": "retirement-withdrawal-sequence-risk",
+    "title": "Retiring into a bad market: how the order of returns affects your savings",
+    "summary": "Same average, different result. A worked example and practical ways to build flexibility.",
+    "category": "medicare",
+    "minutes": 4,
+    "updated": "2026-12-22",
+    "sections": [
+      {
+        "heading": "What sequence risk means",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "While you are saving, a market fall lets new contributions buy more. After you retire, withdrawals during a fall sell investments at low prices, leaving less to recover."
+          }
+        ],
+        "paragraphs": [
+          "While you are saving, a market fall lets new contributions buy more. After you retire, withdrawals during a fall sell investments at low prices, leaving less to recover."
+        ]
+      },
+      {
+        "heading": "Same returns, different order",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Both retirees start with $500,000 and withdraw $20,000 at the start of each year."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Order of returns",
+              "After year 1",
+              "After year 2"
+            ],
+            "rows": [
+              [
+                "-20% first, then +25%",
+                "$384,000",
+                "$455,000"
+              ],
+              [
+                "+25% first, then -20%",
+                "$600,000",
+                "$464,000"
+              ]
             ]
           },
           {
             "type": "p",
-            "text": "Write down the name of the person who answers and the time. If you are staying longer than expected, ask whether a case manager or social worker can help."
+            "text": "The two returns are identical, yet the early loss leaves $9,000 less after only two years. Over longer periods with larger withdrawals, the gap can widen considerably."
           }
         ],
         "paragraphs": [
-          "Write down the name of the person who answers and the time. If you are staying longer than expected, ask whether a case manager or social worker can help."
+          "Both retirees start with $500,000 and withdraw $20,000 at the start of each year.",
+          "The two returns are identical, yet the early loss leaves $9,000 less after only two years. Over longer periods with larger withdrawals, the gap can widen considerably."
         ]
       },
       {
-        "heading": "What you can do if you disagree",
+        "heading": "Ways to build flexibility",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Hold some near-term spending in cash or short-term securities.",
+              "Separate essential from optional spending, and trim the optional part after poor years.",
+              "Count guaranteed income, such as Social Security or a pension, before deciding what savings must cover.",
+              "Review the withdrawal amount every year instead of raising it automatically."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "About the 4% rule",
         "blocks": [
           {
             "type": "p",
-            "text": "You generally cannot appeal observation status the way you can appeal a denied claim, because status is a hospital and physician decision. But you can ask your doctor to reconsider the order, ask for a case manager review, and contact the hospital's patient advocate. If the hospital changes your status from inpatient to outpatient before discharge, ask for the written notice and ask how that affects you."
-          },
-          {
-            "type": "p",
-            "text": "After the stay, if you were billed and you believe the status was wrong, you can file a complaint with your state's Quality Improvement Organization, and you can pursue a claim appeal through Medicare. A Medicare counselor from your State Health Insurance Assistance Program can help at no charge."
+            "text": "It is a research-based starting point that used particular assumptions about markets and a retirement of about 30 years. It is not a guarantee. Fees, taxes, early retirement and a long life can call for a different figure."
           }
         ],
         "paragraphs": [
-          "You generally cannot appeal observation status the way you can appeal a denied claim, because status is a hospital and physician decision. But you can ask your doctor to reconsider the order, ask for a case manager review, and contact the hospital's patient advocate. If the hospital changes your status from inpatient to outpatient before discharge, ask for the written notice and ask how that affects you.",
-          "After the stay, if you were billed and you believe the status was wrong, you can file a complaint with your state's Quality Improvement Organization, and you can pursue a claim appeal through Medicare. A Medicare counselor from your State Health Insurance Assistance Program can help at no charge."
+          "It is a research-based starting point that used particular assumptions about markets and a retirement of about 30 years. It is not a guarantee. Fees, taxes, early retirement and a long life can call for a different figure."
         ]
       },
       {
-        "heading": "Planning ahead",
+        "heading": "Required withdrawals",
         "blocks": [
           {
             "type": "p",
-            "text": "If you or a family member is likely to need facility rehabilitation after surgery, ask in advance whether the surgery is expected to be an inpatient procedure, and how Medicare treats it. Some planned surgeries are on a list of procedures that Medicare generally covers only as inpatient. If you have a Medicare Advantage plan, ask the plan whether prior authorization is needed and whether the SNF three-day rule applies."
+            "text": "In the United States, required minimum distributions from many retirement accounts begin at age 73 for people born from 1951 to 1959, and at 75 for those born in 1960 or later. Roth IRAs do not require them for the original owner. Confirm current rules with the IRS or a tax professional."
           }
         ],
         "paragraphs": [
-          "If you or a family member is likely to need facility rehabilitation after surgery, ask in advance whether the surgery is expected to be an inpatient procedure, and how Medicare treats it. Some planned surgeries are on a list of procedures that Medicare generally covers only as inpatient. If you have a Medicare Advantage plan, ask the plan whether prior authorization is needed and whether the SNF three-day rule applies."
+          "In the United States, required minimum distributions from many retirement accounts begin at age 73 for people born from 1951 to 1959, and at 75 for those born in 1960 or later. Roth IRAs do not require them for the original owner. Confirm current rules with the IRS or a tax professional."
         ]
       }
     ],
     "faq": [
       {
-        "q": "Can I ask to be admitted as an inpatient?",
-        "a": "You can raise the question with your doctor. Admission requires a physician's order based on medical need, so the decision is not yours alone."
+        "q": "How much cash should a retiree hold?",
+        "a": "It depends on guaranteed income and comfort with risk. One to two years of the spending gap is a common planning range, not a rule."
       },
       {
-        "q": "Does observation status count toward Part A benefit periods?",
-        "a": "No. Observation is billed to Part B and does not count as inpatient days."
-      },
-      {
-        "q": "What if I already paid for a skilled nursing stay that was not covered?",
-        "a": "Keep your records and talk to your State Health Insurance Assistance Program counselor about appeal options."
-      },
-      {
-        "q": "Do Medicare Advantage plans handle this differently?",
-        "a": "Often they do. Some waive the three-day rule, but all plans can differ, so check your plan's materials."
+        "q": "Should I move everything to cash?",
+        "a": "That removes market swings but raises the risk that inflation and a long retirement drain your savings."
       }
     ]
   }

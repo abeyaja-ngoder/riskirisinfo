@@ -2,683 +2,586 @@
 
 export const BASICS_GUIDES = [
   {
-    "id": "basics-embedded-vs-aggregate-deductible",
-    "title": "Embedded vs. aggregate deductibles: how family health plans really count your costs",
-    "summary": "Two family plans can list the same $6,000 deductible and still cost you thousands of dollars apart. Learn how each design works, with worked examples and the 2026 and 2027 federal limits.",
+    "id": "emergency-fund-guide",
+    "title": "How to build an emergency fund that actually holds up",
+    "summary": "How much to save, where to keep it and how to get there on a tight budget, with a worked example.",
     "category": "basics",
-    "minutes": 11,
-    "updated": "2026-12-16",
+    "minutes": 6,
+    "updated": "2026-12-22",
     "sections": [
       {
-        "heading": "Why one number hides two very different plans",
+        "heading": "What an emergency fund is for",
         "blocks": [
           {
             "type": "p",
-            "text": "When you compare family health plans, the deductible looks like a single figure. It is not. A plan that lists a $6,000 family deductible can behave in two different ways depending on how it counts spending across family members, and the difference can cost you thousands of dollars in a year when one person gets seriously sick."
+            "text": "An emergency fund is cash set aside for costs you cannot schedule: a job loss, a medical bill, an urgent car or roof repair. Its job is not to earn a high return. Its job is to keep one bad month from turning into years of expensive debt."
           },
           {
             "type": "p",
-            "text": "This guide explains the two designs, shows the math side by side, and covers the federal rules that cap what any one person can be made to pay."
+            "text": "A useful test is to ask whether an expense is unexpected, necessary and urgent. A holiday sale fails that test. A broken water heater passes. Predictable costs such as annual insurance premiums belong in a separate sinking fund, where you save a little each month toward a known bill."
           }
         ],
         "paragraphs": [
-          "When you compare family health plans, the deductible looks like a single figure. It is not. A plan that lists a $6,000 family deductible can behave in two different ways depending on how it counts spending across family members, and the difference can cost you thousands of dollars in a year when one person gets seriously sick.",
-          "This guide explains the two designs, shows the math side by side, and covers the federal rules that cap what any one person can be made to pay."
+          "An emergency fund is cash set aside for costs you cannot schedule: a job loss, a medical bill, an urgent car or roof repair. Its job is not to earn a high return. Its job is to keep one bad month from turning into years of expensive debt.",
+          "A useful test is to ask whether an expense is unexpected, necessary and urgent. A holiday sale fails that test. A broken water heater passes. Predictable costs such as annual insurance premiums belong in a separate sinking fund, where you save a little each month toward a known bill."
         ]
       },
       {
-        "heading": "The two designs",
+        "heading": "How much you need",
         "blocks": [
           {
             "type": "p",
-            "text": "An aggregate (also called non-embedded) deductible treats the family as one pool. Nobody gets help paying for non-preventive care until the family has spent the full family deductible combined. If the family deductible is $6,000, one person's $5,000 surgery is still entirely on you, because the pool is not full."
+            "text": "Base the target on essential spending, not income. Add up housing, food, utilities, transport, insurance and minimum debt payments. Then choose how many months to cover."
           },
-          {
-            "type": "p",
-            "text": "An embedded deductible has two layers inside the plan: a smaller individual deductible for each person, and the larger family deductible. Each person's costs count toward their own individual deductible. Once someone reaches it, the plan starts sharing that person's costs even if the family total has not reached the family deductible. The family deductible is met when combined spending reaches it, and then the plan shares costs for everyone."
-          },
-          {
-            "type": "p",
-            "text": "A typical embedded plan reads \"$3,000 individual / $6,000 family.\" A typical aggregate plan reads \"$6,000 family,\" often with the individual figure shown as the same amount. Many marketplace and employer plans use embedded designs, but this varies by insurer and plan, so never assume."
-          }
-        ],
-        "paragraphs": [
-          "An aggregate (also called non-embedded) deductible treats the family as one pool. Nobody gets help paying for non-preventive care until the family has spent the full family deductible combined. If the family deductible is $6,000, one person's $5,000 surgery is still entirely on you, because the pool is not full.",
-          "An embedded deductible has two layers inside the plan: a smaller individual deductible for each person, and the larger family deductible. Each person's costs count toward their own individual deductible. Once someone reaches it, the plan starts sharing that person's costs even if the family total has not reached the family deductible. The family deductible is met when combined spending reaches it, and then the plan shares costs for everyone.",
-          "A typical embedded plan reads \"$3,000 individual / $6,000 family.\" A typical aggregate plan reads \"$6,000 family,\" often with the individual figure shown as the same amount. Many marketplace and employer plans use embedded designs, but this varies by insurer and plan, so never assume."
-        ]
-      },
-      {
-        "heading": "Worked example: one person has a big year",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Take a family of four on a plan with 20% coinsurance after the deductible. One child needs surgery with a plan-approved (allowed) cost of $9,000. Nobody else uses care beyond preventive visits."
-          },
-          {
-            "type": "table",
-            "head": [
-              "What happens",
-              "Embedded ($3,000 individual / $6,000 family)",
-              "Aggregate ($6,000 family)"
-            ],
-            "rows": [
-              [
-                "Child pays toward the deductible",
-                "$3,000",
-                "$6,000"
-              ],
-              [
-                "Allowed cost remaining",
-                "$6,000",
-                "$3,000"
-              ],
-              [
-                "Child pays 20% coinsurance",
-                "$1,200",
-                "$600"
-              ],
-              [
-                "Total you pay",
-                "$4,200",
-                "$6,600"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "The embedded plan saves $2,400, even though both plans advertise a $6,000 family deductible. The result flips only if costs are spread evenly. If all four members spend $1,500 each, both designs reach the family deductible at the same moment and the outcome is identical."
-          },
-          {
-            "type": "note",
-            "text": "Takeaway: embedded designs protect you when one person drives the spending. Aggregate designs cost the same only when spending is spread across the family."
-          }
-        ],
-        "paragraphs": [
-          "Take a family of four on a plan with 20% coinsurance after the deductible. One child needs surgery with a plan-approved (allowed) cost of $9,000. Nobody else uses care beyond preventive visits.",
-          "The embedded plan saves $2,400, even though both plans advertise a $6,000 family deductible. The result flips only if costs are spread evenly. If all four members spend $1,500 each, both designs reach the family deductible at the same moment and the outcome is identical."
-        ]
-      },
-      {
-        "heading": "The out-of-pocket maximum and the federal limit",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "The same logic applies to the out-of-pocket maximum, the yearly cap on what you pay for covered in-network care. Federal law adds an important protection. For non-grandfathered plans, the ACA's self-only out-of-pocket limit applies to each individual within family coverage, so no single person can be required to pay more than the individual cap even if the family cap has not been reached."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Plan year",
-              "Self-only limit",
-              "Family limit"
-            ],
-            "rows": [
-              [
-                "2026",
-                "$10,600",
-                "$21,200"
-              ],
-              [
-                "2027",
-                "$12,000",
-                "$24,000"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "The 2027 self-only increase of $1,400 is the largest annual jump in more than a decade, so re-check your plan's maximum each year."
-          },
-          {
-            "type": "p",
-            "text": "In practice, suppose your 2027 family plan lists a $24,000 family maximum. If one member has a $200,000 hospital stay, that person cannot be required to pay $24,000. Their personal exposure for in-network essential health benefits is capped at $12,000. The family maximum only comes into play when several people have large costs in the same year."
-          },
-          {
-            "type": "p",
-            "text": "This protection covers non-grandfathered plans and in-network essential health benefits. Grandfathered plans and some other arrangements follow different rules, so confirm in your plan documents."
-          }
-        ],
-        "paragraphs": [
-          "The same logic applies to the out-of-pocket maximum, the yearly cap on what you pay for covered in-network care. Federal law adds an important protection. For non-grandfathered plans, the ACA's self-only out-of-pocket limit applies to each individual within family coverage, so no single person can be required to pay more than the individual cap even if the family cap has not been reached.",
-          "The 2027 self-only increase of $1,400 is the largest annual jump in more than a decade, so re-check your plan's maximum each year.",
-          "In practice, suppose your 2027 family plan lists a $24,000 family maximum. If one member has a $200,000 hospital stay, that person cannot be required to pay $24,000. Their personal exposure for in-network essential health benefits is capped at $12,000. The family maximum only comes into play when several people have large costs in the same year.",
-          "This protection covers non-grandfathered plans and in-network essential health benefits. Grandfathered plans and some other arrangements follow different rules, so confirm in your plan documents."
-        ]
-      },
-      {
-        "heading": "The HSA twist",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "If you are considering a high-deductible health plan (HDHP) with a Health Savings Account, IRS rules apply on top of the ACA's. The 2027 thresholds are:"
-          },
-          {
-            "type": "table",
-            "head": [
-              "2027 HDHP rules",
-              "Self-only",
-              "Family"
-            ],
-            "rows": [
-              [
-                "Minimum deductible",
-                "$1,750",
-                "$3,500"
-              ],
-              [
-                "Maximum out-of-pocket",
-                "$8,700",
-                "$17,400"
-              ],
-              [
-                "HSA contribution limit",
-                "$4,500",
-                "$9,000"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Two points trip people up. First, an embedded deductible inside a family HDHP generally cannot be set lower than the family minimum. With a $3,500 family minimum, a member's embedded deductible cannot be $1,750. A family on an HDHP can therefore pay much more before help starts when one person is sick, compared with a traditional embedded plan."
-          },
-          {
-            "type": "p",
-            "text": "Second, the plan must satisfy both sets of limits. The ACA caps what any individual can be made to pay, the IRS caps total exposure for HSA eligibility, and whichever is stricter governs."
-          },
-          {
-            "type": "p",
-            "text": "If a family member has a chronic condition or a planned procedure, an HDHP's tax savings can be outweighed by its deductible structure. Model your worst-case year, not only your expected year."
-          }
-        ],
-        "paragraphs": [
-          "If you are considering a high-deductible health plan (HDHP) with a Health Savings Account, IRS rules apply on top of the ACA's. The 2027 thresholds are:",
-          "Two points trip people up. First, an embedded deductible inside a family HDHP generally cannot be set lower than the family minimum. With a $3,500 family minimum, a member's embedded deductible cannot be $1,750. A family on an HDHP can therefore pay much more before help starts when one person is sick, compared with a traditional embedded plan.",
-          "Second, the plan must satisfy both sets of limits. The ACA caps what any individual can be made to pay, the IRS caps total exposure for HSA eligibility, and whichever is stricter governs.",
-          "If a family member has a chronic condition or a planned procedure, an HDHP's tax savings can be outweighed by its deductible structure. Model your worst-case year, not only your expected year."
-        ]
-      },
-      {
-        "heading": "What does not count toward your deductible or maximum",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Even a well-designed plan can leave you paying more than the limits suggest, because some costs never reach the counters."
-          },
-          {
-            "type": "ul",
-            "items": [
-              "Premiums never count toward the deductible or the out-of-pocket maximum.",
-              "Out-of-network care is often tracked separately, with a higher deductible and sometimes no maximum. Balance bills from out-of-network providers usually do not count either.",
-              "Services your plan does not cover do not count.",
-              "Penalties for skipping required steps, such as a reduction for missing prior authorization, may not count.",
-              "Some plans use \"copay accumulator\" programs so that drug-manufacturer coupons do not count toward your totals. Rules vary by plan and state, so ask your insurer directly if you rely on a specialty drug."
-            ]
-          }
-        ],
-        "paragraphs": [
-          "Even a well-designed plan can leave you paying more than the limits suggest, because some costs never reach the counters."
-        ]
-      },
-      {
-        "heading": "When your family or plan changes",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Adding a newborn or spouse mid-year under the same plan generally brings the new member into the existing family accumulators. Ask whether the new member starts their own individual deductible from zero."
-          },
-          {
-            "type": "p",
-            "text": "Switching plans mid-year resets your deductible and out-of-pocket maximum to zero. Insurers do not normally credit what you paid under the old plan, though some employers negotiate a carryover when they change carriers."
-          },
-          {
-            "type": "p",
-            "text": "In an embedded plan, once one person reaches their individual out-of-pocket maximum, that person's covered in-network care is paid at 100% for the rest of the year while everyone else's accumulators keep running separately."
-          }
-        ],
-        "paragraphs": [
-          "Adding a newborn or spouse mid-year under the same plan generally brings the new member into the existing family accumulators. Ask whether the new member starts their own individual deductible from zero.",
-          "Switching plans mid-year resets your deductible and out-of-pocket maximum to zero. Insurers do not normally credit what you paid under the old plan, though some employers negotiate a carryover when they change carriers.",
-          "In an embedded plan, once one person reaches their individual out-of-pocket maximum, that person's covered in-network care is paid at 100% for the rest of the year while everyone else's accumulators keep running separately."
-        ]
-      },
-      {
-        "heading": "How to find out which design your plan uses",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "The Summary of Benefits and Coverage lists \"Individual / Family\" deductibles but does not always say whether the plan is embedded. To be sure, read the certificate or evidence of coverage and search for \"embedded,\" \"non-embedded,\" \"aggregate,\" or \"individual deductible within a family.\""
-          },
-          {
-            "type": "p",
-            "text": "Then call member services and ask three questions. Does one person's spending stop at the individual deductible within a family plan? Is the individual out-of-pocket limit embedded within the family limit? Do manufacturer coupons count toward my deductible? Get the answer in writing, or note the representative's name, the date and a reference number."
-          }
-        ],
-        "paragraphs": [
-          "The Summary of Benefits and Coverage lists \"Individual / Family\" deductibles but does not always say whether the plan is embedded. To be sure, read the certificate or evidence of coverage and search for \"embedded,\" \"non-embedded,\" \"aggregate,\" or \"individual deductible within a family.\"",
-          "Then call member services and ask three questions. Does one person's spending stop at the individual deductible within a family plan? Is the individual out-of-pocket limit embedded within the family limit? Do manufacturer coupons count toward my deductible? Get the answer in writing, or note the representative's name, the date and a reference number."
-        ]
-      },
-      {
-        "heading": "A simple decision framework",
-        "blocks": [
           {
             "type": "table",
             "head": [
               "Your situation",
-              "What to prioritize"
+              "Months to cover"
             ],
             "rows": [
               [
-                "One member has a chronic condition or planned surgery",
-                "An embedded plan with a low individual deductible and a low individual out-of-pocket maximum"
+                "Stable job, two earners, no dependents",
+                "3"
               ],
               [
-                "Everyone is generally healthy",
-                "Premium and preventive coverage matter most; deductible design matters less"
+                "One earner or dependents",
+                "6"
               ],
               [
-                "Several people expected to use care heavily",
-                "Compare the family out-of-pocket maximum, since the family cap will come into play"
-              ],
-              [
-                "Considering an HDHP and HSA",
-                "Model your worst-case year and check how far the individual deductible sits below the family one"
+                "Freelance, commission or seasonal income",
+                "9 to 12"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Compare plans by adding annual premiums to your realistic out-of-pocket costs in both a typical year and a worst-case year, then choose the plan you can afford to live with in both."
+            "text": "If essentials cost $3,000 a month and you choose six months, the target is $18,000. That number can feel discouraging, so split it into stages: $1,000 first, then one month of expenses, then the full amount."
           }
         ],
         "paragraphs": [
-          "Compare plans by adding annual premiums to your realistic out-of-pocket costs in both a typical year and a worst-case year, then choose the plan you can afford to live with in both."
+          "Base the target on essential spending, not income. Add up housing, food, utilities, transport, insurance and minimum debt payments. Then choose how many months to cover.",
+          "If essentials cost $3,000 a month and you choose six months, the target is $18,000. That number can feel discouraging, so split it into stages: $1,000 first, then one month of expenses, then the full amount."
+        ]
+      },
+      {
+        "heading": "A realistic savings plan",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "At $500 a month, the first $1,000 takes two months and $18,000 takes three years, before any interest. To move faster:"
+          },
+          {
+            "type": "ol",
+            "items": [
+              "Set an automatic transfer for the day after payday, so saving happens before spending.",
+              "Send part of every windfall, such as a tax refund or bonus, straight to the fund.",
+              "Cancel or renegotiate one recurring bill and redirect the difference.",
+              "Review the transfer every time your income rises."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "If you also carry high-interest debt, build a small starter fund first, then attack the debt, then finish the fund. Without that cushion, the next surprise simply goes back on the card."
+          }
+        ],
+        "paragraphs": [
+          "At $500 a month, the first $1,000 takes two months and $18,000 takes three years, before any interest. To move faster:",
+          "If you also carry high-interest debt, build a small starter fund first, then attack the debt, then finish the fund. Without that cushion, the next surprise simply goes back on the card."
+        ]
+      },
+      {
+        "heading": "Where to keep the money",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "You need safety and quick access. A separate savings account with deposit insurance usually fits; check the coverage limit and confirm the bank is insured. Money market deposit accounts can work too. Avoid stocks and crypto for this money, because prices can fall exactly when you lose your job. Be careful with term deposits that charge a penalty for early withdrawal."
+          }
+        ],
+        "paragraphs": [
+          "You need safety and quick access. A separate savings account with deposit insurance usually fits; check the coverage limit and confirm the bank is insured. Money market deposit accounts can work too. Avoid stocks and crypto for this money, because prices can fall exactly when you lose your job. Be careful with term deposits that charge a penalty for early withdrawal."
+        ]
+      },
+      {
+        "heading": "Using it and refilling it",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Spending the fund on a real emergency is success, not failure. Afterward, pause extra investing if needed, restart the automatic transfer and set a date to be back at your target. Revisit the target once a year and after major changes such as a move, a new child or a career switch."
+          }
+        ],
+        "paragraphs": [
+          "Spending the fund on a real emergency is success, not failure. Afterward, pause extra investing if needed, restart the automatic transfer and set a date to be back at your target. Revisit the target once a year and after major changes such as a move, a new child or a career switch."
         ]
       }
     ],
     "faq": [
       {
-        "q": "Is an embedded deductible always better?",
-        "a": "For a family where one person might have high costs, usually yes. It only changes the outcome when spending is uneven. If your family rarely uses care, the premium difference may matter more than the deductible design."
+        "q": "Can a credit card replace an emergency fund?",
+        "a": "No. A limit can be reduced by the lender, and a balance you cannot repay quickly becomes costly."
       },
       {
-        "q": "Does a family deductible mean every person must meet it?",
-        "a": "No. The family deductible is a shared target. In an embedded plan, individual members can trigger coverage earlier by reaching their own smaller deductible. In an aggregate plan, combined family spending must reach the full amount."
-      },
-      {
-        "q": "Do copays count toward the deductible?",
-        "a": "It depends on the plan. Many copays count toward the out-of-pocket maximum but not the deductible, and some services carry a copay before the deductible applies. Check the plan documents for each service type."
-      },
-      {
-        "q": "Can my plan's out-of-pocket maximum be higher than the federal limit?",
-        "a": "Non-grandfathered plans cannot set an in-network maximum for essential health benefits above the annual federal limit: $12,000 for an individual and $24,000 for a family in 2027. Plans may set lower figures."
+        "q": "Should I stop retirement contributions while saving?",
+        "a": "If your employer matches contributions, many people keep contributing enough to get the match while building the fund."
       }
     ]
   },
   {
-    "id": "basics-evidence-of-coverage-clauses",
-    "title": "The seven clauses in your health plan contract that decide most disputes",
-    "summary": "Marketing summaries are not the contract. Learn which documents control, and which seven clauses in your Evidence of Coverage or plan document usually decide whether a claim is paid.",
+    "id": "budget-50-30-20",
+    "title": "The 50/30/20 budget: how to use it and when to change it",
+    "summary": "Split take-home pay into needs, wants and savings, with a worked example and fixes for tight months.",
     "category": "basics",
-    "minutes": 10,
-    "updated": "2026-12-15",
+    "minutes": 4,
+    "updated": "2026-12-22",
     "sections": [
       {
-        "heading": "The summary is not the contract",
+        "heading": "The basic split",
         "blocks": [
           {
             "type": "p",
-            "text": "Most people read the one-page summary of their health plan and never open the document that actually governs a dispute. When a claim is denied, the insurer does not argue from the summary. It argues from the contract: the Evidence of Coverage (EOC) or Certificate of Coverage for an individual or fully insured plan, or the Summary Plan Description (SPD) and underlying plan document for most employer plans."
-          },
-          {
-            "type": "p",
-            "text": "Knowing where the deciding language lives, and reading five or six specific clauses before you need them, is one of the cheapest ways to protect yourself. This guide covers which documents control and which clauses matter most."
-          }
-        ],
-        "paragraphs": [
-          "Most people read the one-page summary of their health plan and never open the document that actually governs a dispute. When a claim is denied, the insurer does not argue from the summary. It argues from the contract: the Evidence of Coverage (EOC) or Certificate of Coverage for an individual or fully insured plan, or the Summary Plan Description (SPD) and underlying plan document for most employer plans.",
-          "Knowing where the deciding language lives, and reading five or six specific clauses before you need them, is one of the cheapest ways to protect yourself. This guide covers which documents control and which clauses matter most."
-        ]
-      },
-      {
-        "heading": "Which document controls",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "The Summary of Benefits and Coverage (SBC) is a standardized, short comparison tool. It is useful for shopping, but it is a summary and says so. The EOC or plan document is the contract. If the two ever differ on a coverage question, the contract language is what an appeals reviewer or a court looks at."
+            "text": "The 50/30/20 rule divides take-home pay into three groups: about 50% for needs, 30% for wants and 20% for saving and extra debt payments. It is a starting point, not a law. Its strength is that you track three totals instead of dozens of categories."
           },
           {
             "type": "table",
             "head": [
-              "Document",
-              "Who gets it",
-              "What it is for"
+              "Group",
+              "What belongs there",
+              "On $4,000 a month"
             ],
             "rows": [
               [
-                "Summary of Benefits and Coverage",
-                "Everyone, before enrolling",
-                "Comparing plans on a standard form"
+                "Needs",
+                "Housing, groceries, utilities, transport, insurance, minimum debt payments",
+                "$2,000"
               ],
               [
-                "Evidence or Certificate of Coverage",
-                "Individual and fully insured group plans",
-                "The detailed contract terms"
+                "Wants",
+                "Dining out, hobbies, streaming, travel",
+                "$1,200"
               ],
               [
-                "Summary Plan Description and plan document",
-                "Participants in most employer plans",
-                "Describes and governs an employer-sponsored plan"
-              ],
-              [
-                "Clinical or medical policy bulletins",
-                "Available on the insurer's site",
-                "How the insurer applies \"medical necessity\" to specific services"
+                "Saving",
+                "Emergency fund, investments, extra debt payments",
+                "$800"
               ]
             ]
-          },
-          {
-            "type": "p",
-            "text": "If you are in an employer plan covered by ERISA, you can request the plan documents in writing from the plan administrator. Administrators generally must provide them within 30 days, and a court can impose daily penalties when they do not. For other plans, ask the insurer for the full EOC and keep a copy for the plan year."
           }
         ],
         "paragraphs": [
-          "The Summary of Benefits and Coverage (SBC) is a standardized, short comparison tool. It is useful for shopping, but it is a summary and says so. The EOC or plan document is the contract. If the two ever differ on a coverage question, the contract language is what an appeals reviewer or a court looks at.",
-          "If you are in an employer plan covered by ERISA, you can request the plan documents in writing from the plan administrator. Administrators generally must provide them within 30 days, and a court can impose daily penalties when they do not. For other plans, ask the insurer for the full EOC and keep a copy for the plan year."
+          "The 50/30/20 rule divides take-home pay into three groups: about 50% for needs, 30% for wants and 20% for saving and extra debt payments. It is a starting point, not a law. Its strength is that you track three totals instead of dozens of categories."
         ]
       },
       {
-        "heading": "Clause 1: the definition of medical necessity",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Nearly every denial of a clinical service rests on this definition. Look for who decides, what standard applies, and what evidence counts. Some plans define necessary care by reference to generally accepted standards of medical practice. Others add cost-effectiveness or require that care be the \"least costly alternative.\" Those added words change what you can argue, so note them."
-          }
-        ],
-        "paragraphs": [
-          "Nearly every denial of a clinical service rests on this definition. Look for who decides, what standard applies, and what evidence counts. Some plans define necessary care by reference to generally accepted standards of medical practice. Others add cost-effectiveness or require that care be the \"least costly alternative.\" Those added words change what you can argue, so note them."
-        ]
-      },
-      {
-        "heading": "Clause 2: exclusions and limitations",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Exclusions remove services entirely, such as cosmetic procedures or certain alternative therapies. Limitations cap them: a visit limit for physical therapy, an annual dollar maximum, or an age restriction. Read the exclusions list start to finish once. Pay particular attention to exceptions inside an exclusion, because phrases such as \"except when needed to correct a functional impairment\" are where many appeals succeed."
-          }
-        ],
-        "paragraphs": [
-          "Exclusions remove services entirely, such as cosmetic procedures or certain alternative therapies. Limitations cap them: a visit limit for physical therapy, an annual dollar maximum, or an age restriction. Read the exclusions list start to finish once. Pay particular attention to exceptions inside an exclusion, because phrases such as \"except when needed to correct a functional impairment\" are where many appeals succeed."
-        ]
-      },
-      {
-        "heading": "Clause 3: experimental or investigational treatment",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "This clause lets a plan refuse treatment it considers unproven. Look at the test it uses. Some plans require FDA approval and consistent evidence in peer-reviewed literature. Others consult a named technology assessment body. The wording determines what documentation your doctor needs to supply."
-          }
-        ],
-        "paragraphs": [
-          "This clause lets a plan refuse treatment it considers unproven. Look at the test it uses. Some plans require FDA approval and consistent evidence in peer-reviewed literature. Others consult a named technology assessment body. The wording determines what documentation your doctor needs to supply."
-        ]
-      },
-      {
-        "heading": "Clause 4: eligibility and effective dates",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "This section says when coverage starts, when it ends, and what happens to dependents. It matters most around life changes: new jobs, divorce, a child aging off the plan, or a missed premium. Many surprise terminations trace back to a payment grace period or a dependent-verification deadline that was described here and nowhere else."
-          }
-        ],
-        "paragraphs": [
-          "This section says when coverage starts, when it ends, and what happens to dependents. It matters most around life changes: new jobs, divorce, a child aging off the plan, or a missed premium. Many surprise terminations trace back to a payment grace period or a dependent-verification deadline that was described here and nowhere else."
-        ]
-      },
-      {
-        "heading": "Clause 5: notice, authorization and timely filing",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Contracts set deadlines for notifying the plan about hospital admissions, getting prior authorization, and submitting claims. Out-of-network providers sometimes miss the claim filing window, which commonly ranges from ninety days to a year. If a rule says services \"must be authorized,\" find out who is responsible: you, or the provider."
-          }
-        ],
-        "paragraphs": [
-          "Contracts set deadlines for notifying the plan about hospital admissions, getting prior authorization, and submitting claims. Out-of-network providers sometimes miss the claim filing window, which commonly ranges from ninety days to a year. If a rule says services \"must be authorized,\" find out who is responsible: you, or the provider."
-        ]
-      },
-      {
-        "heading": "Clause 6: claims, grievance and appeal procedures",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Look for the deadline to appeal a denial, which for most plans is at least 180 days from the date of the denial notice, and the rules for urgent, pre-service and post-service reviews. Note whether the plan has one or two internal levels, how to request an external review, and where to send documents. Missing a deadline can end your options, so put it on a calendar the day you receive a denial."
-          }
-        ],
-        "paragraphs": [
-          "Look for the deadline to appeal a denial, which for most plans is at least 180 days from the date of the denial notice, and the rules for urgent, pre-service and post-service reviews. Note whether the plan has one or two internal levels, how to request an external review, and where to send documents. Missing a deadline can end your options, so put it on a calendar the day you receive a denial."
-        ]
-      },
-      {
-        "heading": "Clause 7: discretionary authority and governing law",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Self-funded employer plans often reserve \"discretionary authority\" to interpret the plan. In court, that can mean a judge reviews the decision only for abuse of discretion rather than deciding the question fresh. Some states restrict discretionary clauses in insured plans. This clause rarely affects what you do on day one, but it explains why the internal appeal record matters so much: it may be the main evidence a reviewer ever sees."
-          }
-        ],
-        "paragraphs": [
-          "Self-funded employer plans often reserve \"discretionary authority\" to interpret the plan. In court, that can mean a judge reviews the decision only for abuse of discretion rather than deciding the question fresh. Some states restrict discretionary clauses in insured plans. This clause rarely affects what you do on day one, but it explains why the internal appeal record matters so much: it may be the main evidence a reviewer ever sees."
-        ]
-      },
-      {
-        "heading": "A thirty-minute reading routine",
+        "heading": "Set it up in one evening",
         "blocks": [
           {
             "type": "ol",
             "items": [
-              "Download the EOC or SPD and search for \"medical necessity,\" \"experimental,\" \"exclusion,\" and \"appeal.\"",
-              "Highlight any visit limits, annual maximums and prior-authorization lists that match your regular care.",
-              "Write down the appeal deadline and the plan's phone number for member services.",
-              "Save a PDF copy. Plans update documents each year, and you want the version that applied on your date of service.",
-              "Re-read the same sections if you change plans, since wording differs even among plans from the same insurer."
+              "Collect the last three months of bank and card statements.",
+              "Label every transaction as a need, want or saving.",
+              "Average each group and compare it with the targets.",
+              "Choose one or two changes, not ten.",
+              "Automate the saving share on payday."
             ]
+          },
+          {
+            "type": "p",
+            "text": "The hard part is being honest about the line between needs and wants. A phone plan may be a need, while the premium upgrade on it is a want."
           }
         ],
-        "paragraphs": []
+        "paragraphs": [
+          "The hard part is being honest about the line between needs and wants. A phone plan may be a need, while the premium upgrade on it is a want."
+        ]
+      },
+      {
+        "heading": "When the numbers do not fit",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In expensive cities or on lower incomes, needs can exceed 50% on their own. Try 60/25/15 or even 70/20/10, and raise the saving share as income grows. Look first at large fixed costs such as housing and transport, because one change there can outweigh months of skipping small treats. If income is irregular, budget from a cautious baseline month and put any surplus into a buffer."
+          }
+        ],
+        "paragraphs": [
+          "In expensive cities or on lower incomes, needs can exceed 50% on their own. Try 60/25/15 or even 70/20/10, and raise the saving share as income grows. Look first at large fixed costs such as housing and transport, because one change there can outweigh months of skipping small treats. If income is irregular, budget from a cautious baseline month and put any surplus into a buffer."
+        ]
+      },
+      {
+        "heading": "Review without guilt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Check the totals once a month for twenty minutes. A month over target is information: decide whether it was a one-off or whether the plan needs adjusting. A budget you can live with for a year beats a strict one that lasts two weeks."
+          }
+        ],
+        "paragraphs": [
+          "Check the totals once a month for twenty minutes. A month over target is information: decide whether it was a one-off or whether the plan needs adjusting. A budget you can live with for a year beats a strict one that lasts two weeks."
+        ]
       }
     ],
     "faq": [
       {
-        "q": "Can the insurer rely on something that is not in my contract?",
-        "a": "Insurers often apply internal clinical guidelines. Ask for the specific guideline used on your claim. If it narrows coverage beyond the contract wording, say so in your appeal."
+        "q": "Should I use gross or net income?",
+        "a": "Use take-home pay. If retirement money is deducted before you receive it, you can add it back and count it as saving."
       },
       {
-        "q": "Is the SBC legally binding?",
-        "a": "The SBC is a required summary and must be accurate, but the contract governs detailed coverage questions. Rely on the EOC or plan document for the final word."
-      },
-      {
-        "q": "What if my employer plan is self-funded?",
-        "a": "Federal law governs your appeal rights, and the insurer may only be administering claims. Your SPD will say who decides and where to file an external review."
-      },
-      {
-        "q": "How long should I keep these documents?",
-        "a": "Keep each year's version at least until all claims from that year are fully resolved and any appeal window has closed."
+        "q": "Where do minimum debt payments go?",
+        "a": "Under needs. Payments above the minimum count toward the 20%."
       }
     ]
   },
   {
-    "id": "basics-price-transparency-good-faith-estimates",
-    "title": "Price transparency tools: getting a real cost estimate before you have a procedure",
-    "summary": "Hospitals, insurers and providers now owe you price information. Learn how to use hospital price files, your insurer's cost tool and a Good Faith Estimate, and when a bill that exceeds the estimate can be disputed.",
+    "id": "sinking-funds",
+    "title": "Sinking funds: stop predictable bills from becoming emergencies",
+    "summary": "Turn yearly and irregular costs into small monthly amounts you can plan for.",
     "category": "basics",
-    "minutes": 10,
-    "updated": "2026-12-14",
+    "minutes": 3,
+    "updated": "2026-12-22",
     "sections": [
       {
-        "heading": "Why you rarely know the price until the bill arrives",
+        "heading": "The problem they solve",
         "blocks": [
           {
             "type": "p",
-            "text": "For most of modern health care, price was a secret until after treatment. Federal rules now require three kinds of disclosure, and used together they can narrow a large uncertainty into a range you can plan around. The tools are imperfect and enforcement is uneven, so the skill is knowing which one to use for which situation."
+            "text": "Many budget blowups are not surprises. Insurance renewals, school fees, holidays and car servicing arrive every year. A sinking fund saves for them in advance, so your emergency fund stays for true emergencies."
           }
         ],
         "paragraphs": [
-          "For most of modern health care, price was a secret until after treatment. Federal rules now require three kinds of disclosure, and used together they can narrow a large uncertainty into a range you can plan around. The tools are imperfect and enforcement is uneven, so the skill is knowing which one to use for which situation."
+          "Many budget blowups are not surprises. Insurance renewals, school fees, holidays and car servicing arrive every year. A sinking fund saves for them in advance, so your emergency fund stays for true emergencies."
         ]
       },
       {
-        "heading": "Tool 1: your insurer's price comparison tool",
+        "heading": "How to calculate the monthly amount",
         "blocks": [
           {
             "type": "p",
-            "text": "Under federal transparency rules for health plans, insurers must provide an online tool, and a phone option on request, that estimates what you will pay for covered items and services from a specific provider. Plans were first required to cover a list of 500 shoppable services and later all covered items and services. The tool should reflect your current deductible and accumulators."
-          },
-          {
-            "type": "p",
-            "text": "To use it well, search by the service name and by the billing code if your doctor gives you one. Compare at least two in-network facilities, and note whether the estimate is for a facility fee, a professional fee, or both. Screenshot the result. If the final bill differs materially, that screenshot is evidence in a conversation with your insurer."
-          }
-        ],
-        "paragraphs": [
-          "Under federal transparency rules for health plans, insurers must provide an online tool, and a phone option on request, that estimates what you will pay for covered items and services from a specific provider. Plans were first required to cover a list of 500 shoppable services and later all covered items and services. The tool should reflect your current deductible and accumulators.",
-          "To use it well, search by the service name and by the billing code if your doctor gives you one. Compare at least two in-network facilities, and note whether the estimate is for a facility fee, a professional fee, or both. Screenshot the result. If the final bill differs materially, that screenshot is evidence in a conversation with your insurer."
-        ]
-      },
-      {
-        "heading": "Tool 2: hospital price files",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Hospitals must publish standard charges, including payer-specific negotiated rates, in a machine-readable file and display prices for a set of shoppable services in a consumer-friendly format. The files are large and compliance varies, but the shoppable-services display is often enough."
-          },
-          {
-            "type": "p",
-            "text": "Look for the exact service, such as an MRI of the lower back without contrast, find the negotiated rate for your insurer and plan, and compare it with the same service at a standalone imaging center. Outpatient imaging, lab work and colonoscopies frequently cost much less outside a hospital, and the price file makes the gap visible."
-          }
-        ],
-        "paragraphs": [
-          "Hospitals must publish standard charges, including payer-specific negotiated rates, in a machine-readable file and display prices for a set of shoppable services in a consumer-friendly format. The files are large and compliance varies, but the shoppable-services display is often enough.",
-          "Look for the exact service, such as an MRI of the lower back without contrast, find the negotiated rate for your insurer and plan, and compare it with the same service at a standalone imaging center. Outpatient imaging, lab work and colonoscopies frequently cost much less outside a hospital, and the price file makes the gap visible."
-        ]
-      },
-      {
-        "heading": "Tool 3: the Good Faith Estimate",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "If you are uninsured, or insured but choosing not to use insurance, you have a right to a Good Faith Estimate from the provider or facility before scheduled care. The estimate covers the expected charges for the primary service and any items or services reasonably expected to accompany it."
+            "text": "Divide each expected cost by the number of months until it is due."
           },
           {
             "type": "table",
             "head": [
-              "When you schedule",
-              "The provider must give the estimate"
+              "Goal",
+              "Yearly cost",
+              "Monthly"
             ],
             "rows": [
               [
-                "At least 10 business days before the service",
-                "Within 3 business days of scheduling"
+                "Car insurance",
+                "$900",
+                "$75"
               ],
               [
-                "3 to 9 business days before the service",
-                "Within 1 business day of scheduling"
+                "Gifts",
+                "$600",
+                "$50"
               ],
               [
-                "Fewer than 3 business days before the service",
-                "Not required, but you can still ask"
+                "Car maintenance",
+                "$600",
+                "$50"
+              ],
+              [
+                "Vacation",
+                "$1,200",
+                "$100"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "You can also request an estimate before you schedule. Ask for it in writing, and ask each provider involved, since a surgery can involve the surgeon, an anesthesiologist, a facility and a lab."
+            "text": "The total is $3,300 a year, or $275 a month. If a bill is only four months away, divide by four this time, then by twelve for the next cycle."
           }
         ],
         "paragraphs": [
-          "If you are uninsured, or insured but choosing not to use insurance, you have a right to a Good Faith Estimate from the provider or facility before scheduled care. The estimate covers the expected charges for the primary service and any items or services reasonably expected to accompany it.",
-          "You can also request an estimate before you schedule. Ask for it in writing, and ask each provider involved, since a surgery can involve the surgeon, an anesthesiologist, a facility and a lab."
+          "Divide each expected cost by the number of months until it is due.",
+          "The total is $3,300 a year, or $275 a month. If a bill is only four months away, divide by four this time, then by twelve for the next cycle."
         ]
       },
       {
-        "heading": "When the bill is much higher than the estimate",
+        "heading": "Keeping it simple",
         "blocks": [
           {
-            "type": "p",
-            "text": "If the final bill from a provider or facility is at least $400 more than the Good Faith Estimate from that same provider, you can start the federal patient-provider dispute resolution process. You must start within 120 calendar days of the date on the bill. A neutral reviewer compares the bill and the estimate, and there is a modest administrative fee."
-          },
-          {
-            "type": "p",
-            "text": "Keep the estimate, the bill and any messages from the provider. If you use this process, do not pay the disputed portion while the case is open without first asking how that interacts with collection."
-          }
-        ],
-        "paragraphs": [
-          "If the final bill from a provider or facility is at least $400 more than the Good Faith Estimate from that same provider, you can start the federal patient-provider dispute resolution process. You must start within 120 calendar days of the date on the bill. A neutral reviewer compares the bill and the estimate, and there is a modest administrative fee.",
-          "Keep the estimate, the bill and any messages from the provider. If you use this process, do not pay the disputed portion while the case is open without first asking how that interacts with collection."
-        ]
-      },
-      {
-        "heading": "Questions to ask every time",
-        "blocks": [
-          {
-            "type": "ol",
+            "type": "ul",
             "items": [
-              "What are the billing codes for each part of this service?",
-              "Is there a facility fee in addition to the professional fee?",
-              "Is every provider involved in my care in network, including anesthesia, pathology and radiology?",
-              "What would the self-pay or cash price be? It can sometimes be lower than the billed price with insurance, but cash payments may not count toward your deductible.",
-              "Will this require prior authorization, and who is responsible for getting it?"
+              "Use one insured savings account with a short list showing how much belongs to each goal.",
+              "Some banks offer labeled sub-accounts, which make the balances easy to see.",
+              "Schedule one automatic transfer for the total.",
+              "Once a year, update costs that have risen."
             ]
           }
         ],
         "paragraphs": []
       },
       {
-        "heading": "Putting it together: a worked comparison",
+        "heading": "If you cannot fund everything",
         "blocks": [
           {
             "type": "p",
-            "text": "Suppose you need a knee MRI. Your insurer's tool shows $620 at a hospital outpatient department and $260 at an independent imaging center, both in network. Your plan has a $3,000 deductible and you have paid $400 so far."
-          },
-          {
-            "type": "p",
-            "text": "At the hospital you would owe the full $620, because you are still in the deductible. At the independent center you would owe $260. The $360 gap is real money for the same scan. The only extra work is a phone call to confirm the center's network status and prior authorization, which you would need either way."
+            "text": "Rank goals by consequence. Required bills such as insurance and taxes come first, necessary maintenance second and flexible spending last. Lowering the vacation target is better than borrowing for the insurance bill."
           }
         ],
         "paragraphs": [
-          "Suppose you need a knee MRI. Your insurer's tool shows $620 at a hospital outpatient department and $260 at an independent imaging center, both in network. Your plan has a $3,000 deductible and you have paid $400 so far.",
-          "At the hospital you would owe the full $620, because you are still in the deductible. At the independent center you would owe $260. The $360 gap is real money for the same scan. The only extra work is a phone call to confirm the center's network status and prior authorization, which you would need either way."
+          "Rank goals by consequence. Required bills such as insurance and taxes come first, necessary maintenance second and flexible spending last. Lowering the vacation target is better than borrowing for the insurance bill."
         ]
       },
       {
-        "heading": "Limits to keep in mind",
+        "heading": "A year-start setup",
         "blocks": [
           {
             "type": "p",
-            "text": "Estimates are not guarantees, since complications and extra services change a bill. Insured patients using their benefits do not have the same federal estimate right that self-pay patients do, which is why the insurer's own tool matters. Ask your insurer whether it can give a written estimate for a planned procedure."
+            "text": "Look through the last twelve months of bank and card statements and mark every payment that did not happen monthly. Those are your candidates. Add a small margin for price increases, for example by saving $80 a month for a bill that was $900 last year, which builds $960. Then compare the total with your budget before setting the transfer. If it does not fit, you have learned about the shortfall months early, while you can still shop for a cheaper policy or scale back a plan."
           }
         ],
         "paragraphs": [
-          "Estimates are not guarantees, since complications and extra services change a bill. Insured patients using their benefits do not have the same federal estimate right that self-pay patients do, which is why the insurer's own tool matters. Ask your insurer whether it can give a written estimate for a planned procedure."
+          "Look through the last twelve months of bank and card statements and mark every payment that did not happen monthly. Those are your candidates. Add a small margin for price increases, for example by saving $80 a month for a bill that was $900 last year, which builds $960. Then compare the total with your budget before setting the transfer. If it does not fit, you have learned about the shortfall months early, while you can still shop for a cheaper policy or scale back a plan."
         ]
       }
     ],
     "faq": [
       {
-        "q": "Do I have to be uninsured to get a Good Faith Estimate?",
-        "a": "The federal estimate right applies to uninsured patients and to insured patients who choose not to use their insurance. If you use insurance, rely on your plan's price comparison tool and ask the provider for billing codes."
+        "q": "How is this different from an emergency fund?",
+        "a": "A sinking fund covers costs you expect. An emergency fund covers costs you cannot predict."
       },
       {
-        "q": "Is the estimate a contract?",
-        "a": "No. It is an estimate of expected charges, but the $400 dispute process gives it real weight if the bill is far higher."
+        "q": "What happens to leftover money?",
+        "a": "Keep it for the next cycle or move it to your highest priority goal."
+      }
+    ]
+  },
+  {
+    "id": "how-to-calculate-net-worth",
+    "title": "How to calculate your net worth and what it tells you",
+    "summary": "A simple balance sheet for your household, with a worked example and ways to improve the trend.",
+    "category": "basics",
+    "minutes": 3,
+    "updated": "2026-12-22",
+    "sections": [
+      {
+        "heading": "The formula",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Net worth is what you own minus what you owe. Income shows what flows in; net worth shows what you have kept."
+          }
+        ],
+        "paragraphs": [
+          "Net worth is what you own minus what you owe. Income shows what flows in; net worth shows what you have kept."
+        ]
       },
       {
-        "q": "What if a hospital has no usable price file?",
-        "a": "Ask the billing department for the price of each billing code, and report persistent noncompliance to the Centers for Medicare & Medicaid Services."
+        "heading": "A worked example",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Assets",
+              "Value",
+              "Debts",
+              "Balance"
+            ],
+            "rows": [
+              [
+                "Cash",
+                "$5,000",
+                "Mortgage",
+                "$200,000"
+              ],
+              [
+                "Retirement account",
+                "$20,000",
+                "Car loan",
+                "$8,000"
+              ],
+              [
+                "Car",
+                "$12,000",
+                "Credit cards",
+                "$3,000"
+              ],
+              [
+                "Home",
+                "$250,000",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Assets total $287,000 and debts total $211,000, so net worth is $76,000."
+          }
+        ],
+        "paragraphs": [
+          "Assets total $287,000 and debts total $211,000, so net worth is $76,000."
+        ]
       },
       {
-        "q": "Will paying cash count toward my deductible?",
-        "a": "Often not, unless your plan accepts the receipt. Ask your insurer before choosing self-pay if you expect to have other costs this year."
+        "heading": "Value things conservatively",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Use current balances for accounts and loans. For a home or car, use a realistic selling price, not what you paid. Leave out furniture and clothing, which rarely sell for much. It also helps to track liquid money separately: a home adds to net worth but cannot easily pay next week's bill."
+          }
+        ],
+        "paragraphs": [
+          "Use current balances for accounts and loans. For a home or car, use a realistic selling price, not what you paid. Leave out furniture and clothing, which rarely sell for much. It also helps to track liquid money separately: a home adds to net worth but cannot easily pay next week's bill."
+        ]
+      },
+      {
+        "heading": "Reading the result",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A negative figure is common early in a career, especially with student loans. The direction over time matters more than comparison with others. Record it every three or six months in the same way. Short-term market swings will move the number, so look at the trend over several years."
+          }
+        ],
+        "paragraphs": [
+          "A negative figure is common early in a career, especially with student loans. The direction over time matters more than comparison with others. Record it every three or six months in the same way. Short-term market swings will move the number, so look at the trend over several years."
+        ]
+      },
+      {
+        "heading": "Ways to improve it",
+        "blocks": [
+          {
+            "type": "ol",
+            "items": [
+              "Pay down high-interest debt.",
+              "Save or invest a fixed share of each raise.",
+              "Avoid large loans on things that lose value quickly.",
+              "Protect what you have with suitable insurance."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Track the trend, not one number",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Record your figures on the same day once or twice a year. Use realistic resale values for cars and belongings, and do not count future income as an asset. A falling result can come from lower market prices rather than your habits, so note the reason next to each entry. Also separate money you can reach quickly, such as savings, from value tied up in a home or retirement account. A household can have a high net worth and still struggle to pay an unexpected bill."
+          }
+        ],
+        "paragraphs": [
+          "Record your figures on the same day once or twice a year. Use realistic resale values for cars and belongings, and do not count future income as an asset. A falling result can come from lower market prices rather than your habits, so note the reason next to each entry. Also separate money you can reach quickly, such as savings, from value tied up in a home or retirement account. A household can have a high net worth and still struggle to pay an unexpected bill."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is a car an asset?",
+        "a": "Yes, at its resale value, with any loan listed as a debt."
+      },
+      {
+        "q": "Should I include a future pension?",
+        "a": "Note it separately unless you have a clear current account value."
+      }
+    ]
+  },
+  {
+    "id": "inflation-and-your-money",
+    "title": "Inflation and your money: protecting your buying power",
+    "summary": "Understand real returns and decide where short-term and long-term money should sit.",
+    "category": "basics",
+    "minutes": 3,
+    "updated": "2026-12-22",
+    "sections": [
+      {
+        "heading": "What inflation does",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Inflation is a general rise in prices, so each unit of money buys less. At a steady 3% a year, something costing $100 today would cost about $134 in ten years. Put another way, $10,000 kept without interest would then buy what about $7,440 buys today."
+          }
+        ],
+        "paragraphs": [
+          "Inflation is a general rise in prices, so each unit of money buys less. At a steady 3% a year, something costing $100 today would cost about $134 in ten years. Put another way, $10,000 kept without interest would then buy what about $7,440 buys today."
+        ]
+      },
+      {
+        "heading": "Nominal and real returns",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The nominal return is the rate you are quoted. The real return is what remains after inflation. If savings earn 4% while prices rise 3%, the real gain is about 1%, before any tax. If they earn 1%, you are losing buying power even though the balance rises."
+          }
+        ],
+        "paragraphs": [
+          "The nominal return is the rate you are quoted. The real return is what remains after inflation. If savings earn 4% while prices rise 3%, the real gain is about 1%, before any tax. If they earn 1%, you are losing buying power even though the balance rises."
+        ]
+      },
+      {
+        "heading": "Match money to its time horizon",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "When you need it",
+              "Main priority",
+              "Common choices"
+            ],
+            "rows": [
+              [
+                "Under 1 year",
+                "Safety and access",
+                "Insured savings"
+              ],
+              [
+                "1 to 5 years",
+                "Stability",
+                "Term deposits, high-quality short-term bonds"
+              ],
+              [
+                "Over 5 years",
+                "Growth",
+                "Diversified stock and bond funds"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Higher potential return brings a risk of loss, and no investment is certain to beat inflation."
+          }
+        ],
+        "paragraphs": [
+          "Higher potential return brings a risk of loss, and no investment is certain to beat inflation."
+        ]
+      },
+      {
+        "heading": "Practical steps",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Compare the rate on your savings with the latest official inflation figure in your country.",
+              "Review your budget when essential costs change.",
+              "Build skills that support your earning power.",
+              "Avoid rushing into risky products sold as inflation-proof."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Find your own inflation rate",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pick your five largest spending categories and compare what you paid over the last three months with the same months a year earlier. For example, if the same basket of essentials rose from $2,000 to $2,100, your increase was 5%. A 4% savings yield would not keep pace with that before tax. Use the result to renegotiate bills, adjust sinking funds and review your income, rather than taking more investment risk with money you need soon."
+          }
+        ],
+        "paragraphs": [
+          "Pick your five largest spending categories and compare what you paid over the last three months with the same months a year earlier. For example, if the same basket of essentials rose from $2,000 to $2,100, your increase was 5%. A 4% savings yield would not keep pace with that before tax. Use the result to renegotiate bills, adjust sinking funds and review your income, rather than taking more investment risk with money you need soon."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should I stop holding cash?",
+        "a": "No. Emergency money needs to be available even if inflation slowly erodes it."
+      },
+      {
+        "q": "Does inflation help borrowers?",
+        "a": "It can reduce the real burden of fixed-rate debt if income rises too, but high-interest debt remains costly."
       }
     ]
   }

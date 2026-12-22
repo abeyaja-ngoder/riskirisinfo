@@ -2,6 +2,76 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/lesson/choosing-savings-account",
+      "destination": "/lesson/savings-rates-after-fed-hikes",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/term-deposits",
+      "destination": "/lesson/cd-ladder-2027",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/saving-for-down-payment",
+      "destination": "/lesson/down-payment-plan-2027",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/credit-score-basics",
+      "destination": "/lesson/bnpl-and-credit-score",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/credit-card-interest",
+      "destination": "/lesson/credit-card-interest-after-rate-hikes",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/mortgage-basics",
+      "destination": "/lesson/mortgage-fixed-vs-adjustable",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/avoid-financial-scams",
+      "destination": "/lesson/ai-voice-clone-money-scams",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/index-funds",
+      "destination": "/lesson/index-fund-concentration-check",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/diversification",
+      "destination": "/lesson/bonds-when-rates-rise",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/risk-profile",
+      "destination": "/lesson/risk-tolerance-stress-test",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/start-retirement-saving",
+      "destination": "/lesson/retirement-contribution-limits-2027",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/retirement-needs",
+      "destination": "/lesson/social-security-cola-2027",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/retirement-withdrawals",
+      "destination": "/lesson/retirement-withdrawal-sequence-risk",
+      "permanent": false
+    }
   ]
 }

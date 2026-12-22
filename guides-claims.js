@@ -2,480 +2,1033 @@
 
 export const CLAIMS_GUIDES = [
   {
-    "id": "claims-audit-a-hospital-bill",
-    "title": "How to audit a hospital bill: itemized charges, billing codes and the errors that cost the most",
-    "summary": "A step-by-step method to match your bill against your Explanation of Benefits, spot duplicate and unbundled charges, and dispute errors in writing before the account goes to collections.",
+    "id": "debt-snowball-vs-avalanche",
+    "title": "Debt snowball vs. avalanche: choosing a payoff plan you will finish",
+    "summary": "Compare the two best-known payoff methods using the same three debts, and avoid the traps that undo progress.",
     "category": "claims",
-    "minutes": 11,
-    "updated": "2026-12-16",
+    "minutes": 5,
+    "updated": "2026-12-22",
     "sections": [
       {
-        "heading": "Why audits find money",
+        "heading": "Start with a complete list",
         "blocks": [
           {
             "type": "p",
-            "text": "Medical billing is built from thousands of codes entered by hand and processed by software. Errors are common, and most are not fraud. They are the ordinary result of complexity, and patients who check their bills often find mistakes worth hundreds or thousands of dollars. This guide gives a repeatable method."
+            "text": "Write down every debt with its balance, interest rate, minimum payment and due date. Note any promotional rate and the date it ends. Both methods below require you to pay every minimum on time, then put all extra money on one target debt."
           }
         ],
         "paragraphs": [
-          "Medical billing is built from thousands of codes entered by hand and processed by software. Errors are common, and most are not fraud. They are the ordinary result of complexity, and patients who check their bills often find mistakes worth hundreds or thousands of dollars. This guide gives a repeatable method."
+          "Write down every debt with its balance, interest rate, minimum payment and due date. Note any promotional rate and the date it ends. Both methods below require you to pay every minimum on time, then put all extra money on one target debt."
         ]
       },
       {
-        "heading": "Step 1: collect the right documents",
+        "heading": "The two methods",
         "blocks": [
           {
             "type": "p",
-            "text": "You need three things before you dispute anything."
+            "text": "The avalanche targets the highest interest rate first. The snowball targets the smallest balance first. When a debt is cleared, its payment rolls into the next one, so the amount attacking your debt grows."
+          }
+        ],
+        "paragraphs": [
+          "The avalanche targets the highest interest rate first. The snowball targets the smallest balance first. When a debt is cleared, its payment rolls into the next one, so the amount attacking your debt grows."
+        ]
+      },
+      {
+        "heading": "A worked example",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose you can pay $500 a month toward these debts."
           },
+          {
+            "type": "table",
+            "head": [
+              "Debt",
+              "Balance",
+              "Rate",
+              "Interest in month one"
+            ],
+            "rows": [
+              [
+                "Card A",
+                "$2,000",
+                "27%",
+                "$45"
+              ],
+              [
+                "Card B",
+                "$6,000",
+                "22%",
+                "$110"
+              ],
+              [
+                "Loan",
+                "$4,000",
+                "9%",
+                "$30"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Interest takes about $185 of your first $500, leaving $315 to reduce balances. Here both methods start with Card A, since it has the smallest balance and the highest rate. They differ next: the avalanche moves to Card B, while the snowball moves to the $4,000 loan. The avalanche costs less, because the 22% balance shrinks sooner."
+          }
+        ],
+        "paragraphs": [
+          "Suppose you can pay $500 a month toward these debts.",
+          "Interest takes about $185 of your first $500, leaving $315 to reduce balances. Here both methods start with Card A, since it has the smallest balance and the highest rate. They differ next: the avalanche moves to Card B, while the snowball moves to the $4,000 loan. The avalanche costs less, because the 22% balance shrinks sooner."
+        ]
+      },
+      {
+        "heading": "Which should you choose?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pick the avalanche if you are motivated by saving money and can wait for the first win. Pick the snowball if closing accounts quickly keeps you going. A cheaper plan that you abandon saves nothing."
+          }
+        ],
+        "paragraphs": [
+          "Pick the avalanche if you are motivated by saving money and can wait for the first win. Pick the snowball if closing accounts quickly keeps you going. A cheaper plan that you abandon saves nothing."
+        ]
+      },
+      {
+        "heading": "Lowering the cost",
+        "blocks": [
           {
             "type": "ul",
             "items": [
-              "An itemized bill, which lists every individual charge with a date, a description, the quantity and a billing code. A summary bill that shows only a total is not enough.",
-              "The insurer's Explanation of Benefits for the same dates. The EOB shows what the plan allowed and what it says you owe.",
-              "Your own record of care, including discharge papers, dates of admission and procedures, and the names of providers who saw you."
+              "Ask your card issuer for a lower rate or a hardship program.",
+              "A balance transfer can help, but count the transfer fee and know the rate after the promotion.",
+              "A consolidation loan only helps if the total cost is lower and you do not run the cards up again.",
+              "Be wary of firms that demand upfront fees or tell you to stop paying creditors."
             ]
           },
           {
-            "type": "p",
-            "text": "Request the itemized bill in writing from the hospital's billing office and ask for billing codes. Hospitals typically send it within a few days to a few weeks. Also ask for your records through the patient portal or medical records department."
+            "type": "note",
+            "text": "If you cannot cover minimum payments, contact your lenders early or speak with a nonprofit credit counselor."
           }
         ],
-        "paragraphs": [
-          "You need three things before you dispute anything.",
-          "Request the itemized bill in writing from the hospital's billing office and ask for billing codes. Hospitals typically send it within a few days to a few weeks. Also ask for your records through the patient portal or medical records department."
-        ]
-      },
-      {
-        "heading": "Step 2: learn the three kinds of codes",
-        "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Code",
-              "What it describes",
-              "Where you see it"
-            ],
-            "rows": [
-              [
-                "CPT or HCPCS",
-                "The procedure or service performed",
-                "Itemized bill, EOB"
-              ],
-              [
-                "Revenue code",
-                "The hospital department that billed, such as pharmacy or lab",
-                "Hospital itemized bill"
-              ],
-              [
-                "ICD-10",
-                "The diagnosis that justified care",
-                "Claim forms, EOB"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "You do not need to be a coder. Search each CPT code on a free public lookup to confirm that the description matches what you received, and compare each line to your own notes."
-          }
-        ],
-        "paragraphs": [
-          "You do not need to be a coder. Search each CPT code on a free public lookup to confirm that the description matches what you received, and compare each line to your own notes."
-        ]
-      },
-      {
-        "heading": "Step 3: compare the bill with the EOB",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Start at the top. For each line, confirm the date of service, the provider, and that the plan processed the claim. Then check the math: the provider's billed charge, minus the plan's contractual adjustment, equals the allowed amount. Your share should equal your deductible, copay and coinsurance on that allowed amount."
-          },
-          {
-            "type": "p",
-            "text": "A bill that asks you for more than the EOB says you owe is wrong or premature. Do not pay until the two agree. If the provider has not yet billed the insurer, the bill may be a placeholder, and paying it early can complicate a later refund."
-          }
-        ],
-        "paragraphs": [
-          "Start at the top. For each line, confirm the date of service, the provider, and that the plan processed the claim. Then check the math: the provider's billed charge, minus the plan's contractual adjustment, equals the allowed amount. Your share should equal your deductible, copay and coinsurance on that allowed amount.",
-          "A bill that asks you for more than the EOB says you owe is wrong or premature. Do not pay until the two agree. If the provider has not yet billed the insurer, the bill may be a placeholder, and paying it early can complicate a later refund."
-        ]
-      },
-      {
-        "heading": "Step 4: look for the common errors",
-        "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Error",
-              "What it looks like",
-              "What to ask"
-            ],
-            "rows": [
-              [
-                "Duplicate charge",
-                "The same code, date and amount twice",
-                "Was this service delivered twice?"
-              ],
-              [
-                "Unbundling",
-                "Separate charges for steps normally included in one procedure",
-                "Does a bundled code apply under standard coding rules?"
-              ],
-              [
-                "Upcoding",
-                "A more complex code than the care you received",
-                "Does the record support this level of service?"
-              ],
-              [
-                "Charges for care not received",
-                "Services on days you were discharged or in a different unit",
-                "Can you show the order and administration record?"
-              ],
-              [
-                "Wrong quantity",
-                "Ten units of a drug or supply where one was used",
-                "What is the quantity documentation?"
-              ],
-              [
-                "Facility fee surprise",
-                "A hospital-based clinic adds a facility fee to a routine visit",
-                "Was this billed as a hospital outpatient department?"
-              ],
-              [
-                "Out-of-network provider at an in-network facility",
-                "A physician or lab billed at higher cost sharing",
-                "Does a surprise billing protection apply?"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Medication and supply charges deserve extra attention, since hospitals mark them up sharply and may bill items that are normally included in a room charge."
-          }
-        ],
-        "paragraphs": [
-          "Medication and supply charges deserve extra attention, since hospitals mark them up sharply and may bill items that are normally included in a room charge."
-        ]
-      },
-      {
-        "heading": "Step 5: dispute in writing",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Phone calls help, but a letter creates a record. Send your dispute to the hospital billing office, and copy your insurer if the error affects the EOB. Include the account number, your name, the dates of service, a list of each disputed line with the reason, and what you want done: a corrected bill, a refund, or a hold on collections while the issue is resolved."
-          },
-          {
-            "type": "p",
-            "text": "Keep your tone factual. A useful one-line summary might read: \"Line 14 duplicates line 13 for the same code and date, and the record shows one administration.\""
-          },
-          {
-            "type": "p",
-            "text": "Send by a method that gives proof of delivery, and keep a log of every call with date, time, name and outcome."
-          }
-        ],
-        "paragraphs": [
-          "Phone calls help, but a letter creates a record. Send your dispute to the hospital billing office, and copy your insurer if the error affects the EOB. Include the account number, your name, the dates of service, a list of each disputed line with the reason, and what you want done: a corrected bill, a refund, or a hold on collections while the issue is resolved.",
-          "Keep your tone factual. A useful one-line summary might read: \"Line 14 duplicates line 13 for the same code and date, and the record shows one administration.\"",
-          "Send by a method that gives proof of delivery, and keep a log of every call with date, time, name and outcome."
-        ]
-      },
-      {
-        "heading": "Step 6: protect yourself while you dispute",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Ask the billing office to place the account on hold while the dispute is open, and ask for that confirmation in writing. Pay any undisputed portion if you can, or negotiate a payment plan so the account is not treated as delinquent."
-          },
-          {
-            "type": "p",
-            "text": "If you cannot afford the balance, ask about financial assistance. Nonprofit hospitals must have a written financial assistance policy under IRS rules, and they generally must wait at least 120 days after the first billing statement before taking extraordinary collection actions such as reporting to credit bureaus. Ask for the policy and an application, and ask whether charges are limited for eligible patients to amounts generally billed to insured patients."
-          }
-        ],
-        "paragraphs": [
-          "Ask the billing office to place the account on hold while the dispute is open, and ask for that confirmation in writing. Pay any undisputed portion if you can, or negotiate a payment plan so the account is not treated as delinquent.",
-          "If you cannot afford the balance, ask about financial assistance. Nonprofit hospitals must have a written financial assistance policy under IRS rules, and they generally must wait at least 120 days after the first billing statement before taking extraordinary collection actions such as reporting to credit bureaus. Ask for the policy and an application, and ask whether charges are limited for eligible patients to amounts generally billed to insured patients."
-        ]
-      },
-      {
-        "heading": "Step 7: escalate if necessary",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "If the hospital will not correct an obvious error, you have several next steps. Ask your insurer to review the claim coding, since insurers also have an interest in not overpaying. File a complaint with your state attorney general or insurance department if your plan is state-regulated. For hospital charges that you believe violate federal protections, such as surprise billing rules, you can use the federal help desk for the No Surprises Act."
-          },
-          {
-            "type": "p",
-            "text": "Throughout, keep copies of everything and note the deadline given for each response."
-          }
-        ],
-        "paragraphs": [
-          "If the hospital will not correct an obvious error, you have several next steps. Ask your insurer to review the claim coding, since insurers also have an interest in not overpaying. File a complaint with your state attorney general or insurance department if your plan is state-regulated. For hospital charges that you believe violate federal protections, such as surprise billing rules, you can use the federal help desk for the No Surprises Act.",
-          "Throughout, keep copies of everything and note the deadline given for each response."
-        ]
-      },
-      {
-        "heading": "A short worked example",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "A patient has an outpatient procedure. The EOB shows an allowed amount of $4,800 with $1,200 owed after the deductible and coinsurance. The hospital bill, however, asks for $2,350. The itemized bill shows a $670 anesthesia charge twice and a $480 supply item the EOB does not list at all."
-          },
-          {
-            "type": "p",
-            "text": "After sending a written dispute, the hospital removes the duplicate anesthesia entry and rebills the supply under the correct code, and the final patient balance matches the EOB at $1,200. The audit took one phone call to request the itemized bill and one letter, and saved $1,150."
-          }
-        ],
-        "paragraphs": [
-          "A patient has an outpatient procedure. The EOB shows an allowed amount of $4,800 with $1,200 owed after the deductible and coinsurance. The hospital bill, however, asks for $2,350. The itemized bill shows a $670 anesthesia charge twice and a $480 supply item the EOB does not list at all.",
-          "After sending a written dispute, the hospital removes the duplicate anesthesia entry and rebills the supply under the correct code, and the final patient balance matches the EOB at $1,200. The audit took one phone call to request the itemized bill and one letter, and saved $1,150."
-        ]
+        "paragraphs": []
       }
     ],
     "faq": [
       {
-        "q": "Should I pay the bill first and dispute later?",
-        "a": "Usually no. Paying in full can make refunds slower. If the account is close to collections, ask for a hold, pay the undisputed part, and put the dispute in writing."
+        "q": "Does paying off a card hurt my credit?",
+        "a": "Paying it down usually helps by lowering utilization. Closing the account can affect your score, so weigh that separately."
       },
       {
-        "q": "How long do I have to dispute a bill?",
-        "a": "There is no single deadline, but the sooner the better. Many billing offices respond fastest within the first statement cycles, and collection timelines run in parallel."
-      },
-      {
-        "q": "Can an itemized bill be wrong even if the EOB looks right?",
-        "a": "Yes. The EOB reflects the claim that was submitted. If the hospital bills you for something it did not submit to the plan, it can still be wrong."
-      },
-      {
-        "q": "Do I need a professional billing advocate?",
-        "a": "Not for most disputes. For very large or complex bills, a licensed advocate or a patient assistance nonprofit can be worth considering."
+        "q": "Should I invest or pay off debt first?",
+        "a": "Paying a 22% debt is a certain saving that investments are unlikely to match."
       }
     ]
   },
   {
-    "id": "claims-medical-necessity-and-experimental-appeals",
-    "title": "Appealing a medical necessity or experimental-treatment denial: how to build the evidence file",
-    "summary": "Denials based on medical necessity or \"experimental\" status are the hardest to overturn and the most worth contesting. This guide shows how to obtain the plan's criteria, assemble clinical evidence and use external review.",
+    "id": "bnpl-and-credit-score",
+    "title": "Buy now, pay later and your credit score: what to check before you tap",
+    "summary": "Small instalments can add up. How to track them and why they may appear on your credit file.",
     "category": "claims",
-    "minutes": 12,
-    "updated": "2026-12-16",
+    "minutes": 8,
+    "updated": "2026-12-22",
     "sections": [
       {
-        "heading": "Why these denials are different",
+        "heading": "Why it deserves a second look",
         "blocks": [
           {
             "type": "p",
-            "text": "Most denials are administrative: a missing authorization, a wrong code, an out-of-network provider. Those are fixed with paperwork. A denial for lack of medical necessity, or because a treatment is considered experimental or investigational, is different. The plan is saying that the care itself does not meet its standard. You win these appeals by building a clinical record, not by arguing about fairness."
+            "text": "Buy now, pay later (BNPL) splits a purchase into instalments, often four payments over six weeks. One plan is easy to manage. Five overlapping plans with different due dates are not."
           }
         ],
         "paragraphs": [
-          "Most denials are administrative: a missing authorization, a wrong code, an out-of-network provider. Those are fixed with paperwork. A denial for lack of medical necessity, or because a treatment is considered experimental or investigational, is different. The plan is saying that the care itself does not meet its standard. You win these appeals by building a clinical record, not by arguing about fairness."
+          "Buy now, pay later (BNPL) splits a purchase into instalments, often four payments over six weeks. One plan is easy to manage. Five overlapping plans with different due dates are not."
         ]
       },
       {
-        "heading": "Read the denial notice for the exact reason",
+        "heading": "Can it affect your credit?",
         "blocks": [
           {
             "type": "p",
-            "text": "A denial notice must state the specific reason, refer to the plan provision or criteria relied on, and explain how to appeal. Look for three things: the clinical guideline or policy it cites, the name or credentials of the reviewer, and the deadline to appeal."
-          },
-          {
-            "type": "p",
-            "text": "If the letter is vague, say so in writing and ask for the missing information. The notice must also tell you that you can request, free of charge, copies of documents relevant to the claim."
+            "text": "It can. Practice differs between providers, credit bureaus and scoring models. FICO announced in 2025 that new score versions would take BNPL data into account, but lenders choose which models they use and not every provider reports every plan. Do not assume a plan is invisible. Read the provider's credit reporting and late payment terms."
           }
         ],
         "paragraphs": [
-          "A denial notice must state the specific reason, refer to the plan provision or criteria relied on, and explain how to appeal. Look for three things: the clinical guideline or policy it cites, the name or credentials of the reviewer, and the deadline to appeal.",
-          "If the letter is vague, say so in writing and ask for the missing information. The notice must also tell you that you can request, free of charge, copies of documents relevant to the claim."
+          "It can. Practice differs between providers, credit bureaus and scoring models. FICO announced in 2025 that new score versions would take BNPL data into account, but lenders choose which models they use and not every provider reports every plan. Do not assume a plan is invisible. Read the provider's credit reporting and late payment terms."
         ]
       },
       {
-        "heading": "Get the claim file and the criteria",
+        "heading": "See your real monthly load",
         "blocks": [
           {
-            "type": "p",
-            "text": "You have a right to the documents the plan used in making the decision. Request them in the same letter that starts your appeal."
+            "type": "table",
+            "head": [
+              "Purchase",
+              "Instalment",
+              "Payments left",
+              "Still owed"
+            ],
+            "rows": [
+              [
+                "Shoes",
+                "$30",
+                "2",
+                "$60"
+              ],
+              [
+                "Phone accessory",
+                "$20",
+                "3",
+                "$60"
+              ],
+              [
+                "Flights",
+                "$150",
+                "3",
+                "$450"
+              ],
+              [
+                "Appliance",
+                "$80",
+                "4",
+                "$320"
+              ]
+            ]
           },
+          {
+            "type": "p",
+            "text": "The individual amounts look modest, but $890 is still owed. If the payments fall every two weeks, the next round alone takes $280."
+          }
+        ],
+        "paragraphs": [
+          "The individual amounts look modest, but $890 is still owed. If the payments fall every two weeks, the next round alone takes $280."
+        ]
+      },
+      {
+        "heading": "Five rules that keep it under control",
+        "blocks": [
           {
             "type": "ul",
             "items": [
-              "The complete claim file, including medical records submitted and reviewer notes.",
-              "The clinical policy or criteria used, such as the insurer's medical policy bulletin or a named third-party guideline.",
-              "The internal rule, guideline or protocol relied on, if any.",
-              "The credentials of the clinician who reviewed the case, and whether they practice in a relevant specialty."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Compare the criteria with your doctor's records. Many denials turn on a single unmet criterion, such as a required prior treatment or a missing test result, that can be documented."
-          }
-        ],
-        "paragraphs": [
-          "You have a right to the documents the plan used in making the decision. Request them in the same letter that starts your appeal.",
-          "Compare the criteria with your doctor's records. Many denials turn on a single unmet criterion, such as a required prior treatment or a missing test result, that can be documented."
-        ]
-      },
-      {
-        "heading": "Know the deadlines and the clocks",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "For most group and individual plans, you have at least 180 days from the date of the denial notice to file an internal appeal. The plan must decide on a fixed timeline."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Type of request",
-              "Typical decision deadline"
-            ],
-            "rows": [
-              [
-                "Urgent care (delay could seriously jeopardize health)",
-                "As fast as medically required, and no later than 72 hours"
-              ],
-              [
-                "Pre-service (approval before treatment)",
-                "Within 30 days"
-              ],
-              [
-                "Post-service (payment after treatment)",
-                "Within 60 days"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Ask your doctor to state in writing when the matter is urgent, because that can trigger the faster timeline and, in many cases, an expedited external review at the same time."
-          }
-        ],
-        "paragraphs": [
-          "For most group and individual plans, you have at least 180 days from the date of the denial notice to file an internal appeal. The plan must decide on a fixed timeline.",
-          "Ask your doctor to state in writing when the matter is urgent, because that can trigger the faster timeline and, in many cases, an expedited external review at the same time."
-        ]
-      },
-      {
-        "heading": "Build the evidence file",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "A strong appeal packet is organized and short enough to be read. It usually includes:"
-          },
-          {
-            "type": "ol",
-            "items": [
-              "A one-page cover letter that states what you want, quotes the denial reason, and lists the enclosures.",
-              "A letter of medical necessity from the treating physician. It should state the diagnosis, treatments already tried and their results, why the requested care is appropriate for this patient, and what risks exist if care is delayed or refused.",
-              "The relevant medical records, labs, imaging and prior treatment history.",
-              "Published evidence: peer-reviewed studies, clinical practice guidelines from professional societies, and FDA labeling or approval status. For off-label drug use, indicate any support in recognized drug compendia.",
-              "A point-by-point response to the plan's criteria, mapping each element to a page of the record."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "When the plan says a treatment is experimental, the key question is its evidence standard. If a major specialty society's guideline recommends it, or the FDA has approved it for a related use with consistent support, say so and attach the document."
-          }
-        ],
-        "paragraphs": [
-          "A strong appeal packet is organized and short enough to be read. It usually includes:",
-          "When the plan says a treatment is experimental, the key question is its evidence standard. If a major specialty society's guideline recommends it, or the FDA has approved it for a related use with consistent support, say so and attach the document."
-        ]
-      },
-      {
-        "heading": "Use a peer-to-peer review",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Many insurers allow the treating doctor to speak directly with the plan's medical director before or during the appeal. Peer-to-peer discussions often succeed where letters do not, since a clinician can explain nuances. Ask your doctor's office to request one, and note the reference number."
-          }
-        ],
-        "paragraphs": [
-          "Many insurers allow the treating doctor to speak directly with the plan's medical director before or during the appeal. Peer-to-peer discussions often succeed where letters do not, since a clinician can explain nuances. Ask your doctor's office to request one, and note the reference number."
-        ]
-      },
-      {
-        "heading": "External review: an independent decision",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "If the plan upholds the denial at the final internal level, you can ask for an external review by an independent review organization. You generally have four months from the final internal denial to request it. For urgent situations, you can often request an expedited external review without finishing the internal appeal."
-          },
-          {
-            "type": "p",
-            "text": "The independent reviewer is not employed by your insurer and looks at the medical evidence afresh. For plans that must follow the federal process, the decision is binding on the plan. For fully insured plans, your state's insurance department typically oversees the process. For self-funded employer plans, check your plan documents and the federal process through the Department of Labor."
-          }
-        ],
-        "paragraphs": [
-          "If the plan upholds the denial at the final internal level, you can ask for an external review by an independent review organization. You generally have four months from the final internal denial to request it. For urgent situations, you can often request an expedited external review without finishing the internal appeal.",
-          "The independent reviewer is not employed by your insurer and looks at the medical evidence afresh. For plans that must follow the federal process, the decision is binding on the plan. For fully insured plans, your state's insurance department typically oversees the process. For self-funded employer plans, check your plan documents and the federal process through the Department of Labor."
-        ]
-      },
-      {
-        "heading": "Common reasons appeals succeed",
-        "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Reason",
-              "How it is shown"
-            ],
-            "rows": [
-              [
-                "The record already met the plan's own criteria",
-                "Page references to labs, imaging and prior treatment"
-              ],
-              [
-                "The plan applied the wrong standard",
-                "Contract wording compared with the criteria used"
-              ],
-              [
-                "Stronger evidence than the reviewer considered",
-                "Studies and guidelines, new test results"
-              ],
-              [
-                "The reviewer lacked relevant expertise",
-                "A request for a same-specialty reviewer"
-              ],
-              [
-                "The patient's condition changed",
-                "Updated records after the original denial"
-              ]
+              "List every open plan and its due dates in one place.",
+              "Set a personal limit, such as one or two plans at a time.",
+              "Check that the linked bank account will have money on each date, to avoid overdraft fees.",
+              "Do not pay instalments with a credit card you cannot clear in full.",
+              "Ask how refunds work: returning an item may not pause payments immediately."
             ]
           }
         ],
         "paragraphs": []
       },
       {
-        "heading": "Keep the process organized",
+        "heading": "If you are already behind",
         "blocks": [
           {
             "type": "p",
-            "text": "Use a single folder for the notice, your letters, the records and a log of each call. Send documents by a method with proof of delivery, and calendar every deadline. If a plan misses a required deadline, note it in your next letter and in any complaint to a regulator."
-          },
-          {
-            "type": "p",
-            "text": "If you are stuck, state insurance departments and the Department of Labor's benefits advisors can help explain your rights, and patient advocacy organizations for specific conditions often have appeal templates."
+            "text": "Contact the provider before the next due date and ask about a revised schedule. Pay rent, food, utilities and other essentials first. A nonprofit credit counselor can help you set an order for the rest."
           }
         ],
         "paragraphs": [
-          "Use a single folder for the notice, your letters, the records and a log of each call. Send documents by a method with proof of delivery, and calendar every deadline. If a plan misses a required deadline, note it in your next letter and in any complaint to a regulator.",
-          "If you are stuck, state insurance departments and the Department of Labor's benefits advisors can help explain your rights, and patient advocacy organizations for specific conditions often have appeal templates."
+          "Contact the provider before the next due date and ask about a revised schedule. Pay rent, food, utilities and other essentials first. A nonprofit credit counselor can help you set an order for the rest."
+        ]
+      },
+      {
+        "heading": "How a typical plan works",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "At checkout you choose instalments, give a payment card or bank account and often pay the first part immediately. The rest is collected automatically. Longer plans for larger purchases can work more like loans and may charge interest. The label on the button does not tell you which you are getting, so read the total amount payable, the number of payments and the dates."
+          }
+        ],
+        "paragraphs": [
+          "At checkout you choose instalments, give a payment card or bank account and often pay the first part immediately. The rest is collected automatically. Longer plans for larger purchases can work more like loans and may charge interest. The label on the button does not tell you which you are getting, so read the total amount payable, the number of payments and the dates."
+        ]
+      },
+      {
+        "heading": "The budget effect",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A $240 purchase shown as four payments of $60 can feel like a $60 purchase. It is not. Use a simple test before agreeing: would you buy this today if you had to pay $240 now? If the answer is no, the instalments are changing your decision, not your ability to afford it."
+          },
+          {
+            "type": "p",
+            "text": "Next, add the payments to your calendar beside rent, utilities and subscriptions. Compare them with your pay dates. A plan can be affordable over a month and still cause a shortfall in one particular week."
+          }
+        ],
+        "paragraphs": [
+          "A $240 purchase shown as four payments of $60 can feel like a $60 purchase. It is not. Use a simple test before agreeing: would you buy this today if you had to pay $240 now? If the answer is no, the instalments are changing your decision, not your ability to afford it.",
+          "Next, add the payments to your calendar beside rent, utilities and subscriptions. Compare them with your pay dates. A plan can be affordable over a month and still cause a shortfall in one particular week."
+        ]
+      },
+      {
+        "heading": "A two-week example",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose $600 is left after essential bills until your next pay day. The earlier table shows $280 due in the next round. That leaves $320 for food, transport and surprises. Add one more $400 purchase in four parts and another $100 comes due at checkout, leaving $220. Seeing the remainder is more useful than looking at any single instalment."
+          }
+        ],
+        "paragraphs": [
+          "Suppose $600 is left after essential bills until your next pay day. The earlier table shows $280 due in the next round. That leaves $320 for food, transport and surprises. Add one more $400 purchase in four parts and another $100 comes due at checkout, leaving $220. Seeing the remainder is more useful than looking at any single instalment."
+        ]
+      },
+      {
+        "heading": "Fees can stack",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A missed automatic payment may bring a late fee from the provider and an insufficient funds or overdraft fee from your bank. Some providers also pause your account. A $10 fee on a $30 instalment is large in relation to the amount. Check how many retries the provider makes and whether you can change the payment date in advance."
+          }
+        ],
+        "paragraphs": [
+          "A missed automatic payment may bring a late fee from the provider and an insufficient funds or overdraft fee from your bank. Some providers also pause your account. A $10 fee on a $30 instalment is large in relation to the amount. Check how many retries the provider makes and whether you can change the payment date in advance."
+        ]
+      },
+      {
+        "heading": "Returns and disputes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Keep the order confirmation and the return receipt. Tell both the store and the BNPL provider if goods do not arrive, are faulty or are returned. Ask whether payments continue while the case is open. Protections can differ from those on credit cards and vary by country, so read the dispute policy before buying something expensive."
+          }
+        ],
+        "paragraphs": [
+          "Keep the order confirmation and the return receipt. Tell both the store and the BNPL provider if goods do not arrive, are faulty or are returned. Ask whether payments continue while the case is open. Protections can differ from those on credit cards and vary by country, so read the dispute policy before buying something expensive."
+        ]
+      },
+      {
+        "heading": "Before a large loan application",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If you plan to apply for a mortgage or car loan, review open plans first. A lender may see instalments on your bank statements even where they do not appear on a credit report, and may count them when judging what you can repay. Finishing existing plans and avoiding new ones for a while keeps the picture simple."
+          }
+        ],
+        "paragraphs": [
+          "If you plan to apply for a mortgage or car loan, review open plans first. A lender may see instalments on your bank statements even where they do not appear on a credit report, and may count them when judging what you can repay. Finishing existing plans and avoiding new ones for a while keeps the picture simple."
+        ]
+      },
+      {
+        "heading": "Check your credit report",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Look for accounts you do not recognize, payments marked late in error and balances that should be zero. Dispute an error with the bureau and the company that supplied it, and keep copies. Accurate negative information generally cannot be removed just because a company offers to do it for a fee."
+          }
+        ],
+        "paragraphs": [
+          "Look for accounts you do not recognize, payments marked late in error and balances that should be zero. Dispute an error with the bureau and the company that supplied it, and keep copies. Accurate negative information generally cannot be removed just because a company offers to do it for a fee."
+        ]
+      },
+      {
+        "heading": "Habits that support a healthy score",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Pay every bill and instalment by its due date.",
+              "Keep card balances low compared with their limits.",
+              "Apply for new credit only when you need it.",
+              "Think before closing an old card with no annual fee, since it can affect available credit."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "No single action guarantees a particular score, and different models can produce different numbers for the same person."
+          }
+        ],
+        "paragraphs": [
+          "No single action guarantees a particular score, and different models can produce different numbers for the same person."
+        ]
+      },
+      {
+        "heading": "Alternatives to another plan",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Waiting is often the cheapest choice. Put the amount of each would-be instalment into a savings goal and buy when you have the total. For an urgent essential, compare the full cost of each way of paying, including fees and interest. Ask the seller or service provider about a direct payment arrangement."
+          }
+        ],
+        "paragraphs": [
+          "Waiting is often the cheapest choice. Put the amount of each would-be instalment into a savings goal and buy when you have the total. For an urgent essential, compare the full cost of each way of paying, including fees and interest. Ask the seller or service provider about a direct payment arrangement."
+        ]
+      },
+      {
+        "heading": "Catching up with several plans",
+        "blocks": [
+          {
+            "type": "ol",
+            "items": [
+              "Stop opening new plans.",
+              "List amounts, dates, fees and the account each payment comes from.",
+              "Cover essential living costs first.",
+              "Contact each provider before the next collection.",
+              "Tell your bank if you expect a debit to fail and ask about your options.",
+              "Seek nonprofit credit counseling if the list still does not fit your income."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Be honest with yourself about why the plans accumulated. If they were covering groceries or utilities, the underlying problem is a gap between income and costs, and a new instalment plan will move that gap to next month."
+          }
+        ],
+        "paragraphs": [
+          "Be honest with yourself about why the plans accumulated. If they were covering groceries or utilities, the underlying problem is a gap between income and costs, and a new instalment plan will move that gap to next month."
+        ]
+      },
+      {
+        "heading": "Questions to ask before you confirm",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Take one minute at checkout and answer these."
+          },
+          {
+            "type": "ul",
+            "items": [
+              "What is the total I will pay, including any interest or fee?",
+              "On which dates will money leave my account?",
+              "What happens if one payment fails?",
+              "Does this provider report to a credit bureau?",
+              "How does a return or partial refund change the schedule?",
+              "How many other plans do I already have open?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "If you cannot find an answer in the terms, treat that as a reason to pause and pay another way or wait."
+          }
+        ],
+        "paragraphs": [
+          "Take one minute at checkout and answer these.",
+          "If you cannot find an answer in the terms, treat that as a reason to pause and pay another way or wait."
+        ]
+      },
+      {
+        "heading": "Talking about it at home",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Shared finances make hidden instalments harder to manage, because one person may not know what is already due. Keep a single shared list with the item, the amount left and the final date. Agree on a price above which you talk before using a plan, such as $100. The goal is not to police each other. It is to make sure rent and groceries are not competing with payments that only one person remembers."
+          },
+          {
+            "type": "p",
+            "text": "Parents can use the same table to show teenagers that splitting a price does not reduce it. Ask them to add up what remains across several pretend purchases and compare the total with a month of pocket money or wages."
+          }
+        ],
+        "paragraphs": [
+          "Shared finances make hidden instalments harder to manage, because one person may not know what is already due. Keep a single shared list with the item, the amount left and the final date. Agree on a price above which you talk before using a plan, such as $100. The goal is not to police each other. It is to make sure rent and groceries are not competing with payments that only one person remembers.",
+          "Parents can use the same table to show teenagers that splitting a price does not reduce it. Ask them to add up what remains across several pretend purchases and compare the total with a month of pocket money or wages."
+        ]
+      },
+      {
+        "heading": "Seasonal shopping",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The end of the year is when small plans tend to pile up: gifts in December, travel soon after and sale items in between. Before January, list everything still owed and add it to your budget for the next two months. If the total is uncomfortable, pause new plans until it is paid. You can also start a sinking fund in January for next December, putting aside one twelfth of your gift budget each month. A $600 budget becomes $50 a month, with no instalments and no late fees."
+          }
+        ],
+        "paragraphs": [
+          "The end of the year is when small plans tend to pile up: gifts in December, travel soon after and sale items in between. Before January, list everything still owed and add it to your budget for the next two months. If the total is uncomfortable, pause new plans until it is paid. You can also start a sinking fund in January for next December, putting aside one twelfth of your gift budget each month. A $600 budget becomes $50 a month, with no instalments and no late fees."
+        ]
+      },
+      {
+        "heading": "A monthly ten-minute review",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Choose one day each month to open every provider's app and your bank statement. Match each collection to an item on your list and remove the plans that are finished. Look for duplicate charges, refunds that have not arrived and purchases you do not recognize. Then total what is still owed. If that number is higher than last month for the third time in a row, stop using new plans until it falls. Turn on payment reminders, and delete saved cards from shops where buying on impulse has been a problem."
+          }
+        ],
+        "paragraphs": [
+          "Choose one day each month to open every provider's app and your bank statement. Match each collection to an item on your list and remove the plans that are finished. Look for duplicate charges, refunds that have not arrived and purchases you do not recognize. Then total what is still owed. If that number is higher than last month for the third time in a row, stop using new plans until it falls. Turn on payment reminders, and delete saved cards from shops where buying on impulse has been a problem."
         ]
       }
     ],
     "faq": [
       {
-        "q": "Does a denial mean my doctor was wrong?",
-        "a": "No. A denial means the plan's reviewers believe its coverage criteria were not met. A doctor's letter that addresses those criteria directly is often what changes the outcome."
+        "q": "Is zero interest really free?",
+        "a": "It can be if you pay on time and there are no fees. Late, account or bank fees can change that."
       },
       {
-        "q": "Can I appeal if the treatment has already been given?",
-        "a": "Yes. A post-service appeal seeks payment for care already received, and the same evidence approach applies."
+        "q": "How do I check what was reported?",
+        "a": "Get your credit reports from the official channels in your country and dispute anything wrong. In the United States, AnnualCreditReport.com is the authorized site for free reports."
       },
       {
-        "q": "Do I need a lawyer?",
-        "a": "Many internal and external appeals succeed without one. For high-dollar or very complex cases, especially in employer plans, an attorney who handles benefits cases can help."
+        "q": "Does using BNPL build credit?",
+        "a": "Not necessarily. It depends on what the provider reports and which scoring model a lender uses."
       },
       {
-        "q": "What if my plan is a short-term plan?",
-        "a": "Short-term plans may not follow the same appeal protections. Check the plan documents for the exact process, and consider your state insurance department."
+        "q": "Can I remove my card to stop payments?",
+        "a": "That does not cancel what you owe. Speak to the provider first."
+      }
+    ]
+  },
+  {
+    "id": "credit-card-interest-after-rate-hikes",
+    "title": "Credit card interest after the 2026 rate hikes: what it costs you now",
+    "summary": "See how APR becomes a monthly charge and how much a bigger payment saves.",
+    "category": "claims",
+    "minutes": 8,
+    "updated": "2026-12-22",
+    "sections": [
+      {
+        "heading": "Why the Fed matters to your card",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Many cards have a variable APR tied to the prime rate, which usually moves with the Federal Reserve's target rate. The Fed raised its target twice in late 2026. Check recent statements to see whether your APR changed, and remember that your own credit profile and card terms matter too."
+          },
+          {
+            "type": "p",
+            "text": "A half-point rise adds only about $25 a year on a $5,000 balance. The bigger cost is the high starting rate."
+          }
+        ],
+        "paragraphs": [
+          "Many cards have a variable APR tied to the prime rate, which usually moves with the Federal Reserve's target rate. The Fed raised its target twice in late 2026. Check recent statements to see whether your APR changed, and remember that your own credit profile and card terms matter too.",
+          "A half-point rise adds only about $25 a year on a $5,000 balance. The bigger cost is the high starting rate."
+        ]
+      },
+      {
+        "heading": "How the charge is built",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Most issuers apply a daily rate to your average daily balance. As a simple estimate, divide the APR by 12. At 24% APR, a $5,000 balance costs about $100 in interest in one month."
+          }
+        ],
+        "paragraphs": [
+          "Most issuers apply a daily rate to your average daily balance. As a simple estimate, divide the APR by 12. At 24% APR, a $5,000 balance costs about $100 in interest in one month."
+        ]
+      },
+      {
+        "heading": "What your payment changes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "This example assumes 24% APR, a fixed monthly payment and no new purchases. Results are rounded."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Monthly payment",
+              "Time to clear",
+              "Total interest"
+            ],
+            "rows": [
+              [
+                "$150",
+                "About 56 months",
+                "About $3,300"
+              ],
+              [
+                "$250",
+                "About 26 months",
+                "About $1,450"
+              ],
+              [
+                "$400",
+                "About 15 months",
+                "About $800"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Moving from $150 to $250 saves roughly $1,850 and two and a half years. Minimum payments often shrink as the balance falls, which stretches repayment further."
+          }
+        ],
+        "paragraphs": [
+          "This example assumes 24% APR, a fixed monthly payment and no new purchases. Results are rounded.",
+          "Moving from $150 to $250 saves roughly $1,850 and two and a half years. Minimum payments often shrink as the balance falls, which stretches repayment further."
+        ]
+      },
+      {
+        "heading": "What to do this week",
+        "blocks": [
+          {
+            "type": "ol",
+            "items": [
+              "Find the APR, balance and payoff warning box on your statement.",
+              "Set automatic payment for at least the minimum, then add a fixed extra amount.",
+              "Ask the issuer for a lower rate. It costs nothing to ask.",
+              "Compare a balance transfer only after counting the fee and the rate after the promotion ends.",
+              "Pause new spending on the card while you pay it down."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "The grace period",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If you pay the full statement balance by the due date, many cards charge no interest on purchases. Once you carry a balance, you may lose that grace period until you pay in full again. Cash advances usually start charging interest at once."
+          }
+        ],
+        "paragraphs": [
+          "If you pay the full statement balance by the due date, many cards charge no interest on purchases. Once you carry a balance, you may lose that grace period until you pay in full again. Cash advances usually start charging interest at once."
+        ]
+      },
+      {
+        "heading": "A daily interest example",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An APR of 24% works out to a daily periodic rate of about 0.0658%. If your average daily balance is $5,000 over a 30-day cycle, the charge is about $98.63. A 31-day cycle costs a little more. Your card agreement explains the exact method, including how new purchases enter the average."
+          }
+        ],
+        "paragraphs": [
+          "An APR of 24% works out to a daily periodic rate of about 0.0658%. If your average daily balance is $5,000 over a 30-day cycle, the charge is about $98.63. A 31-day cycle costs a little more. Your card agreement explains the exact method, including how new purchases enter the average."
+        ]
+      },
+      {
+        "heading": "One card can have several rates",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Purchases, balance transfers and cash advances may each carry a different APR. A late payment can also trigger a higher penalty rate on some cards. Your statement lists the balances subject to each rate. Under United States rules, amounts paid above the minimum generally go to the highest-rate balance first, but promotional plans can have their own conditions, so read them."
+          }
+        ],
+        "paragraphs": [
+          "Purchases, balance transfers and cash advances may each carry a different APR. A late payment can also trigger a higher penalty rate on some cards. Your statement lists the balances subject to each rate. Under United States rules, amounts paid above the minimum generally go to the highest-rate balance first, but promotional plans can have their own conditions, so read them."
+        ]
+      },
+      {
+        "heading": "Deferred interest is not the same as 0% APR",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A true 0% APR offer charges no interest during the promotional period. A deferred interest offer, common with store financing, may charge interest back to the purchase date if any of the balance remains when the period ends. Look for wording such as \"if paid in full\". Divide the balance by the number of months left and pay at least that amount."
+          }
+        ],
+        "paragraphs": [
+          "A true 0% APR offer charges no interest during the promotional period. A deferred interest offer, common with store financing, may charge interest back to the purchase date if any of the balance remains when the period ends. Look for wording such as \"if paid in full\". Divide the balance by the number of months left and pay at least that amount."
+        ]
+      },
+      {
+        "heading": "Balance transfer math",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Say you move $5,000 to a card with 0% for 15 months and a 3% transfer fee. The fee is $150, so you owe $5,150. Clearing it inside the promotion takes about $344 a month. Compare that fee with about $100 of monthly interest on the old card."
+          },
+          {
+            "type": "p",
+            "text": "The transfer works only if you can meet the payment, avoid new debt on both cards and know the rate that applies afterwards. Approval and the credit limit are not guaranteed, so you may be able to move only part of the balance."
+          }
+        ],
+        "paragraphs": [
+          "Say you move $5,000 to a card with 0% for 15 months and a 3% transfer fee. The fee is $150, so you owe $5,150. Clearing it inside the promotion takes about $344 a month. Compare that fee with about $100 of monthly interest on the old card.",
+          "The transfer works only if you can meet the payment, avoid new debt on both cards and know the rate that applies afterwards. Approval and the credit limit are not guaranteed, so you may be able to move only part of the balance."
+        ]
+      },
+      {
+        "heading": "More than one card",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "List each balance, APR and minimum payment."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Card",
+              "Balance",
+              "APR",
+              "Estimated monthly interest"
+            ],
+            "rows": [
+              [
+                "Card A",
+                "$1,500",
+                "29%",
+                "$36"
+              ],
+              [
+                "Card B",
+                "$4,000",
+                "22%",
+                "$73"
+              ],
+              [
+                "Card C",
+                "$2,500",
+                "18%",
+                "$38"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pay every minimum, then send all extra money to Card A, which has the highest rate. When it is cleared, roll its payment to Card B. This is the avalanche method. If an early win keeps you motivated, targeting the smallest balance can also work. Here Card A is both."
+          }
+        ],
+        "paragraphs": [
+          "List each balance, APR and minimum payment.",
+          "Pay every minimum, then send all extra money to Card A, which has the highest rate. When it is cleared, roll its payment to Card B. This is the avalanche method. If an early win keeps you motivated, targeting the smallest balance can also work. Here Card A is both."
+        ]
+      },
+      {
+        "heading": "Find the extra payment",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A large overhaul is not required. Start with amounts you can identify."
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Cancel a subscription you no longer use.",
+              "Set a weekly limit for dining or delivery and move the unused part to the card.",
+              "Send part of a bonus, refund or side income straight to the balance.",
+              "Time the automatic payment for the day after your pay arrives."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Keep a small cash cushion while doing this. Without one, a car repair goes back on the card."
+          }
+        ],
+        "paragraphs": [
+          "A large overhaul is not required. Start with amounts you can identify.",
+          "Keep a small cash cushion while doing this. Without one, a car repair goes back on the card."
+        ]
+      },
+      {
+        "heading": "Asking for a lower rate",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Before calling, note your payment history, current APR and any offer you have seen elsewhere. You might say: \"I have been a customer for some time and I want to pay this balance down. Is there a lower rate or a temporary plan available?\" Ask how long it lasts, whether the account will be closed or restricted and whether it affects your credit report. Request the terms in writing."
+          }
+        ],
+        "paragraphs": [
+          "Before calling, note your payment history, current APR and any offer you have seen elsewhere. You might say: \"I have been a customer for some time and I want to pay this balance down. Is there a lower rate or a temporary plan available?\" Ask how long it lasts, whether the account will be closed or restricted and whether it affects your credit report. Request the terms in writing."
+        ]
+      },
+      {
+        "heading": "When you cannot pay the minimum",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Call the issuer before the due date and ask about hardship options. Protect housing, food, utilities and essential transport first. A nonprofit credit counselor can review your budget and explain a debt management plan. Be careful with any company that asks for large fees in advance, promises to erase accurate debt or tells you to stop paying without explaining the consequences."
+          }
+        ],
+        "paragraphs": [
+          "Call the issuer before the due date and ask about hardship options. Protect housing, food, utilities and essential transport first. A nonprofit credit counselor can review your budget and explain a debt management plan. Be careful with any company that asks for large fees in advance, promises to erase accurate debt or tells you to stop paying without explaining the consequences."
+        ]
+      },
+      {
+        "heading": "Check your statement every month",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Confirm that transactions are yours, the payment was credited and the APR matches what you expect. Dispute errors through the issuer's stated process and watch the deadline. Then record the balance. A simple monthly line showing it falling is useful evidence that the plan works, and a flat line tells you early that new spending is replacing what you repay."
+          }
+        ],
+        "paragraphs": [
+          "Confirm that transactions are yours, the payment was credited and the APR matches what you expect. Dispute errors through the issuer's stated process and watch the deadline. Then record the balance. A simple monthly line showing it falling is useful evidence that the plan works, and a flat line tells you early that new spending is replacing what you repay."
+        ]
+      },
+      {
+        "heading": "Follow one balance for six months",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Numbers are easier to trust when you can track them. This table starts with $5,000 at 24% APR, uses a simple 2% monthly charge and assumes a $400 payment with no new spending. Amounts are rounded to whole dollars."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Month",
+              "Interest",
+              "Payment",
+              "Balance after"
+            ],
+            "rows": [
+              [
+                "1",
+                "$100",
+                "$400",
+                "$4,700"
+              ],
+              [
+                "2",
+                "$94",
+                "$400",
+                "$4,394"
+              ],
+              [
+                "3",
+                "$88",
+                "$400",
+                "$4,082"
+              ],
+              [
+                "4",
+                "$82",
+                "$400",
+                "$3,764"
+              ],
+              [
+                "5",
+                "$75",
+                "$400",
+                "$3,439"
+              ],
+              [
+                "6",
+                "$69",
+                "$400",
+                "$3,108"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The interest share shrinks each month, so more of the same $400 reaches the balance. After six months you have paid $2,400 and reduced the debt by $1,892. The other $508 was interest. Your own statement will differ because of daily calculation, fees and cycle length."
+          }
+        ],
+        "paragraphs": [
+          "Numbers are easier to trust when you can track them. This table starts with $5,000 at 24% APR, uses a simple 2% monthly charge and assumes a $400 payment with no new spending. Amounts are rounded to whole dollars.",
+          "The interest share shrinks each month, so more of the same $400 reaches the balance. After six months you have paid $2,400 and reduced the debt by $1,892. The other $508 was interest. Your own statement will differ because of daily calculation, fees and cycle length."
+        ]
+      },
+      {
+        "heading": "Protect your progress",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The most common setback is paying a card down and then filling it again. Remove the card from shopping apps and digital wallets, and use money already in your account for daily purchases. Before an unavoidable expense, decide which cash will repay it. Once the balance is gone, redirect the old $400 payment to savings. The habit already exists, so the transfer is easier to keep than a new one. Within a few months you will have a buffer that reduces the need to borrow at all."
+          }
+        ],
+        "paragraphs": [
+          "The most common setback is paying a card down and then filling it again. Remove the card from shopping apps and digital wallets, and use money already in your account for daily purchases. Before an unavoidable expense, decide which cash will repay it. Once the balance is gone, redirect the old $400 payment to savings. The habit already exists, so the transfer is easier to keep than a new one. Within a few months you will have a buffer that reduces the need to borrow at all."
+        ]
+      },
+      {
+        "heading": "Should you use savings to clear the card?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "This is often worth considering, because savings usually earn far less than a card charges. On $2,000, a 4% yield is about $80 a year while 24% interest is about $480. Still, do not empty the account. Keep enough for the surprises that are most likely in your household, such as a car repair or a medical bill, and use the amount above that. If your income is unstable or a job loss looks possible, hold a larger cushion and pay the card from monthly cash flow instead."
+          }
+        ],
+        "paragraphs": [
+          "This is often worth considering, because savings usually earn far less than a card charges. On $2,000, a 4% yield is about $80 a year while 24% interest is about $480. Still, do not empty the account. Keep enough for the surprises that are most likely in your household, such as a car repair or a medical bill, and use the amount above that. If your income is unstable or a job loss looks possible, hold a larger cushion and pay the card from monthly cash flow instead."
+        ]
+      },
+      {
+        "heading": "Signs the plan needs a change",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Review after three months. If the balance has not fallen, check whether new purchases are replacing repayments, whether the fixed payment is being made and whether the APR has risen. If you are using the card for food or rent, a repayment target alone will not solve the gap. Revisit your budget, look for support you qualify for and speak with a nonprofit counselor early, while you still have more options."
+          }
+        ],
+        "paragraphs": [
+          "Review after three months. If the balance has not fallen, check whether new purchases are replacing repayments, whether the fixed payment is being made and whether the APR has risen. If you are using the card for food or rent, a repayment target alone will not solve the gap. Revisit your budget, look for support you qualify for and speak with a nonprofit counselor early, while you still have more options."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is it better to pay twice a month?",
+        "a": "It can reduce the average daily balance slightly. Paying more in total matters far more."
+      },
+      {
+        "q": "Should I close the card after paying it off?",
+        "a": "Not automatically. Closing it can raise your utilization. Weigh that against fees and the temptation to spend."
+      },
+      {
+        "q": "Does paying only the minimum count as paying on time?",
+        "a": "Yes, if it arrives by the due date, but interest continues to build on the unpaid balance."
+      },
+      {
+        "q": "Why was I charged interest after paying off my balance?",
+        "a": "Interest can accrue between the statement date and the day your payment arrives. Check the next statement."
+      }
+    ]
+  },
+  {
+    "id": "mortgage-fixed-vs-adjustable",
+    "title": "Fixed or adjustable mortgage when rates are rising?",
+    "summary": "Compare payment risk with a worked example and ask lenders the right questions.",
+    "category": "claims",
+    "minutes": 4,
+    "updated": "2026-12-22",
+    "sections": [
+      {
+        "heading": "The difference",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A fixed-rate mortgage keeps the same interest rate for the whole term. An adjustable-rate mortgage (ARM) usually starts with a fixed period, then resets at set intervals based on an index plus a margin. Mortgage rates are not set directly by the Fed, though they respond to inflation and rate expectations."
+          }
+        ],
+        "paragraphs": [
+          "A fixed-rate mortgage keeps the same interest rate for the whole term. An adjustable-rate mortgage (ARM) usually starts with a fixed period, then resets at set intervals based on an index plus a margin. Mortgage rates are not set directly by the Fed, though they respond to inflation and rate expectations."
+        ]
+      },
+      {
+        "heading": "What one point is worth",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a $300,000 loan over 30 years, principal and interest are about $1,799 a month at 6% and $1,996 at 7%. That is roughly $197 more each month. These are example rates, not current offers."
+          }
+        ],
+        "paragraphs": [
+          "For a $300,000 loan over 30 years, principal and interest are about $1,799 a month at 6% and $1,996 at 7%. That is roughly $197 more each month. These are example rates, not current offers."
+        ]
+      },
+      {
+        "heading": "Stress test an ARM",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose an ARM stays at 6% for five years, then resets to 8%. You would still owe about $279,000. Over the remaining 25 years, the payment would rise from about $1,799 to about $2,155. If your budget cannot absorb that $356 increase, the lower early rate is not worth much."
+          }
+        ],
+        "paragraphs": [
+          "Suppose an ARM stays at 6% for five years, then resets to 8%. You would still owe about $279,000. Over the remaining 25 years, the payment would rise from about $1,799 to about $2,155. If your budget cannot absorb that $356 increase, the lower early rate is not worth much."
+        ]
+      },
+      {
+        "heading": "Questions for every lender",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "How long is the first rate fixed, and how often does it change afterwards?",
+              "What index and margin are used?",
+              "What are the caps for the first reset, each later reset and the life of the loan?",
+              "Is there a prepayment penalty?",
+              "What are the points, fees and total cost over the years you expect to stay?"
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Do not count on refinancing",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A plan to refinance before the reset assumes that rates will be favorable, your home will hold its value and you will still qualify. Any of these can fail. Choose a loan you could keep."
+          }
+        ],
+        "paragraphs": [
+          "A plan to refinance before the reset assumes that rates will be favorable, your home will hold its value and you will still qualify. Any of these can fail. Choose a loan you could keep."
+        ]
+      },
+      {
+        "heading": "Which may suit you",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A fixed rate suits buyers who value a predictable payment and expect to stay for years. An ARM may suit someone who will very likely sell before the reset and can afford the worst case allowed by the caps if plans change."
+          }
+        ],
+        "paragraphs": [
+          "A fixed rate suits buyers who value a predictable payment and expect to stay for years. An ARM may suit someone who will very likely sell before the reset and can afford the worst case allowed by the caps if plans change."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a fixed rate mean my total housing payment never changes?",
+        "a": "No. Property taxes, insurance and association fees can still rise."
+      },
+      {
+        "q": "Are discount points worth paying?",
+        "a": "Divide their cost by the monthly saving to find the break-even month. Selling or refinancing earlier means you lose part of the benefit."
+      }
+    ]
+  },
+  {
+    "id": "ai-voice-clone-money-scams",
+    "title": "AI voice scams: a family plan to protect your money",
+    "summary": "Cloned voices and convincing messages make urgency more dangerous. Agree on your checks before a call comes.",
+    "category": "claims",
+    "minutes": 4,
+    "updated": "2026-12-22",
+    "sections": [
+      {
+        "heading": "What has changed",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Software can imitate a voice from a short recording, and fake messages no longer need to contain obvious mistakes. A call that sounds like your child or your boss is not proof of who is calling. The pattern behind the fraud is familiar: fear, urgency, secrecy and a payment that is hard to reverse."
+          }
+        ],
+        "paragraphs": [
+          "Software can imitate a voice from a short recording, and fake messages no longer need to contain obvious mistakes. A call that sounds like your child or your boss is not proof of who is calling. The pattern behind the fraud is familiar: fear, urgency, secrecy and a payment that is hard to reverse."
+        ]
+      },
+      {
+        "heading": "Warning signs",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "You are told to act immediately and not to tell anyone.",
+              "Payment is requested by gift card, cryptocurrency, wire transfer or cash courier.",
+              "A \"bank\" or \"government\" caller asks you to move money to a safe account.",
+              "You are asked to read out a one-time security code.",
+              "The contact resists you hanging up and calling back."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Set up a family plan",
+        "blocks": [
+          {
+            "type": "ol",
+            "items": [
+              "Choose a private code word and do not post or text it to new numbers.",
+              "Agree that anyone may hang up and call back on a saved number.",
+              "Name a second relative to contact if the first does not answer.",
+              "Agree that large or unusual transfers need a second person to check.",
+              "Turn on account alerts and multi-factor authentication, preferably an authenticator app or security key."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "If you already sent money",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Speed matters. Call your bank or payment provider through the number on your card or official website and ask them to stop or reverse the transaction. Change exposed passwords. Keep messages, numbers and receipts. In the United States, report to ReportFraud.ftc.gov and IC3.gov; elsewhere, contact your police or consumer agency."
+          },
+          {
+            "type": "p",
+            "text": "If personal details were exposed, consider a credit freeze. In the United States it is free and must be placed with each of the three major bureaus."
+          },
+          {
+            "type": "note",
+            "text": "Beware of anyone who offers to recover lost money for an upfront fee. That is often a second scam."
+          }
+        ],
+        "paragraphs": [
+          "Speed matters. Call your bank or payment provider through the number on your card or official website and ask them to stop or reverse the transaction. Change exposed passwords. Keep messages, numbers and receipts. In the United States, report to ReportFraud.ftc.gov and IC3.gov; elsewhere, contact your police or consumer agency.",
+          "If personal details were exposed, consider a credit freeze. In the United States it is free and must be placed with each of the three major bureaus."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I detect a cloned voice by listening?",
+        "a": "Do not rely on it. Verify through a separate channel."
+      },
+      {
+        "q": "Is caller ID reliable?",
+        "a": "No. Numbers can be faked."
       }
     ]
   }

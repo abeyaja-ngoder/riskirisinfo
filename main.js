@@ -602,8 +602,8 @@ function injectArticleSchema(lesson) {
       headline: lesson.title,
       description: lesson.summary,
       dateModified: lesson.updated,
-      author: { '@type': 'Organization', name: 'Insurance Insight Editorial Team' },
-      publisher: { '@type': 'Organization', name: 'Insurance Insight' },
+      author: { '@type': 'Organization', name: 'RiskIris Editorial Team' },
+      publisher: { '@type': 'Organization', name: 'RiskIris' },
       mainEntityOfPage: `${SITE_URL}/lesson/${lesson.id}`,
     },
     {
