@@ -341,141 +341,12 @@ export const ENROLLMENT_GUIDES = [
     ]
   },
   {
-    "id": "cd-ladder-2027",
-    "title": "CD ladder: how to lock in rates without locking up all your cash",
-    "summary": "A five-step ladder with a worked example, penalty math and the cases where it does not fit.",
-    "category": "enrollment",
-    "minutes": 4,
-    "updated": "2026-12-22",
-    "sections": [
-      {
-        "heading": "The idea",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "A certificate of deposit (CD), also called a term deposit, pays a fixed rate if you leave money for a set period. A ladder splits your cash across several terms, so part of it comes free at regular intervals. You do not have to guess where rates are heading."
-          }
-        ],
-        "paragraphs": [
-          "A certificate of deposit (CD), also called a term deposit, pays a fixed rate if you leave money for a set period. A ladder splits your cash across several terms, so part of it comes free at regular intervals. You do not have to guess where rates are heading."
-        ]
-      },
-      {
-        "heading": "A worked example",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Say you have $10,000 that you do not need for daily bills or emergencies. You split it into five parts."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Rung",
-              "Amount",
-              "Term",
-              "When it matures"
-            ],
-            "rows": [
-              [
-                "1",
-                "$2,000",
-                "6 months",
-                "Mid 2027"
-              ],
-              [
-                "2",
-                "$2,000",
-                "12 months",
-                "Early 2028"
-              ],
-              [
-                "3",
-                "$2,000",
-                "18 months",
-                "Mid 2028"
-              ],
-              [
-                "4",
-                "$2,000",
-                "24 months",
-                "Early 2029"
-              ],
-              [
-                "5",
-                "$2,000",
-                "30 months",
-                "Mid 2029"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "The table assumes you open the ladder in early 2027. When a rung matures, you either spend it on a planned cost or reinvest it at the longest term. If rates have risen, the maturing money earns the new rate. If they have fallen, the older rungs keep their higher fixed rate."
-          }
-        ],
-        "paragraphs": [
-          "Say you have $10,000 that you do not need for daily bills or emergencies. You split it into five parts.",
-          "The table assumes you open the ladder in early 2027. When a rung matures, you either spend it on a planned cost or reinvest it at the longest term. If rates have risen, the maturing money earns the new rate. If they have fallen, the older rungs keep their higher fixed rate."
-        ]
-      },
-      {
-        "heading": "Count the penalty before you buy",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Early withdrawal usually costs a number of months of interest. On $2,000 at an illustrative 4% a year, three months of interest is about $20 and six months is about $40. Some banks can take part of your principal if not enough interest has built up. Read the account disclosure."
-          }
-        ],
-        "paragraphs": [
-          "Early withdrawal usually costs a number of months of interest. On $2,000 at an illustrative 4% a year, three months of interest is about $20 and six months is about $40. Some banks can take part of your principal if not enough interest has built up. Read the account disclosure."
-        ]
-      },
-      {
-        "heading": "Terms to check",
-        "blocks": [
-          {
-            "type": "ul",
-            "items": [
-              "Auto-renewal: many CDs roll over unless you act within a short grace period. Put the date in your calendar.",
-              "Callable CDs: the bank may end them early, usually when that suits the bank.",
-              "Deposit insurance: verify the institution and stay within the coverage limit.",
-              "Tax: interest can be taxable in the year it is credited, even if you cannot withdraw it yet."
-            ]
-          }
-        ],
-        "paragraphs": []
-      },
-      {
-        "heading": "When a ladder is the wrong tool",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Skip it if you have no emergency fund, carry credit card debt or may need the whole sum on an unknown date. Paying off a card at 24% beats earning 4% on a deposit."
-          }
-        ],
-        "paragraphs": [
-          "Skip it if you have no emergency fund, carry credit card debt or may need the whole sum on an unknown date. Paying off a card at 24% beats earning 4% on a deposit."
-        ]
-      }
-    ],
-    "faq": [
-      {
-        "q": "Do I need five rungs?",
-        "a": "No. Two or three work well for smaller sums or nearer goals."
-      },
-      {
-        "q": "Is a ladder risk free?",
-        "a": "Insured deposits protect principal within limits, but inflation can still reduce what the money buys."
-      }
-    ]
-  },
-  {
     "id": "down-payment-plan-2027",
     "title": "Down payment plan for 2027: budget for the cash you need, not just 10% or 20%",
     "summary": "Add closing costs and a cushion to your target, then turn it into a monthly savings figure.",
     "category": "enrollment",
     "minutes": 4,
-    "updated": "2026-12-22",
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "The down payment is only part of it",
@@ -571,6 +442,123 @@ export const ENROLLMENT_GUIDES = [
               "Ask lenders what documents they need for your income type.",
               "Look up first-time buyer programs in your area and read their conditions.",
               "Request written loan estimates from several lenders and compare total costs."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "A three-year target",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Part",
+              "Amount"
+            ],
+            "rows": [
+              [
+                "10% down on a $300,000 home",
+                "$30,000"
+              ],
+              [
+                "Closing costs, assumed at 3%",
+                "$9,000"
+              ],
+              [
+                "Cash reserve",
+                "$6,000"
+              ],
+              [
+                "Total",
+                "$45,000"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "With $9,000 already saved, the $36,000 gap over 36 months is $1,000 a month. If that is too much, extend the date or lower the price and recalculate."
+          },
+          {
+            "type": "p",
+            "text": "Official guidance: the home buying section of consumerfinance.gov explains loan estimates and closing costs."
+          }
+        ],
+        "paragraphs": [
+          "With $9,000 already saved, the $36,000 gap over 36 months is $1,000 a month. If that is too much, extend the date or lower the price and recalculate.",
+          "Official guidance: the home buying section of consumerfinance.gov explains loan estimates and closing costs."
+        ]
+      },
+      {
+        "heading": "Ten percent or twenty percent down",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On a $300,000 home, assume a 30-year fixed loan at 6.5%. Principal and interest only:"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Down payment",
+              "Loan",
+              "Monthly payment"
+            ],
+            "rows": [
+              [
+                "10% ($30,000)",
+                "$270,000",
+                "about $1,707"
+              ],
+              [
+                "20% ($60,000)",
+                "$240,000",
+                "about $1,517"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The larger deposit lowers the payment by about $190, but uses another $30,000. In the United States, a conventional loan with less than 20% down usually also requires private mortgage insurance (PMI). You can generally ask to cancel it when the balance is scheduled to reach 80% of the original value, subject to conditions. Ask for the PMI cost in writing. Other countries and loan programs have different rules."
+          }
+        ],
+        "paragraphs": [
+          "On a $300,000 home, assume a 30-year fixed loan at 6.5%. Principal and interest only:",
+          "The larger deposit lowers the payment by about $190, but uses another $30,000. In the United States, a conventional loan with less than 20% down usually also requires private mortgage insurance (PMI). You can generally ask to cancel it when the balance is scheduled to reach 80% of the original value, subject to conditions. Ask for the PMI cost in writing. Other countries and loan programs have different rules."
+        ]
+      },
+      {
+        "heading": "The cost of waiting",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Saving longer is not free. If prices rose 3%, the $300,000 home would cost $309,000 a year later and a 10% deposit would be $30,900. Prices can also fall, and rent, interest rates and your income will change. Run your plan with rising, flat and falling prices instead of betting on one."
+          }
+        ],
+        "paragraphs": [
+          "Saving longer is not free. If prices rose 3%, the $300,000 home would cost $309,000 a year later and a 10% deposit would be $30,900. Prices can also fall, and rent, interest rates and your income will change. Run your plan with rising, flat and falling prices instead of betting on one."
+        ]
+      },
+      {
+        "heading": "Do not empty your reserve",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A home brings repairs that a landlord once paid for. A bigger down payment that leaves no cash can turn a broken boiler into card debt. Set your reserve aside first, then decide how large the deposit should be."
+          }
+        ],
+        "paragraphs": [
+          "A home brings repairs that a landlord once paid for. A bigger down payment that leaves no cash can turn a broken boiler into card debt. Set your reserve aside first, then decide how large the deposit should be."
+        ]
+      },
+      {
+        "heading": "Signals that you may not be ready",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "The payment only works if overtime or a bonus continues.",
+              "You expect to move within a few years, so buying and selling costs have little time to be recovered.",
+              "High-interest debt is still growing."
             ]
           }
         ],

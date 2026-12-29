@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="meta_title">RiskIris – Plain-English Personal Finance Guides</title>
-  <meta name="description" content="Plain-English personal finance guides: budgeting, saving, debt and credit, investing and retirement.">
+  <title>RiskIris – Plain-English Personal Finance Guides</title>
+  <meta name="description" content="Plain-English personal finance guides with worked examples.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" id="canonical" href="https://riskiris.info/">
   <meta property="og:type" content="website">
@@ -39,14 +39,12 @@
     </div>
   </header>
 
-  <main id="main" class="wrap">
-    <!-- HOME -->
-    <section data-view="home" aria-labelledby="home-title">
+  <main id="main" class="wrap"><section data-view="home" aria-labelledby="home-title">
       <h1 id="home-title" class="sr-only" data-i18n="hero_title">Money basics, explained without the jargon.</h1>
 
       <div class="home-top">
         <section class="home-col" aria-labelledby="popular-title">
-          <h2 class="col-title" id="popular-title" data-i18n="popular_heading">Popular guides</h2>
+          <h2 class="col-title" id="popular-title" data-i18n="popular_heading">Start here</h2>
           <div class="slider popular-slider" id="popular-slider" aria-labelledby="popular-title">
             <div class="slider-track" id="popular-list" aria-live="polite"></div>
             <div class="slider-controls">
@@ -88,12 +86,9 @@
         <ul class="topic-grid" id="topic-grid"></ul>
       </section>
 
-      <div id="category-sections"></div>
+      <div id="category-sections"><ul><li><a href="/lesson/emergency-fund-guide">How to build an emergency fund that actually holds up</a>: How much to save, where to keep it and how to get there on a tight budget, with a worked example.</li><li><a href="/lesson/inflation-and-your-money">Inflation and your money: protecting your buying power</a>: Understand real returns and decide where short-term and long-term money should sit.</li><li><a href="/lesson/savings-rates-after-fed-hikes">The Fed raised rates again: is your savings account keeping up?</a>: What the December 2026 rate increase means for savers, and a 20-minute check of your own account.</li><li><a href="/lesson/down-payment-plan-2027">Down payment plan for 2027: budget for the cash you need, not just 10% or 20%</a>: Add closing costs and a cushion to your target, then turn it into a monthly savings figure.</li><li><a href="/lesson/bnpl-and-credit-score">Buy now, pay later and your credit score: what to check before you tap</a>: Small instalments can add up. How to track them and why they may appear on your credit file.</li><li><a href="/lesson/credit-card-interest-after-rate-hikes">Credit card interest after the 2026 rate hikes: what it costs you now</a>: See how APR becomes a monthly charge and how much a bigger payment saves.</li><li><a href="/lesson/mortgage-fixed-vs-adjustable">Fixed or adjustable mortgage when rates are rising?</a>: Compare payment risk with a worked example and ask lenders the right questions.</li><li><a href="/lesson/ai-voice-clone-money-scams">AI voice scams: a family plan to protect your money</a>: Cloned voices and convincing messages make urgency more dangerous. Agree on your checks before a call comes.</li><li><a href="/lesson/index-fund-concentration-check">Is your index fund as diversified as you think?</a>: Hundreds of holdings can still lean on a few large companies. A short check before you add more.</li><li><a href="/lesson/bonds-when-rates-rise">Why bond funds can fall when interest rates rise</a>: Duration explained with simple numbers, plus how to match bonds to the date you need money.</li><li><a href="/lesson/risk-tolerance-stress-test">Stress test your portfolio before the market does</a>: Turn percentages into money to find a level of risk you can actually hold.</li><li><a href="/lesson/retirement-contribution-limits-2027">2027 401(k) and IRA limits: what to change before January</a>: The new IRS numbers, what they mean per paycheck and how to prioritize.</li><li><a href="/lesson/social-security-cola-2027">Social Security&#x27;s 3.6% raise for 2027: how to budget the real increase</a>: What the COLA means, why your deposit may differ and how to plan it.</li><li><a href="/lesson/retirement-withdrawal-sequence-risk">Retiring into a bad market: how the order of returns affects your savings</a>: Same average, different result. A worked example and practical ways to build flexibility.</li><li><a href="/lesson/average-return-vs-actual-return">Why an average return of zero can still lose you money</a>: The gap between the simple average and the compound return, and why big swings matter.</li><li><a href="/lesson/cash-flow-timing-gap">Enough income, empty account: fixing the cash-flow timing gap</a>: A monthly budget can balance while your account still runs short. A dated calendar shows where.</li><li><a href="/lesson/hidden-interest-in-monthly-payments">The hidden interest rate in paying monthly instead of yearly</a>: A small monthly surcharge can equal an expensive loan. How to work out the rate before you choose.</li><li><a href="/lesson/prepay-loan-or-keep-cash">Prepay a loan or keep the cash? Put a price on flexibility</a>: Paying early saves interest, but money sent to a lender may not come back when you need it.</li><li><a href="/lesson/real-raise-after-inflation-and-tax">Did your raise make you richer? Test it after tax and inflation</a>: A simple calculation that separates a bigger number on your payslip from more purchasing power.</li><li><a href="/lesson/true-hourly-pay-job-offer">Compare job offers by true hourly pay, not salary</a>: Commuting time and work costs can make the smaller salary the better deal.</li></ul></div>
 
-    </section>
-
-    <!-- LESSON LIST -->
-    <section data-view="lessons" aria-labelledby="lessons-title" hidden>
+    </section><section data-view="lessons" aria-labelledby="lessons-title" hidden>
       <p class="eyebrow" data-i18n="nav_guides">Guides</p>
       <h1 id="lessons-title" data-i18n="lessons_title">All lessons</h1>
       <p class="lead" data-i18n="lessons_intro">In-depth guides with worked examples, written in plain language.</p>
@@ -112,138 +107,8 @@
       </div>
 
       <p class="empty" id="lesson-empty" data-i18n="no_results" hidden>No lessons match your search.</p>
-      <div class="card-grid" id="lesson-list"></div>
-    </section>
-
-    <!-- LESSON DETAIL -->
-    <section data-view="lesson" aria-labelledby="lesson-title-el" hidden>
-      <a class="back-link" href="/lessons" data-i18n="lesson_back">Back to lessons</a>
-      <p class="eyebrow" id="lesson-cat"></p>
-      <h1 id="lesson-title-el"></h1>
-      <p class="meta" id="lesson-meta"></p>
-      <p class="lead" id="lesson-summary"></p>
-      <div class="lesson-body" id="lesson-body"></div>
-      <h2 class="section-title" data-i18n="faq_heading">Frequently asked questions</h2>
-      <div id="lesson-faq"></div>
-    </section>
-
-    <!-- ABOUT -->
-    <section data-view="about" aria-labelledby="about-title" hidden>
-      <p class="eyebrow" data-i18n="nav_about">About</p>
-      <h1 id="about-title" data-i18n="about_title">About RiskIris</h1>
-      <div class="card prose">
-        <h2 data-i18n="about_what_heading">What is RiskIris?</h2>
-        <p data-i18n="about_what_body">RiskIris publishes educational guides to personal finance. We explain budgeting, saving, debt and credit, investing and retirement in everyday language, with worked examples.</p>
-        <h2 data-i18n="about_disclaimer_heading">Not financial advice</h2>
-        <p data-i18n="about_disclaimer_body">RiskIris is an educational resource. We are not a bank, lender, broker or financial adviser. Nothing here is financial, legal or tax advice. Consider speaking with a qualified professional before making major decisions.</p>
-        <h2 data-i18n="about_privacy_heading">Privacy</h2>
-        <p data-i18n="about_privacy_body">We do not require an account, and we do not collect your email address unless you write to us.</p>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section data-view="contact" aria-labelledby="contact-title" hidden>
-      <p class="eyebrow" data-i18n="nav_contact">Contact</p>
-      <h1 id="contact-title" data-i18n="contact_title">Contact us</h1>
-      <p class="lead" data-i18n="contact_intro">Questions, feedback, or corrections? Send us a message.</p>
-      <form id="contact-form" class="card form-stack" novalidate>
-        <div class="field">
-          <label for="contact-name" data-i18n="contact_name">Name</label>
-          <input id="contact-name" type="text" autocomplete="name" data-i18n-placeholder="contact_name_placeholder" placeholder="Your name">
-          <p class="field-error" data-error-for="contact-name" role="alert"></p>
-        </div>
-        <div class="field">
-          <label for="contact-email" data-i18n="contact_email">Email</label>
-          <input id="contact-email" type="email" autocomplete="email" data-i18n-placeholder="contact_email_placeholder" placeholder="you@example.com">
-          <p class="field-error" data-error-for="contact-email" role="alert"></p>
-        </div>
-        <div class="field">
-          <label for="contact-message" data-i18n="contact_message">Message</label>
-          <textarea id="contact-message" rows="5" data-i18n-placeholder="contact_message_placeholder" placeholder="How can we help?"></textarea>
-          <p class="field-error" data-error-for="contact-message" role="alert"></p>
-        </div>
-        <button type="submit" class="btn btn-primary" data-i18n="contact_send">Send message</button>
-        <p class="form-msg" id="contact-msg" role="status" aria-live="polite"></p>
-        <p class="meta" id="contact-direct"></p>
-      </form>
-    </section>
-
-    <!-- EDITORIAL POLICY -->
-    <section data-view="editorial" aria-labelledby="editorial-title" hidden>
-      <p class="eyebrow" data-i18n="nav_editorial">Editorial Policy</p>
-      <h1 id="editorial-title" data-i18n="editorial_title">Editorial Policy</h1>
-      <p class="lead" data-i18n="editorial_intro">How we approach, update and correct the articles on RiskIris.</p>
-      <div class="card prose">
-        <h2 data-i18n="editorial_purpose_heading">Our purpose</h2>
-        <p data-i18n="editorial_purpose_body">RiskIris explains personal finance in plain language so readers can understand their options. We cover money basics, saving, debt and credit, investing and retirement.</p>
-        <h2 data-i18n="editorial_sources_heading">Examples and sources</h2>
-        <p data-i18n="editorial_sources_body">Our articles explain general financial concepts. Figures in worked examples are illustrative assumptions, not quotes or forecasts. Rules differ by country, so confirm details with your regulator, tax authority or provider.</p>
-        <h2 data-i18n="editorial_review_heading">Updates</h2>
-        <p data-i18n="editorial_review_body">Each article shows the date it was last updated. We revise articles when we find errors or unclear explanations.</p>
-        <h2 data-i18n="editorial_corrections_heading">Corrections</h2>
-        <p data-i18n="editorial_corrections_body">If you spot an error, tell us at contact@riskiris.info. We fix confirmed errors as soon as we can and note significant changes on the lesson.</p>
-        <h2 data-i18n="editorial_independence_heading">Independence</h2>
-        <p data-i18n="editorial_independence_body">Our articles are educational. We do not sell financial products, and we do not accept payment to recommend a specific provider or product. Advertising, when shown, is kept separate from editorial content.</p>
-      </div>
-    </section>
-
-    <!-- PRIVACY POLICY -->
-    <section data-view="privacy" aria-labelledby="privacy-title" hidden>
-      <p class="eyebrow" data-i18n="nav_privacy">Privacy Policy</p>
-      <h1 id="privacy-title" data-i18n="privacy_title">Privacy Policy</h1>
-      <p class="lead" data-i18n="privacy_intro">What information we collect, why, and how you can control it.</p>
-      <div class="card prose">
-        <h2 data-i18n="privacy_collect_heading">Information we collect</h2>
-        <p data-i18n="privacy_collect_body">RiskIris does not require an account. If you send a contact message, we receive the name, email address and message you write. We do not ask for account numbers, passwords or other sensitive personal data.</p>
-        <h2 data-i18n="privacy_storage_heading">Where data is stored</h2>
-        <p data-i18n="privacy_storage_body">Contact messages are sent through your own email app, and we do not store them on the site. We do not keep an account, profile or reading history about you.</p>
-        <h2 data-i18n="privacy_ads_heading">Advertising and cookies</h2>
-        <p data-i18n="privacy_ads_body">Advertising partners, such as Google AdSense, may use cookies or similar technology to show ads and measure performance. You can manage ad personalization in your browser settings and in Google's ad settings.</p>
-        <h2 data-i18n="privacy_rights_heading">Your choices</h2>
-        <p data-i18n="privacy_rights_body">You can ask us to delete any information you sent us by writing to contact@riskiris.info.</p>
-        <h2 data-i18n="privacy_changes_heading">Changes to this policy</h2>
-        <p data-i18n="privacy_changes_body">We may update this policy when our practices change. Important changes will be noted on this page.</p>
-      </div>
-    </section>
-
-    <!-- TERMS OF USE -->
-    <section data-view="terms" aria-labelledby="terms-title" hidden>
-      <p class="eyebrow" data-i18n="nav_terms">Terms of Use</p>
-      <h1 id="terms-title" data-i18n="terms_title">Terms of Use</h1>
-      <p class="lead" data-i18n="terms_intro">The rules for using RiskIris.</p>
-      <div class="card prose">
-        <h2 data-i18n="terms_use_heading">Using the site</h2>
-        <p data-i18n="terms_use_body">RiskIris is free to read for personal, non-commercial use. Do not misuse the site, interfere with how it works, or copy large parts of our lessons without permission. You may quote short passages with a link back to the lesson.</p>
-        <h2 data-i18n="terms_info_heading">Information only</h2>
-        <p data-i18n="terms_info_body">Content on this site is general education. It is not investment, legal, tax or financial advice, and it does not create a professional relationship. See our Disclaimer for more.</p>
-        <h2 data-i18n="terms_accuracy_heading">Accuracy</h2>
-        <p data-i18n="terms_accuracy_body">We work to keep articles accurate, but financial rules and products vary and change. We do not guarantee that every detail applies to your situation or is complete.</p>
-        <h2 data-i18n="terms_links_heading">Links to other sites</h2>
-        <p data-i18n="terms_links_body">The site may link to third-party websites. We do not control them and are not responsible for their content or practices.</p>
-        <h2 data-i18n="terms_liability_heading">Limitation of liability</h2>
-        <p data-i18n="terms_liability_body">To the fullest extent the law allows, RiskIris is not liable for losses that result from using or relying on the site. Your use of the site is at your own risk.</p>
-        <h2 data-i18n="terms_changes_heading">Changes</h2>
-        <p data-i18n="terms_changes_body">We may update these terms. Continued use of the site after an update means you accept the revised terms.</p>
-      </div>
-    </section>
-
-    <!-- DISCLAIMER -->
-    <section data-view="disclaimer" aria-labelledby="disclaimer-title" hidden>
-      <p class="eyebrow" data-i18n="nav_disclaimer">Disclaimer</p>
-      <h1 id="disclaimer-title" data-i18n="disclaimer_title">Disclaimer</h1>
-      <p class="lead" data-i18n="disclaimer_intro">Please read this before you make any decision based on our lessons.</p>
-      <div class="card prose">
-        <h2 data-i18n="disclaimer_not_advice_heading">Not professional advice</h2>
-        <p data-i18n="disclaimer_not_advice_body">RiskIris is an educational resource. We are not a bank, lender, broker, lawyer or financial adviser. Nothing on this site is a recommendation to buy or sell any financial product.</p>
-        <h2 data-i18n="disclaimer_policy_heading">Your circumstances come first</h2>
-        <p data-i18n="disclaimer_policy_body">Your income, goals, obligations and local rules affect what suits you. Read product terms carefully and ask a qualified professional when something is unclear.</p>
-        <h2 data-i18n="disclaimer_figures_heading">Examples and figures</h2>
-        <p data-i18n="disclaimer_figures_body">Examples, rates and returns are simplified for teaching. Real costs and results vary, and investments can lose value.</p>
-        <h2 data-i18n="disclaimer_claims_heading">Urgent money problems</h2>
-        <p data-i18n="disclaimer_claims_body">For suspected fraud or missed payments, contact your bank, lender or the relevant authority directly. Do not rely on this site for urgent decisions.</p>
-      </div>
-    </section>
-  </main>
+      <div class="card-grid" id="lesson-list"><ul><li><a href="/lesson/emergency-fund-guide">How to build an emergency fund that actually holds up</a>: How much to save, where to keep it and how to get there on a tight budget, with a worked example.</li><li><a href="/lesson/inflation-and-your-money">Inflation and your money: protecting your buying power</a>: Understand real returns and decide where short-term and long-term money should sit.</li><li><a href="/lesson/savings-rates-after-fed-hikes">The Fed raised rates again: is your savings account keeping up?</a>: What the December 2026 rate increase means for savers, and a 20-minute check of your own account.</li><li><a href="/lesson/down-payment-plan-2027">Down payment plan for 2027: budget for the cash you need, not just 10% or 20%</a>: Add closing costs and a cushion to your target, then turn it into a monthly savings figure.</li><li><a href="/lesson/bnpl-and-credit-score">Buy now, pay later and your credit score: what to check before you tap</a>: Small instalments can add up. How to track them and why they may appear on your credit file.</li><li><a href="/lesson/credit-card-interest-after-rate-hikes">Credit card interest after the 2026 rate hikes: what it costs you now</a>: See how APR becomes a monthly charge and how much a bigger payment saves.</li><li><a href="/lesson/mortgage-fixed-vs-adjustable">Fixed or adjustable mortgage when rates are rising?</a>: Compare payment risk with a worked example and ask lenders the right questions.</li><li><a href="/lesson/ai-voice-clone-money-scams">AI voice scams: a family plan to protect your money</a>: Cloned voices and convincing messages make urgency more dangerous. Agree on your checks before a call comes.</li><li><a href="/lesson/index-fund-concentration-check">Is your index fund as diversified as you think?</a>: Hundreds of holdings can still lean on a few large companies. A short check before you add more.</li><li><a href="/lesson/bonds-when-rates-rise">Why bond funds can fall when interest rates rise</a>: Duration explained with simple numbers, plus how to match bonds to the date you need money.</li><li><a href="/lesson/risk-tolerance-stress-test">Stress test your portfolio before the market does</a>: Turn percentages into money to find a level of risk you can actually hold.</li><li><a href="/lesson/retirement-contribution-limits-2027">2027 401(k) and IRA limits: what to change before January</a>: The new IRS numbers, what they mean per paycheck and how to prioritize.</li><li><a href="/lesson/social-security-cola-2027">Social Security&#x27;s 3.6% raise for 2027: how to budget the real increase</a>: What the COLA means, why your deposit may differ and how to plan it.</li><li><a href="/lesson/retirement-withdrawal-sequence-risk">Retiring into a bad market: how the order of returns affects your savings</a>: Same average, different result. A worked example and practical ways to build flexibility.</li><li><a href="/lesson/average-return-vs-actual-return">Why an average return of zero can still lose you money</a>: The gap between the simple average and the compound return, and why big swings matter.</li><li><a href="/lesson/cash-flow-timing-gap">Enough income, empty account: fixing the cash-flow timing gap</a>: A monthly budget can balance while your account still runs short. A dated calendar shows where.</li><li><a href="/lesson/hidden-interest-in-monthly-payments">The hidden interest rate in paying monthly instead of yearly</a>: A small monthly surcharge can equal an expensive loan. How to work out the rate before you choose.</li><li><a href="/lesson/prepay-loan-or-keep-cash">Prepay a loan or keep the cash? Put a price on flexibility</a>: Paying early saves interest, but money sent to a lender may not come back when you need it.</li><li><a href="/lesson/real-raise-after-inflation-and-tax">Did your raise make you richer? Test it after tax and inflation</a>: A simple calculation that separates a bigger number on your payslip from more purchasing power.</li><li><a href="/lesson/true-hourly-pay-job-offer">Compare job offers by true hourly pay, not salary</a>: Commuting time and work costs can make the smaller salary the better deal.</li></ul></div>
+    </section></main>
 
   <footer class="site-footer">
     <div class="wrap">

@@ -1,12 +1,6 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
-  ],
   "redirects": [
     {
       "source": "/lesson/choosing-savings-account",
@@ -15,7 +9,7 @@
     },
     {
       "source": "/lesson/term-deposits",
-      "destination": "/lesson/cd-ladder-2027",
+      "destination": "/lesson/savings-rates-after-fed-hikes",
       "permanent": false
     },
     {
@@ -71,6 +65,36 @@
     {
       "source": "/lesson/retirement-withdrawals",
       "destination": "/lesson/retirement-withdrawal-sequence-risk",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/sinking-funds",
+      "destination": "/lesson/cash-flow-timing-gap",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/how-to-calculate-net-worth",
+      "destination": "/lessons",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/cd-ladder-2027",
+      "destination": "/lesson/savings-rates-after-fed-hikes",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/compound-interest-explained",
+      "destination": "/lesson/average-return-vs-actual-return",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/budget-50-30-20",
+      "destination": "/lesson/cash-flow-timing-gap",
+      "permanent": false
+    },
+    {
+      "source": "/lesson/debt-snowball-vs-avalanche",
+      "destination": "/lesson/prepay-loan-or-keep-cash",
       "permanent": false
     }
   ]

@@ -127,363 +127,12 @@ export const BASICS_GUIDES = [
     ]
   },
   {
-    "id": "budget-50-30-20",
-    "title": "The 50/30/20 budget: how to use it and when to change it",
-    "summary": "Split take-home pay into needs, wants and savings, with a worked example and fixes for tight months.",
-    "category": "basics",
-    "minutes": 4,
-    "updated": "2026-12-22",
-    "sections": [
-      {
-        "heading": "The basic split",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "The 50/30/20 rule divides take-home pay into three groups: about 50% for needs, 30% for wants and 20% for saving and extra debt payments. It is a starting point, not a law. Its strength is that you track three totals instead of dozens of categories."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Group",
-              "What belongs there",
-              "On $4,000 a month"
-            ],
-            "rows": [
-              [
-                "Needs",
-                "Housing, groceries, utilities, transport, insurance, minimum debt payments",
-                "$2,000"
-              ],
-              [
-                "Wants",
-                "Dining out, hobbies, streaming, travel",
-                "$1,200"
-              ],
-              [
-                "Saving",
-                "Emergency fund, investments, extra debt payments",
-                "$800"
-              ]
-            ]
-          }
-        ],
-        "paragraphs": [
-          "The 50/30/20 rule divides take-home pay into three groups: about 50% for needs, 30% for wants and 20% for saving and extra debt payments. It is a starting point, not a law. Its strength is that you track three totals instead of dozens of categories."
-        ]
-      },
-      {
-        "heading": "Set it up in one evening",
-        "blocks": [
-          {
-            "type": "ol",
-            "items": [
-              "Collect the last three months of bank and card statements.",
-              "Label every transaction as a need, want or saving.",
-              "Average each group and compare it with the targets.",
-              "Choose one or two changes, not ten.",
-              "Automate the saving share on payday."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "The hard part is being honest about the line between needs and wants. A phone plan may be a need, while the premium upgrade on it is a want."
-          }
-        ],
-        "paragraphs": [
-          "The hard part is being honest about the line between needs and wants. A phone plan may be a need, while the premium upgrade on it is a want."
-        ]
-      },
-      {
-        "heading": "When the numbers do not fit",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "In expensive cities or on lower incomes, needs can exceed 50% on their own. Try 60/25/15 or even 70/20/10, and raise the saving share as income grows. Look first at large fixed costs such as housing and transport, because one change there can outweigh months of skipping small treats. If income is irregular, budget from a cautious baseline month and put any surplus into a buffer."
-          }
-        ],
-        "paragraphs": [
-          "In expensive cities or on lower incomes, needs can exceed 50% on their own. Try 60/25/15 or even 70/20/10, and raise the saving share as income grows. Look first at large fixed costs such as housing and transport, because one change there can outweigh months of skipping small treats. If income is irregular, budget from a cautious baseline month and put any surplus into a buffer."
-        ]
-      },
-      {
-        "heading": "Review without guilt",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Check the totals once a month for twenty minutes. A month over target is information: decide whether it was a one-off or whether the plan needs adjusting. A budget you can live with for a year beats a strict one that lasts two weeks."
-          }
-        ],
-        "paragraphs": [
-          "Check the totals once a month for twenty minutes. A month over target is information: decide whether it was a one-off or whether the plan needs adjusting. A budget you can live with for a year beats a strict one that lasts two weeks."
-        ]
-      }
-    ],
-    "faq": [
-      {
-        "q": "Should I use gross or net income?",
-        "a": "Use take-home pay. If retirement money is deducted before you receive it, you can add it back and count it as saving."
-      },
-      {
-        "q": "Where do minimum debt payments go?",
-        "a": "Under needs. Payments above the minimum count toward the 20%."
-      }
-    ]
-  },
-  {
-    "id": "sinking-funds",
-    "title": "Sinking funds: stop predictable bills from becoming emergencies",
-    "summary": "Turn yearly and irregular costs into small monthly amounts you can plan for.",
-    "category": "basics",
-    "minutes": 3,
-    "updated": "2026-12-22",
-    "sections": [
-      {
-        "heading": "The problem they solve",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Many budget blowups are not surprises. Insurance renewals, school fees, holidays and car servicing arrive every year. A sinking fund saves for them in advance, so your emergency fund stays for true emergencies."
-          }
-        ],
-        "paragraphs": [
-          "Many budget blowups are not surprises. Insurance renewals, school fees, holidays and car servicing arrive every year. A sinking fund saves for them in advance, so your emergency fund stays for true emergencies."
-        ]
-      },
-      {
-        "heading": "How to calculate the monthly amount",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Divide each expected cost by the number of months until it is due."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Goal",
-              "Yearly cost",
-              "Monthly"
-            ],
-            "rows": [
-              [
-                "Car insurance",
-                "$900",
-                "$75"
-              ],
-              [
-                "Gifts",
-                "$600",
-                "$50"
-              ],
-              [
-                "Car maintenance",
-                "$600",
-                "$50"
-              ],
-              [
-                "Vacation",
-                "$1,200",
-                "$100"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "The total is $3,300 a year, or $275 a month. If a bill is only four months away, divide by four this time, then by twelve for the next cycle."
-          }
-        ],
-        "paragraphs": [
-          "Divide each expected cost by the number of months until it is due.",
-          "The total is $3,300 a year, or $275 a month. If a bill is only four months away, divide by four this time, then by twelve for the next cycle."
-        ]
-      },
-      {
-        "heading": "Keeping it simple",
-        "blocks": [
-          {
-            "type": "ul",
-            "items": [
-              "Use one insured savings account with a short list showing how much belongs to each goal.",
-              "Some banks offer labeled sub-accounts, which make the balances easy to see.",
-              "Schedule one automatic transfer for the total.",
-              "Once a year, update costs that have risen."
-            ]
-          }
-        ],
-        "paragraphs": []
-      },
-      {
-        "heading": "If you cannot fund everything",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Rank goals by consequence. Required bills such as insurance and taxes come first, necessary maintenance second and flexible spending last. Lowering the vacation target is better than borrowing for the insurance bill."
-          }
-        ],
-        "paragraphs": [
-          "Rank goals by consequence. Required bills such as insurance and taxes come first, necessary maintenance second and flexible spending last. Lowering the vacation target is better than borrowing for the insurance bill."
-        ]
-      },
-      {
-        "heading": "A year-start setup",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Look through the last twelve months of bank and card statements and mark every payment that did not happen monthly. Those are your candidates. Add a small margin for price increases, for example by saving $80 a month for a bill that was $900 last year, which builds $960. Then compare the total with your budget before setting the transfer. If it does not fit, you have learned about the shortfall months early, while you can still shop for a cheaper policy or scale back a plan."
-          }
-        ],
-        "paragraphs": [
-          "Look through the last twelve months of bank and card statements and mark every payment that did not happen monthly. Those are your candidates. Add a small margin for price increases, for example by saving $80 a month for a bill that was $900 last year, which builds $960. Then compare the total with your budget before setting the transfer. If it does not fit, you have learned about the shortfall months early, while you can still shop for a cheaper policy or scale back a plan."
-        ]
-      }
-    ],
-    "faq": [
-      {
-        "q": "How is this different from an emergency fund?",
-        "a": "A sinking fund covers costs you expect. An emergency fund covers costs you cannot predict."
-      },
-      {
-        "q": "What happens to leftover money?",
-        "a": "Keep it for the next cycle or move it to your highest priority goal."
-      }
-    ]
-  },
-  {
-    "id": "how-to-calculate-net-worth",
-    "title": "How to calculate your net worth and what it tells you",
-    "summary": "A simple balance sheet for your household, with a worked example and ways to improve the trend.",
-    "category": "basics",
-    "minutes": 3,
-    "updated": "2026-12-22",
-    "sections": [
-      {
-        "heading": "The formula",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Net worth is what you own minus what you owe. Income shows what flows in; net worth shows what you have kept."
-          }
-        ],
-        "paragraphs": [
-          "Net worth is what you own minus what you owe. Income shows what flows in; net worth shows what you have kept."
-        ]
-      },
-      {
-        "heading": "A worked example",
-        "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Assets",
-              "Value",
-              "Debts",
-              "Balance"
-            ],
-            "rows": [
-              [
-                "Cash",
-                "$5,000",
-                "Mortgage",
-                "$200,000"
-              ],
-              [
-                "Retirement account",
-                "$20,000",
-                "Car loan",
-                "$8,000"
-              ],
-              [
-                "Car",
-                "$12,000",
-                "Credit cards",
-                "$3,000"
-              ],
-              [
-                "Home",
-                "$250,000",
-                "",
-                ""
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Assets total $287,000 and debts total $211,000, so net worth is $76,000."
-          }
-        ],
-        "paragraphs": [
-          "Assets total $287,000 and debts total $211,000, so net worth is $76,000."
-        ]
-      },
-      {
-        "heading": "Value things conservatively",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Use current balances for accounts and loans. For a home or car, use a realistic selling price, not what you paid. Leave out furniture and clothing, which rarely sell for much. It also helps to track liquid money separately: a home adds to net worth but cannot easily pay next week's bill."
-          }
-        ],
-        "paragraphs": [
-          "Use current balances for accounts and loans. For a home or car, use a realistic selling price, not what you paid. Leave out furniture and clothing, which rarely sell for much. It also helps to track liquid money separately: a home adds to net worth but cannot easily pay next week's bill."
-        ]
-      },
-      {
-        "heading": "Reading the result",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "A negative figure is common early in a career, especially with student loans. The direction over time matters more than comparison with others. Record it every three or six months in the same way. Short-term market swings will move the number, so look at the trend over several years."
-          }
-        ],
-        "paragraphs": [
-          "A negative figure is common early in a career, especially with student loans. The direction over time matters more than comparison with others. Record it every three or six months in the same way. Short-term market swings will move the number, so look at the trend over several years."
-        ]
-      },
-      {
-        "heading": "Ways to improve it",
-        "blocks": [
-          {
-            "type": "ol",
-            "items": [
-              "Pay down high-interest debt.",
-              "Save or invest a fixed share of each raise.",
-              "Avoid large loans on things that lose value quickly.",
-              "Protect what you have with suitable insurance."
-            ]
-          }
-        ],
-        "paragraphs": []
-      },
-      {
-        "heading": "Track the trend, not one number",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Record your figures on the same day once or twice a year. Use realistic resale values for cars and belongings, and do not count future income as an asset. A falling result can come from lower market prices rather than your habits, so note the reason next to each entry. Also separate money you can reach quickly, such as savings, from value tied up in a home or retirement account. A household can have a high net worth and still struggle to pay an unexpected bill."
-          }
-        ],
-        "paragraphs": [
-          "Record your figures on the same day once or twice a year. Use realistic resale values for cars and belongings, and do not count future income as an asset. A falling result can come from lower market prices rather than your habits, so note the reason next to each entry. Also separate money you can reach quickly, such as savings, from value tied up in a home or retirement account. A household can have a high net worth and still struggle to pay an unexpected bill."
-        ]
-      }
-    ],
-    "faq": [
-      {
-        "q": "Is a car an asset?",
-        "a": "Yes, at its resale value, with any loan listed as a debt."
-      },
-      {
-        "q": "Should I include a future pension?",
-        "a": "Note it separately unless you have a clear current account value."
-      }
-    ]
-  },
-  {
     "id": "inflation-and-your-money",
     "title": "Inflation and your money: protecting your buying power",
     "summary": "Understand real returns and decide where short-term and long-term money should sit.",
     "category": "basics",
     "minutes": 3,
-    "updated": "2026-12-22",
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "What inflation does",
@@ -572,6 +221,108 @@ export const BASICS_GUIDES = [
         "paragraphs": [
           "Pick your five largest spending categories and compare what you paid over the last three months with the same months a year earlier. For example, if the same basket of essentials rose from $2,000 to $2,100, your increase was 5%. A 4% savings yield would not keep pace with that before tax. Use the result to renegotiate bills, adjust sinking funds and review your income, rather than taking more investment risk with money you need soon."
         ]
+      },
+      {
+        "heading": "What 3% does over ten years",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If prices rise 3% a year, $10,000 held in cash for ten years buys about what $7,400 buys today. If savings earn 4% while prices rise 3%, the real gain before tax is only about 1% a year."
+          },
+          {
+            "type": "ol",
+            "items": [
+              "Compare your spending now with the same month last year.",
+              "Separate price increases from extra purchases.",
+              "Review the rate on your savings."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Official source: the Consumer Price Index from the Bureau of Labor Statistics (bls.gov). Outside the US, use your national statistics office."
+          }
+        ],
+        "paragraphs": [
+          "If prices rise 3% a year, $10,000 held in cash for ten years buys about what $7,400 buys today. If savings earn 4% while prices rise 3%, the real gain before tax is only about 1% a year.",
+          "Official source: the Consumer Price Index from the Bureau of Labor Statistics (bls.gov). Outside the US, use your national statistics office."
+        ]
+      },
+      {
+        "heading": "Why prices rise",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Economists often describe three forces. Demand can grow faster than the economy can supply goods. Production costs, such as energy or wages, can rise and be passed on. Expectations matter too: firms and workers who expect higher prices may set prices and pay accordingly. These forces often act together, so one price jump rarely has a single cause."
+          }
+        ],
+        "paragraphs": [
+          "Economists often describe three forces. Demand can grow faster than the economy can supply goods. Production costs, such as energy or wages, can rise and be passed on. Expectations matter too: firms and workers who expect higher prices may set prices and pay accordingly. These forces often act together, so one price jump rarely has a single cause."
+        ]
+      },
+      {
+        "heading": "Build a personal inflation rate",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Weight each price change by its share of your spending. The figures below are invented to show the method."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Category",
+              "Share of spending",
+              "Price change",
+              "Contribution"
+            ],
+            "rows": [
+              [
+                "Food",
+                "30%",
+                "6%",
+                "1.80 points"
+              ],
+              [
+                "Housing",
+                "30%",
+                "4%",
+                "1.20 points"
+              ],
+              [
+                "Transport",
+                "15%",
+                "2%",
+                "0.30 points"
+              ],
+              [
+                "Other",
+                "25%",
+                "1%",
+                "0.25 points"
+              ],
+              [
+                "Total",
+                "100%",
+                "",
+                "3.55%"
+              ]
+            ]
+          }
+        ],
+        "paragraphs": [
+          "Weight each price change by its share of your spending. The figures below are invented to show the method."
+        ]
+      },
+      {
+        "heading": "Do not forget tax",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If savings pay 4% and interest is taxed at 20%, you keep 3.2%. With 3% inflation, purchasing power grows only about 0.2%. A balance can rise every year while what it buys barely changes."
+          }
+        ],
+        "paragraphs": [
+          "If savings pay 4% and interest is taxed at 20%, you keep 3.2%. With 3% inflation, purchasing power grows only about 0.2%. A balance can rise every year while what it buys barely changes."
+        ]
       }
     ],
     "faq": [
@@ -582,6 +333,435 @@ export const BASICS_GUIDES = [
       {
         "q": "Does inflation help borrowers?",
         "a": "It can reduce the real burden of fixed-rate debt if income rises too, but high-interest debt remains costly."
+      }
+    ]
+  },
+  {
+    "id": "cash-flow-timing-gap",
+    "title": "Enough income, empty account: fixing the cash-flow timing gap",
+    "summary": "A monthly budget can balance while your account still runs short. A dated calendar shows where.",
+    "category": "basics",
+    "minutes": 4,
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "heading": "A budget has no dates",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A budget adds income and costs for a month. Your bank cares about the order. Bills due before pay arrives can cause overdrafts or card borrowing even in a month that ends with money left."
+          }
+        ],
+        "paragraphs": [
+          "A budget adds income and costs for a month. Your bank cares about the order. Bills due before pay arrives can cause overdrafts or card borrowing even in a month that ends with money left."
+        ]
+      },
+      {
+        "heading": "Map one month",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose you start with $400, receive $1,500 on the 5th and again on the 20th, and pay the bills below."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Date",
+              "Event",
+              "Balance after"
+            ],
+            "rows": [
+              [
+                "1",
+                "Rent $1,200",
+                "-$800"
+              ],
+              [
+                "5",
+                "Pay $1,500",
+                "$700"
+              ],
+              [
+                "8",
+                "Food $300",
+                "$400"
+              ],
+              [
+                "10",
+                "Utilities and insurance $500",
+                "-$100"
+              ],
+              [
+                "15",
+                "Loan $350",
+                "-$450"
+              ],
+              [
+                "20",
+                "Pay $1,500",
+                "$1,050"
+              ],
+              [
+                "22",
+                "Food $300",
+                "$750"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The month ends $350 higher than it began, yet the account is below zero twice."
+          }
+        ],
+        "paragraphs": [
+          "Suppose you start with $400, receive $1,500 on the 5th and again on the 20th, and pay the bills below.",
+          "The month ends $350 higher than it began, yet the account is below zero twice."
+        ]
+      },
+      {
+        "heading": "Move dates before you borrow",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask your landlord whether rent can be due on the 6th, and ask the lender to move the loan to the 21st. If both agree, the lowest balance changes from -$800 to -$100. Get any change in writing and check for extra interest or a transition payment."
+          }
+        ],
+        "paragraphs": [
+          "Ask your landlord whether rent can be due on the 6th, and ask the lender to move the loan to the 21st. If both agree, the lowest balance changes from -$800 to -$100. Get any change in writing and check for extra interest or a transition payment."
+        ]
+      },
+      {
+        "heading": "Size your timing buffer",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Find the lowest balance in the calendar and add a margin for surprises. In the original month, $800 of extra opening cash only reaches zero, so a $200 margin means $1,000 more. This buffer handles timing. It is separate from an emergency fund, which handles shocks such as losing a job."
+          }
+        ],
+        "paragraphs": [
+          "Find the lowest balance in the calendar and add a margin for surprises. In the original month, $800 of extra opening cash only reaches zero, so a $200 margin means $1,000 more. This buffer handles timing. It is separate from an emergency fund, which handles shocks such as losing a job."
+        ]
+      },
+      {
+        "heading": "If dates cannot move",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Build the buffer gradually from months with a surplus.",
+              "Split a large bill by setting money aside from the earlier pay.",
+              "Contact the biller before a missed payment and ask about options.",
+              "Compare the full fee and interest cost before using any short-term credit."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Build yours in twenty minutes",
+        "blocks": [
+          {
+            "type": "ol",
+            "items": [
+              "Write today's balance.",
+              "List every expected deposit and bill by date.",
+              "Keep a running total.",
+              "Circle the lowest point.",
+              "Repeat for the next two months, including yearly bills."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "If income is irregular, use the latest realistic date and a low amount for each payment you expect."
+          }
+        ],
+        "paragraphs": [
+          "If income is irregular, use the latest realistic date and a low amount for each payment you expect."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How often should I update the calendar?",
+        "a": "Each payday is a practical time, and whenever a bill changes."
+      },
+      {
+        "q": "What if the month ends negative?",
+        "a": "Then the problem is not only timing. Income and spending need to change, and early advice from a nonprofit credit counselor can help."
+      }
+    ]
+  },
+  {
+    "id": "real-raise-after-inflation-and-tax",
+    "title": "Did your raise make you richer? Test it after tax and inflation",
+    "summary": "A simple calculation that separates a bigger number on your payslip from more purchasing power.",
+    "category": "basics",
+    "minutes": 4,
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "heading": "The number that feels good",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A 5% raise sounds like progress. Economists call the habit of judging money by its face value money illusion, a subject studied by Shafir, Diamond and Tversky in 1997. What matters is what your take-home pay can buy."
+          }
+        ],
+        "paragraphs": [
+          "A 5% raise sounds like progress. Economists call the habit of judging money by its face value money illusion, a subject studied by Shafir, Diamond and Tversky in 1997. What matters is what your take-home pay can buy."
+        ]
+      },
+      {
+        "heading": "A worked example",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "These figures are assumptions, not the tax rules of any country. Salary rises from $40,000 to $42,000, take-home pay was $32,000, the extra income is taxed at 25% and prices rose 4%."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Step",
+              "Amount"
+            ],
+            "rows": [
+              [
+                "Take-home before",
+                "$32,000"
+              ],
+              [
+                "Extra pay after 25% tax",
+                "$1,500"
+              ],
+              [
+                "Take-home after",
+                "$33,500"
+              ],
+              [
+                "New pay in last year's prices",
+                "about $32,212"
+              ],
+              [
+                "Real gain",
+                "about 0.7%"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The raise is real, but far smaller than 5%."
+          }
+        ],
+        "paragraphs": [
+          "These figures are assumptions, not the tax rules of any country. Salary rises from $40,000 to $42,000, take-home pay was $32,000, the extra income is taxed at 25% and prices rose 4%.",
+          "The raise is real, but far smaller than 5%."
+        ]
+      },
+      {
+        "heading": "Your break-even raise",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "To stand still, take-home pay must reach $32,000 plus 4%, which is $33,280. That is $1,280 more after tax. Divide by 0.75 to get about $1,707 before tax, or a raise of roughly 4.3%. It is higher than inflation here because the tax rate on the extra pay is above the average rate on the old salary."
+          }
+        ],
+        "paragraphs": [
+          "To stand still, take-home pay must reach $32,000 plus 4%, which is $33,280. That is $1,280 more after tax. Divide by 0.75 to get about $1,707 before tax, or a raise of roughly 4.3%. It is higher than inflation here because the tax rate on the extra pay is above the average rate on the old salary."
+        ]
+      },
+      {
+        "heading": "Do it with your own payslips",
+        "blocks": [
+          {
+            "type": "ol",
+            "items": [
+              "Take monthly take-home pay before and after the raise, leaving out one-off bonuses.",
+              "Find inflation over the same period from your statistics office.",
+              "Divide new pay by one plus the inflation rate.",
+              "Compare the result with the old pay."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Also check changes to pension contributions, benefits and allowances, since these alter your position even when salary does not."
+          }
+        ],
+        "paragraphs": [
+          "Also check changes to pension contributions, benefits and allowances, since these alter your position even when salary does not."
+        ]
+      },
+      {
+        "heading": "Using it in a pay talk",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Inflation explains why your purchasing power fell, but it is rarely the whole case. Bring evidence of added duties, results and market pay for similar work. State the figure that keeps you level and the figure you believe your work justifies."
+          }
+        ],
+        "paragraphs": [
+          "Inflation explains why your purchasing power fell, but it is rarely the whole case. Bring evidence of added duties, results and market pay for similar work. State the figure that keeps you level and the figure you believe your work justifies."
+        ]
+      },
+      {
+        "heading": "Keeping part of the gain",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If your real pay rose, decide where the increase goes before spending habits absorb it. You could send half to savings or debt and keep half to enjoy. This is an example of a rule, not a requirement."
+          }
+        ],
+        "paragraphs": [
+          "If your real pay rose, decide where the increase goes before spending habits absorb it. You could send half to savings or debt and keep half to enjoy. This is an example of a rule, not a requirement."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What if my spending differs from the average?",
+        "a": "Build a personal inflation rate from your own spending shares and use it in the same calculation."
+      },
+      {
+        "q": "Can a raise lower take-home pay?",
+        "a": "Ordinary progressive brackets tax only the income within each band, but losing an income-tested benefit can offset part or even all of a raise."
+      }
+    ]
+  },
+  {
+    "id": "true-hourly-pay-job-offer",
+    "title": "Compare job offers by true hourly pay, not salary",
+    "summary": "Commuting time and work costs can make the smaller salary the better deal.",
+    "category": "basics",
+    "minutes": 4,
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "heading": "Salary hides two things",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A job costs time and money beyond the hours in the contract. Travel, preparation, work clothes, meals and care arrangements all affect what each hour really earns you."
+          }
+        ],
+        "paragraphs": [
+          "A job costs time and money beyond the hours in the contract. Travel, preparation, work clothes, meals and care arrangements all affect what each hour really earns you."
+        ]
+      },
+      {
+        "heading": "The formula",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Subtract monthly work costs from take-home pay. Then divide by all monthly hours the job takes, including commuting and unpaid overtime."
+          }
+        ],
+        "paragraphs": [
+          "Subtract monthly work costs from take-home pay. Then divide by all monthly hours the job takes, including commuting and unpaid overtime."
+        ]
+      },
+      {
+        "heading": "A worked comparison",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Assume 22 working days of eight hours. Job A involves an hour of travel a day. Job B needs less travel."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Item",
+              "Job A",
+              "Job B"
+            ],
+            "rows": [
+              [
+                "Take-home pay",
+                "$2,400",
+                "$2,200"
+              ],
+              [
+                "Work costs",
+                "$250",
+                "$70"
+              ],
+              [
+                "Total hours",
+                "198",
+                "182"
+              ],
+              [
+                "True hourly pay",
+                "about $10.86",
+                "about $11.70"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Job B pays $200 less, yet leaves only $20 less after costs and returns 16 hours a month."
+          }
+        ],
+        "paragraphs": [
+          "Assume 22 working days of eight hours. Job A involves an hour of travel a day. Job B needs less travel.",
+          "Job B pays $200 less, yet leaves only $20 less after costs and returns 16 hours a month."
+        ]
+      },
+      {
+        "heading": "What to count",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Fares, fuel, parking and vehicle wear.",
+              "Extra childcare or care for relatives.",
+              "Meals and clothing you would not otherwise buy.",
+              "Regular unpaid overtime and required travel."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Count only the difference the job makes. Rent you would pay either way does not belong."
+          }
+        ],
+        "paragraphs": [
+          "Count only the difference the job makes. Rent you would pay either way does not belong."
+        ]
+      },
+      {
+        "heading": "What the number leaves out",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Compare job security, health cover, pension contributions, paid leave, training and promotion prospects separately. A lower hourly figure can still be a sound choice when a job builds skills that raise future earnings. Economists call this investment in human capital."
+          }
+        ],
+        "paragraphs": [
+          "Compare job security, health cover, pension contributions, paid leave, training and promotion prospects separately. A lower hourly figure can still be a sound choice when a job builds skills that raise future earnings. Economists call this investment in human capital."
+        ]
+      },
+      {
+        "heading": "Before you accept",
+        "blocks": [
+          {
+            "type": "ol",
+            "items": [
+              "Ask how often you must be on site and whether that is in writing.",
+              "Try the commute at the hour you would travel.",
+              "Ask people in similar roles about typical hours.",
+              "Recalculate with a pessimistic estimate."
+            ]
+          }
+        ],
+        "paragraphs": []
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is commuting time always worth the same as work time?",
+        "a": "No. A quiet train ride used for reading may bother you less than driving in traffic. Run the figure with and without it."
+      },
+      {
+        "q": "Can this help with a side job?",
+        "a": "Yes. Deduct tax, supplies and unpaid preparation before judging the hourly pay."
       }
     ]
   }

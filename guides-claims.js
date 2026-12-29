@@ -2,127 +2,6 @@
 
 export const CLAIMS_GUIDES = [
   {
-    "id": "debt-snowball-vs-avalanche",
-    "title": "Debt snowball vs. avalanche: choosing a payoff plan you will finish",
-    "summary": "Compare the two best-known payoff methods using the same three debts, and avoid the traps that undo progress.",
-    "category": "claims",
-    "minutes": 5,
-    "updated": "2026-12-22",
-    "sections": [
-      {
-        "heading": "Start with a complete list",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Write down every debt with its balance, interest rate, minimum payment and due date. Note any promotional rate and the date it ends. Both methods below require you to pay every minimum on time, then put all extra money on one target debt."
-          }
-        ],
-        "paragraphs": [
-          "Write down every debt with its balance, interest rate, minimum payment and due date. Note any promotional rate and the date it ends. Both methods below require you to pay every minimum on time, then put all extra money on one target debt."
-        ]
-      },
-      {
-        "heading": "The two methods",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "The avalanche targets the highest interest rate first. The snowball targets the smallest balance first. When a debt is cleared, its payment rolls into the next one, so the amount attacking your debt grows."
-          }
-        ],
-        "paragraphs": [
-          "The avalanche targets the highest interest rate first. The snowball targets the smallest balance first. When a debt is cleared, its payment rolls into the next one, so the amount attacking your debt grows."
-        ]
-      },
-      {
-        "heading": "A worked example",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Suppose you can pay $500 a month toward these debts."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Debt",
-              "Balance",
-              "Rate",
-              "Interest in month one"
-            ],
-            "rows": [
-              [
-                "Card A",
-                "$2,000",
-                "27%",
-                "$45"
-              ],
-              [
-                "Card B",
-                "$6,000",
-                "22%",
-                "$110"
-              ],
-              [
-                "Loan",
-                "$4,000",
-                "9%",
-                "$30"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Interest takes about $185 of your first $500, leaving $315 to reduce balances. Here both methods start with Card A, since it has the smallest balance and the highest rate. They differ next: the avalanche moves to Card B, while the snowball moves to the $4,000 loan. The avalanche costs less, because the 22% balance shrinks sooner."
-          }
-        ],
-        "paragraphs": [
-          "Suppose you can pay $500 a month toward these debts.",
-          "Interest takes about $185 of your first $500, leaving $315 to reduce balances. Here both methods start with Card A, since it has the smallest balance and the highest rate. They differ next: the avalanche moves to Card B, while the snowball moves to the $4,000 loan. The avalanche costs less, because the 22% balance shrinks sooner."
-        ]
-      },
-      {
-        "heading": "Which should you choose?",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Pick the avalanche if you are motivated by saving money and can wait for the first win. Pick the snowball if closing accounts quickly keeps you going. A cheaper plan that you abandon saves nothing."
-          }
-        ],
-        "paragraphs": [
-          "Pick the avalanche if you are motivated by saving money and can wait for the first win. Pick the snowball if closing accounts quickly keeps you going. A cheaper plan that you abandon saves nothing."
-        ]
-      },
-      {
-        "heading": "Lowering the cost",
-        "blocks": [
-          {
-            "type": "ul",
-            "items": [
-              "Ask your card issuer for a lower rate or a hardship program.",
-              "A balance transfer can help, but count the transfer fee and know the rate after the promotion.",
-              "A consolidation loan only helps if the total cost is lower and you do not run the cards up again.",
-              "Be wary of firms that demand upfront fees or tell you to stop paying creditors."
-            ]
-          },
-          {
-            "type": "note",
-            "text": "If you cannot cover minimum payments, contact your lenders early or speak with a nonprofit credit counselor."
-          }
-        ],
-        "paragraphs": []
-      }
-    ],
-    "faq": [
-      {
-        "q": "Does paying off a card hurt my credit?",
-        "a": "Paying it down usually helps by lowering utilization. Closing the account can affect your score, so weigh that separately."
-      },
-      {
-        "q": "Should I invest or pay off debt first?",
-        "a": "Paying a 22% debt is a certain saving that investments are unlikely to match."
-      }
-    ]
-  },
-  {
     "id": "bnpl-and-credit-score",
     "title": "Buy now, pay later and your credit score: what to check before you tap",
     "summary": "Small instalments can add up. How to track them and why they may appear on your credit file.",
@@ -856,8 +735,8 @@ export const CLAIMS_GUIDES = [
     "title": "Fixed or adjustable mortgage when rates are rising?",
     "summary": "Compare payment risk with a worked example and ask lenders the right questions.",
     "category": "claims",
-    "minutes": 4,
-    "updated": "2026-12-22",
+    "minutes": 3,
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "The difference",
@@ -934,6 +813,67 @@ export const CLAIMS_GUIDES = [
         "paragraphs": [
           "A fixed rate suits buyers who value a predictable payment and expect to stay for years. An ARM may suit someone who will very likely sell before the reset and can afford the worst case allowed by the caps if plans change."
         ]
+      },
+      {
+        "heading": "See the payment difference",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a $250,000, 30-year loan, principal and interest are about $1,499 a month at 6% and about $1,834 at 8%. Taxes and insurance are extra. An adjustable loan's later payment depends on the remaining balance and its own terms, so ask the lender for the highest possible payment in writing."
+          },
+          {
+            "type": "ol",
+            "items": [
+              "Request loan estimates from at least three lenders on the same day.",
+              "Compare rate, fees, caps and first adjustment date.",
+              "Test the highest payment against your budget."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages."
+          }
+        ],
+        "paragraphs": [
+          "For a $250,000, 30-year loan, principal and interest are about $1,499 a month at 6% and about $1,834 at 8%. Taxes and insurance are extra. An adjustable loan's later payment depends on the remaining balance and its own terms, so ask the lender for the highest possible payment in writing.",
+          "Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages."
+        ]
+      },
+      {
+        "heading": "Where an early payment goes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On $250,000 at 6% over 30 years, the payment is about $1,499. In the first month, about $1,250 is interest and only $249 reduces the loan. The interest share falls as the balance falls. Over the full term, interest would total roughly $290,000 if you never prepaid or refinanced."
+          }
+        ],
+        "paragraphs": [
+          "On $250,000 at 6% over 30 years, the payment is about $1,499. In the first month, about $1,250 is interest and only $249 reduces the loan. The interest share falls as the balance falls. Over the full term, interest would total roughly $290,000 if you never prepaid or refinanced."
+        ]
+      },
+      {
+        "heading": "How an adjustable rate is set",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "After the initial period, the rate is commonly an index, which moves with the market, plus a margin fixed in your contract. Caps limit the changes. With an illustrative 2/2/5 structure starting at 6%, the rate could reach 8% at the first change, move by up to 2 points at later changes and never exceed 11%. Read your own contract, because caps and floors differ."
+          }
+        ],
+        "paragraphs": [
+          "After the initial period, the rate is commonly an index, which moves with the market, plus a margin fixed in your contract. Caps limit the changes. With an illustrative 2/2/5 structure starting at 6%, the rate could reach 8% at the first change, move by up to 2 points at later changes and never exceed 11%. Read your own contract, because caps and floors differ."
+        ]
+      },
+      {
+        "heading": "Are points worth it?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Points are an upfront fee for a lower rate. Suppose they cost $3,000 and save $50 a month. Simple break-even is 60 months. If you sell or refinance sooner, you lose on the deal. The true break-even is later once you count what the $3,000 could have earned elsewhere."
+          }
+        ],
+        "paragraphs": [
+          "Points are an upfront fee for a lower rate. Suppose they cost $3,000 and save $50 a month. Simple break-even is 60 months. If you sell or refinance sooner, you lose on the deal. The true break-even is later once you count what the $3,000 could have earned elsewhere."
+        ]
       }
     ],
     "faq": [
@@ -953,7 +893,7 @@ export const CLAIMS_GUIDES = [
     "summary": "Cloned voices and convincing messages make urgency more dangerous. Agree on your checks before a call comes.",
     "category": "claims",
     "minutes": 4,
-    "updated": "2026-12-22",
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "What has changed",
@@ -1019,6 +959,91 @@ export const CLAIMS_GUIDES = [
           "Speed matters. Call your bank or payment provider through the number on your card or official website and ask them to stop or reverse the transaction. Change exposed passwords. Keep messages, numbers and receipts. In the United States, report to ReportFraud.ftc.gov and IC3.gov; elsewhere, contact your police or consumer agency.",
           "If personal details were exposed, consider a credit freeze. In the United States it is free and must be placed with each of the three major bureaus."
         ]
+      },
+      {
+        "heading": "A two-minute script",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose a caller sounds like your daughter and asks for $900 at once. Say you will call back, hang up and dial the number already saved in your phone. If she does not answer, try another relative. Do not use a number the caller gives you."
+          },
+          {
+            "type": "p",
+            "text": "If money has gone, contact your bank or payment service immediately, keep messages and receipts, and file a report."
+          },
+          {
+            "type": "p",
+            "text": "Official sources: in the US, report at ReportFraud.ftc.gov or ic3.gov. Elsewhere, contact your police and financial regulator."
+          }
+        ],
+        "paragraphs": [
+          "Suppose a caller sounds like your daughter and asks for $900 at once. Say you will call back, hang up and dial the number already saved in your phone. If she does not answer, try another relative. Do not use a number the caller gives you.",
+          "If money has gone, contact your bank or payment service immediately, keep messages and receipts, and file a report.",
+          "Official sources: in the US, report at ReportFraud.ftc.gov or ic3.gov. Elsewhere, contact your police and financial regulator."
+        ]
+      },
+      {
+        "heading": "Why the trick works",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "These scams create fear, hurry and secrecy, so that you act before you check. A familiar voice lowers your guard further. Treat a demand to keep quiet, or to pay by gift card, cryptocurrency, wire transfer or courier, as a strong warning."
+          }
+        ],
+        "paragraphs": [
+          "These scams create fear, hurry and secrecy, so that you act before you check. A familiar voice lowers your guard further. Treat a demand to keep quiet, or to pay by gift card, cryptocurrency, wire transfer or courier, as a strong warning."
+        ]
+      },
+      {
+        "heading": "Do not rely on your ears",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Caller ID can be faked and a convincing voice proves nothing. Verify through a route you choose yourself. A private family code word helps, but do not post it online or send it in group chats. If someone cannot give it, hang up and call back on a saved number."
+          }
+        ],
+        "paragraphs": [
+          "Caller ID can be faked and a convincing voice proves nothing. Verify through a route you choose yourself. A private family code word helps, but do not post it online or send it in group chats. If someone cannot give it, hang up and call back on a saved number."
+        ]
+      },
+      {
+        "heading": "Protect relatives who may be targeted",
+        "blocks": [
+          {
+            "type": "ol",
+            "items": [
+              "Practise the call-back rule together, without blame.",
+              "Agree that nobody sends urgent money without speaking to a second trusted person.",
+              "Review who can see personal videos and family details on social media.",
+              "Ask the bank about transaction alerts and limits."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Secure your accounts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Use a different password for email and banking, turn on multi-factor authentication and never read a one-time code to a caller. Email matters most, because it is often used to reset other passwords."
+          }
+        ],
+        "paragraphs": [
+          "Use a different password for email and banking, turn on multi-factor authentication and never read a one-time code to a caller. Email matters most, because it is often used to reset other passwords."
+        ]
+      },
+      {
+        "heading": "After a loss",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Write down times, numbers, account details and what was said. Ask the bank whether the payment can be stopped or recalled. Recovery is not certain. Be wary of anyone who later promises to get your money back for an upfront fee, as this can be a second scam."
+          }
+        ],
+        "paragraphs": [
+          "Write down times, numbers, account details and what was said. Ask the bank whether the payment can be stopped or recalled. Recovery is not certain. Be wary of anyone who later promises to get your money back for an upfront fee, as this can be a second scam."
+        ]
       }
     ],
     "faq": [
@@ -1029,6 +1054,262 @@ export const CLAIMS_GUIDES = [
       {
         "q": "Is caller ID reliable?",
         "a": "No. Numbers can be faked."
+      }
+    ]
+  },
+  {
+    "id": "hidden-interest-in-monthly-payments",
+    "title": "The hidden interest rate in paying monthly instead of yearly",
+    "summary": "A small monthly surcharge can equal an expensive loan. How to work out the rate before you choose.",
+    "category": "claims",
+    "minutes": 4,
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "heading": "A price choice that is really a loan",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An insurer, software firm or gym may offer one price for the year and a higher total if you pay monthly. When you choose monthly, you keep some cash today and repay it over the following months. That is borrowing, even if no contract uses the word interest."
+          }
+        ],
+        "paragraphs": [
+          "An insurer, software firm or gym may offer one price for the year and a higher total if you pay monthly. When you choose monthly, you keep some cash today and repay it over the following months. That is borrowing, even if no contract uses the word interest."
+        ]
+      },
+      {
+        "heading": "Why the simple percentage misleads",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Say the annual price is $1,200 and the monthly price is $110. Twelve payments total $1,320, which looks like 10% extra. But you pay the first $110 immediately, so you only borrow $1,090. You then repay it in 11 instalments of $110, and the balance shrinks every month. The rate that makes those payments worth $1,090 is about 21% a year before compounding, or 24% with it."
+          }
+        ],
+        "paragraphs": [
+          "Say the annual price is $1,200 and the monthly price is $110. Twelve payments total $1,320, which looks like 10% extra. But you pay the first $110 immediately, so you only borrow $1,090. You then repay it in 11 instalments of $110, and the balance shrinks every month. The rate that makes those payments worth $1,090 is about 21% a year before compounding, or 24% with it."
+        ]
+      },
+      {
+        "heading": "Compare three prices",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "All rows use a $1,200 annual price and 12 monthly payments, the first due at purchase."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Monthly price",
+              "Extra paid in a year",
+              "Yearly rate",
+              "With compounding"
+            ],
+            "rows": [
+              [
+                "$103",
+                "$36",
+                "7%",
+                "7%"
+              ],
+              [
+                "$105",
+                "$60",
+                "11%",
+                "11%"
+              ],
+              [
+                "$110",
+                "$120",
+                "21%",
+                "24%"
+              ]
+            ]
+          }
+        ],
+        "paragraphs": [
+          "All rows use a $1,200 annual price and 12 monthly payments, the first due at purchase."
+        ]
+      },
+      {
+        "heading": "Calculate it in a spreadsheet",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For the last row, enter this formula: =RATE(11, -110, 1200-110)*12. The first number is the payments left after today, the second is each payment and the third is the amount you are really borrowing. Change the figures to match your offer."
+          }
+        ],
+        "paragraphs": [
+          "For the last row, enter this formula: =RATE(11, -110, 1200-110)*12. The first number is the payments left after today, the second is each payment and the third is the amount you are really borrowing. Change the figures to match your offer."
+        ]
+      },
+      {
+        "heading": "When monthly can still be right",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "You might cancel early and monthly billing lets you stop without a penalty. Check this in the terms.",
+              "Paying yearly would empty your emergency cash or force you to use a credit card you cannot clear.",
+              "The seller has a shaky record and you do not want to prepay for a service you may not receive."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "A decision checklist",
+        "blocks": [
+          {
+            "type": "ol",
+            "items": [
+              "Confirm both prices cover the same service and period.",
+              "Check the refund rule for the annual plan.",
+              "Calculate the rate.",
+              "Compare it with the cost of your debt, or with what your savings earn after tax.",
+              "If yearly is cheaper but hard to afford now, save one twelfth each month and switch at the next renewal."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "The economics behind it",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "This is opportunity cost. Money used to prepay cannot do anything else, so the discount has to be weighed against its best other use. Keeping $1,090 in savings that earn a few percent does not make up for a financing cost above 20%."
+          }
+        ],
+        "paragraphs": [
+          "This is opportunity cost. Money used to prepay cannot do anything else, so the discount has to be weighed against its best other use. Keeping $1,090 in savings that earn a few percent does not make up for a financing cost above 20%."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is every monthly plan expensive?",
+        "a": "No. If twelve payments equal the annual price and there are no fees, paying monthly costs nothing extra."
+      },
+      {
+        "q": "Does this include fees for late payment?",
+        "a": "No. They would raise the cost further."
+      }
+    ]
+  },
+  {
+    "id": "prepay-loan-or-keep-cash",
+    "title": "Prepay a loan or keep the cash? Put a price on flexibility",
+    "summary": "Paying early saves interest, but money sent to a lender may not come back when you need it.",
+    "category": "claims",
+    "minutes": 4,
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "heading": "The trade-off",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Extra loan payments usually save interest. Cash gives liquidity, the ability to meet a surprise without borrowing again. Looking only at interest rates misses the second part."
+          }
+        ],
+        "paragraphs": [
+          "Extra loan payments usually save interest. Cash gives liquidity, the ability to meet a surprise without borrowing again. Looking only at interest rates misses the second part."
+        ]
+      },
+      {
+        "heading": "A worked example",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "You have $3,000 spare and owe $10,000 at 9%. Savings pay 4%, taxed at 20%, leaving 3.2%. These are assumed rates, and the figures below are simple one-year estimates."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Choice",
+              "Yearly effect"
+            ],
+            "rows": [
+              [
+                "Interest avoided by prepaying",
+                "$270"
+              ],
+              [
+                "Savings interest given up after tax",
+                "$96"
+              ],
+              [
+                "Net gain from prepaying",
+                "$174"
+              ]
+            ]
+          }
+        ],
+        "paragraphs": [
+          "You have $3,000 spare and owe $10,000 at 9%. Savings pay 4%, taxed at 20%, leaving 3.2%. These are assumed rates, and the figures below are simple one-year estimates."
+        ]
+      },
+      {
+        "heading": "When a surprise arrives",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose you prepaid, then needed $3,000 and could only borrow on a card at 27%. For a year you would owe $7,000 at 9% and $3,000 at 27%, costing $1,440. Had you kept the cash and spent it on the emergency, you would owe $10,000 at 9%, costing $900. In that case prepaying leaves you $540 worse off."
+          }
+        ],
+        "paragraphs": [
+          "Suppose you prepaid, then needed $3,000 and could only borrow on a card at 27%. For a year you would owe $7,000 at 9% and $3,000 at 27%, costing $1,440. Had you kept the cash and spent it on the emergency, you would owe $10,000 at 9%, costing $900. In that case prepaying leaves you $540 worse off."
+        ]
+      },
+      {
+        "heading": "Questions before you decide",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Is there a prepayment fee?",
+              "Will the extra reduce principal, or only count as your next instalment?",
+              "Can you redraw the money, and can the lender refuse?",
+              "How stable is your income?",
+              "What other cash could you use?"
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "A middle path",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Keep a starter reserve, then prepay part of the surplus. Review every few months. If the debt carries a very high rate, such as many card balances, reducing it usually deserves priority once a basic buffer exists."
+          }
+        ],
+        "paragraphs": [
+          "Keep a starter reserve, then prepay part of the surplus. Review every few months. If the debt carries a very high rate, such as many card balances, reducing it usually deserves priority once a basic buffer exists."
+        ]
+      },
+      {
+        "heading": "Do it safely",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask the lender for the payoff effect in writing, label the extra payment as principal where possible and check the next statement. Never stop required instalments because you paid extra earlier unless the lender confirms it."
+          }
+        ],
+        "paragraphs": [
+          "Ask the lender for the payoff effect in writing, label the extra payment as principal where possible and check the next statement. Never stop required instalments because you paid extra earlier unless the lender confirms it."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does prepaying lower my monthly payment?",
+        "a": "Not always. Many loans keep the payment and shorten the term. Ask your lender."
+      },
+      {
+        "q": "What if I cannot afford the minimum payments?",
+        "a": "Contact the lender early or a nonprofit credit counselor."
       }
     ]
   }

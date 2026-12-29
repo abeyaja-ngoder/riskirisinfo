@@ -52,7 +52,7 @@
   "footer_ads": "This site displays third-party advertising, including Google AdSense.",
   "footer_privacy_link": "See our Privacy Policy.",
   "cat_claims": "Debt & Credit",
-  "popular_heading": "Popular guides",
+  "popular_heading": "Start here",
   "top_story_heading": "Top story",
   "latest_heading": "Latest",
   "view_all": "View all",
@@ -92,7 +92,7 @@
   "privacy_storage_heading": "Where data is stored",
   "privacy_storage_body": "Contact messages are sent through your own email app, and we do not store them on the site. We do not keep an account, profile or reading history about you.",
   "privacy_ads_heading": "Advertising and cookies",
-  "privacy_ads_body": "Advertising partners, such as Google AdSense, may use cookies or similar technology to show ads and measure performance. You can manage ad personalization in your browser settings and in Google's ad settings.",
+  "privacy_ads_body": "Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this and other websites. You can turn off personalised advertising at adssettings.google.com, or opt out of some other vendors at aboutads.info. You can also block or delete cookies in your browser. How Google uses data from partner sites is explained at policies.google.com/technologies/partner-sites.",
   "privacy_rights_heading": "Your choices",
   "privacy_rights_body": "You can ask us to delete any information you sent us by writing to contact@riskiris.info.",
   "privacy_changes_heading": "Changes to this policy",
@@ -130,5 +130,7 @@
   "cat_coverage": "Investing",
   "cat_medicare": "Retirement",
   "meta_description": "Plain-English personal finance guides: budgeting, saving, debt and credit, investing and retirement.",
-  "contact_email_placeholder": "you@example.com"
+  "contact_email_placeholder": "you@example.com",
+  "about_author_heading": "Author and review",
+  "about_author_body": "Articles on RiskIris are written by Abeyzura, an economics lecturer, and reviewed by the RiskIris team."
 }

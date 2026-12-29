@@ -7,7 +7,7 @@ export const MEDICARE_GUIDES = [
     "summary": "The new IRS numbers, what they mean per paycheck and how to prioritize.",
     "category": "medicare",
     "minutes": 8,
-    "updated": "2026-12-22",
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "The 2027 numbers",
@@ -44,11 +44,16 @@ export const MEDICARE_GUIDES = [
           {
             "type": "p",
             "text": "For most workplace plans, the standard catch-up for people 50 and older rises to $8,500, for a total of $34,000. Special rules apply to some ages and plans, so confirm yours with the plan administrator. Income limits can restrict Roth IRA contributions and traditional IRA deductions."
+          },
+          {
+            "type": "p",
+            "text": "Employees aged 60 to 63 have a higher catch-up of $11,750 in 2027, instead of $8,500."
           }
         ],
         "paragraphs": [
           "The IRS announced these limits on November 12, 2026.",
-          "For most workplace plans, the standard catch-up for people 50 and older rises to $8,500, for a total of $34,000. Special rules apply to some ages and plans, so confirm yours with the plan administrator. Income limits can restrict Roth IRA contributions and traditional IRA deductions."
+          "For most workplace plans, the standard catch-up for people 50 and older rises to $8,500, for a total of $34,000. Special rules apply to some ages and plans, so confirm yours with the plan administrator. Income limits can restrict Roth IRA contributions and traditional IRA deductions.",
+          "Employees aged 60 to 63 have a higher catch-up of $11,750 in 2027, instead of $8,500."
         ]
       },
       {
@@ -355,8 +360,8 @@ export const MEDICARE_GUIDES = [
     "title": "Social Security's 3.6% raise for 2027: how to budget the real increase",
     "summary": "What the COLA means, why your deposit may differ and how to plan it.",
     "category": "medicare",
-    "minutes": 4,
-    "updated": "2026-12-22",
+    "minutes": 3,
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "The announcement",
@@ -455,6 +460,59 @@ export const MEDICARE_GUIDES = [
         ]
       },
       {
+        "heading": "A sample January budget",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On a $2,000 gross benefit, 3.6% adds $72. If deductions rose by an assumed $20 and rent by $40, only $12 would remain. Replace these assumptions with the figures in your own notice."
+          },
+          {
+            "type": "p",
+            "text": "Official sources: ssa.gov/cola for the adjustment and medicare.gov for premiums."
+          }
+        ],
+        "paragraphs": [
+          "On a $2,000 gross benefit, 3.6% adds $72. If deductions rose by an assumed $20 and rent by $40, only $12 would remain. Replace these assumptions with the figures in your own notice.",
+          "Official sources: ssa.gov/cola for the adjustment and medicare.gov for premiums."
+        ]
+      },
+      {
+        "heading": "How the adjustment is calculated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The COLA compares the average CPI-W for July, August and September with the same quarter of the last year that produced an adjustment. It looks backward, so prices may move differently while you are receiving it. The 2027 figure of 3.6% follows 2.8% for 2026."
+          }
+        ],
+        "paragraphs": [
+          "The COLA compares the average CPI-W for July, August and September with the same quarter of the last year that produced an adjustment. It looks backward, so prices may move differently while you are receiving it. The 2027 figure of 3.6% follows 2.8% for 2026."
+        ]
+      },
+      {
+        "heading": "Taxes can change the result",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Depending on your other income and filing status, up to 85% of benefits can be subject to federal income tax. This is the taxable share, not a tax rate. A higher benefit can slightly raise taxable income. You can ask for federal tax to be withheld using Form W-4V. See irs.gov, and check state rules separately."
+          }
+        ],
+        "paragraphs": [
+          "Depending on your other income and filing status, up to 85% of benefits can be subject to federal income tax. This is the taxable share, not a tax rate. A higher benefit can slightly raise taxable income. You can ask for federal tax to be withheld using Form W-4V. See irs.gov, and check state rules separately."
+        ]
+      },
+      {
+        "heading": "If money is still short",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ask about Medicare Savings Programs, Extra Help with drug costs and local assistance. Eligibility depends on income and sometimes assets."
+          }
+        ],
+        "paragraphs": [
+          "Ask about Medicare Savings Programs, Extra Help with drug costs and local assistance. Eligibility depends on income and sometimes assets."
+        ]
+      },
+      {
         "heading": "Sources",
         "blocks": [
           {
@@ -483,8 +541,8 @@ export const MEDICARE_GUIDES = [
     "title": "Retiring into a bad market: how the order of returns affects your savings",
     "summary": "Same average, different result. A worked example and practical ways to build flexibility.",
     "category": "medicare",
-    "minutes": 4,
-    "updated": "2026-12-22",
+    "minutes": 3,
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "What sequence risk means",
@@ -572,6 +630,81 @@ export const MEDICARE_GUIDES = [
         ],
         "paragraphs": [
           "In the United States, required minimum distributions from many retirement accounts begin at age 73 for people born from 1951 to 1959, and at 75 for those born in 1960 or later. Roth IRAs do not require them for the original owner. Confirm current rules with the IRS or a tax professional."
+        ]
+      },
+      {
+        "heading": "Order of returns, worked through",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Start with $500,000 and withdraw $25,000 at the end of each year."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Order of returns",
+              "After two years"
+            ],
+            "rows": [
+              [
+                "20% loss, then 25% gain",
+                "$443,750"
+              ],
+              [
+                "25% gain, then 20% loss",
+                "$455,000"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The returns are the same, but an early loss leaves $11,250 less. Before retiring, list essential spending, reliable income and which expenses could be paused in a bad year."
+          },
+          {
+            "type": "p",
+            "text": "Official guidance: Investor.gov for retirement planning and irs.gov for required minimum distributions."
+          }
+        ],
+        "paragraphs": [
+          "Start with $500,000 and withdraw $25,000 at the end of each year.",
+          "The returns are the same, but an early loss leaves $11,250 less. Before retiring, list essential spending, reliable income and which expenses could be paused in a bad year.",
+          "Official guidance: Investor.gov for retirement planning and irs.gov for required minimum distributions."
+        ]
+      },
+      {
+        "heading": "How the 4% rule works",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The rule comes from research on US historical returns, beginning with William Bengen in 1994. On $500,000, the first withdrawal is $20,000. If inflation is 3%, the next is $20,600, whatever the market did. It was built around a retirement of about 30 years and is not a guarantee, particularly for longer retirements, high fees or other markets."
+          }
+        ],
+        "paragraphs": [
+          "The rule comes from research on US historical returns, beginning with William Bengen in 1994. On $500,000, the first withdrawal is $20,000. If inflation is 3%, the next is $20,600, whatever the market did. It was built around a retirement of about 30 years and is not a guarantee, particularly for longer retirements, high fees or other markets."
+        ]
+      },
+      {
+        "heading": "Two ways to reduce pressure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A cash reserve can cover spending during a fall. Two years of $25,000 withdrawals is $50,000, but holding that much cash may lower long term returns. Flexible spending is another option: cutting a $25,000 withdrawal by 10% leaves $22,500 and keeps $2,500 invested."
+          }
+        ],
+        "paragraphs": [
+          "A cash reserve can cover spending during a fall. Two years of $25,000 withdrawals is $50,000, but holding that much cash may lower long term returns. Flexible spending is another option: cutting a $25,000 withdrawal by 10% leaves $22,500 and keeps $2,500 invested."
+        ]
+      },
+      {
+        "heading": "An annual review",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Compare the planned withdrawal with your current balance, update reliable income such as pensions, and decide in advance what you would cut in a bad year."
+          }
+        ],
+        "paragraphs": [
+          "Compare the planned withdrawal with your current balance, update reliable income such as pensions, and decide in advance what you would cut in a bad year."
         ]
       }
     ],

@@ -475,8 +475,7 @@ function setupHome() {
   const search = $('#open-search');
   search.setAttribute('aria-label', t('search_open'));
   search.addEventListener('click', () => {
-    navigate('/lessons');
-    setTimeout(() => $('#lesson-search').focus(), 60);
+    location.href = '/lessons';
   });
 }
 
@@ -622,6 +621,7 @@ function injectArticleSchema(lesson) {
 
 function setupContact() {
   const form = $('#contact-form');
+  if (!form) return;
   const fields = {
     name: $('#contact-name'),
     email: $('#contact-email'),
@@ -687,7 +687,6 @@ async function init() {
   setupLessonFilters();
   setupContact();
   window.addEventListener('popstate', route);
-  setupLinks();
   route();
 }
 
