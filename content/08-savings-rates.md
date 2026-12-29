@@ -4,7 +4,7 @@ category: enrollment
 title: The Fed raised rates again: is your savings account keeping up?
 summary: What the December 2026 rate increase means for savers, and a 20-minute check of your own account.
 minutes: 8
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 ## What changed
 On December 9, 2026, the Federal Reserve raised its target range for the federal funds rate by a quarter point to 4.00%–4.25%, its second increase of the year. The Fed said inflation remained elevated. This is a rate between banks. It is not the rate your bank has to pay you.
@@ -73,8 +73,10 @@ The third saver has $4,000 in savings and a $4,000 card balance at 24% APR. A 4%
 Rate news attracts misleading offers. Be cautious when a return is far above what insured institutions advertise, when it is described as guaranteed but the product is not a deposit, or when you are pushed to move money today. Verify a United States bank with the FDIC's BankFind tool and a credit union with the NCUA's lookup. Type the web address yourself instead of following a link in a message, and check the spelling carefully. An imitation site can look convincing. If you cannot confirm who will hold your money and how you can get it back, do not send it.
 ## A note for readers outside the United States
 The Federal Reserve sets conditions for US dollar rates. Your own central bank, deposit insurer and tax rules decide what applies to savings in your currency. The method on this page still works: find your real yield, subtract fees and tax, confirm the insurance limit and compare. Do not convert money into another currency only to chase a higher headline rate, because an exchange rate move can erase a year of interest quickly.
-## Official sources
-Federal Reserve statement of December 9, 2026: federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm. Deposit insurance: fdic.gov and ncua.gov.
+## Official sources and further reading
+- [Federal Reserve statement, December 9, 2026](https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf)
+- [FDIC: deposit insurance](https://www.fdic.gov/resources/deposit-insurance)
+- [NCUA: credit union share insurance](https://mycreditunion.gov/protect-your-money/share-insurance)
 ## FAQ
 Q: Should I switch banks after every rate change?
 A: No. Review a few times a year and move when the yearly difference is worth the effort.

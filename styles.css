@@ -466,7 +466,7 @@ input:focus, textarea:focus { border-color: var(--primary); outline: none; box-s
 }
 .table-wrap { overflow-x: auto; margin: 0 0 var(--s3); border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); }
 .table-wrap:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
-.lesson-body table { border-collapse: collapse; width: 100%; min-width: 460px; font-size: 0.93rem; }
+.lesson-body table { border-collapse: collapse; width: 100%; font-size: 0.93rem; }
 .lesson-body th, .lesson-body td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
 .lesson-body thead th { background: var(--surface-2); font-weight: 700; }
 .lesson-body tbody th { font-weight: 600; }

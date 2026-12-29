@@ -4,7 +4,7 @@ category: claims
 title: Credit card interest after the 2026 rate hikes: what it costs you now
 summary: See how APR becomes a monthly charge and how much a bigger payment saves.
 minutes: 8
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 ## Why the Fed matters to your card
 Many cards have a variable APR tied to the prime rate, which usually moves with the Federal Reserve's target rate. The Fed raised its target twice in late 2026. Check recent statements to see whether your APR changed, and remember that your own credit profile and card terms matter too.
@@ -71,8 +71,9 @@ The most common setback is paying a card down and then filling it again. Remove 
 This is often worth considering, because savings usually earn far less than a card charges. On $2,000, a 4% yield is about $80 a year while 24% interest is about $480. Still, do not empty the account. Keep enough for the surprises that are most likely in your household, such as a car repair or a medical bill, and use the amount above that. If your income is unstable or a job loss looks possible, hold a larger cushion and pay the card from monthly cash flow instead.
 ## Signs the plan needs a change
 Review after three months. If the balance has not fallen, check whether new purchases are replacing repayments, whether the fixed payment is being made and whether the APR has risen. If you are using the card for food or rent, a repayment target alone will not solve the gap. Revisit your budget, look for support you qualify for and speak with a nonprofit counselor early, while you still have more options.
-## Official sources
-Credit card agreements, interest and payment rules: consumerfinance.gov.
+## Official sources and further reading
+- [CFPB: what a credit card APR means](https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-card-interest-rate-what-does-apr-mean-en-44/)
+- [Federal Reserve statement, December 9, 2026](https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf)
 ## FAQ
 Q: Is it better to pay twice a month?
 A: It can reduce the average daily balance slightly. Paying more in total matters far more.

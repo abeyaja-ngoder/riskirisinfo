@@ -519,16 +519,32 @@ function setupLessonFilters() {
   });
 }
 
+// Turns [label](https://...) from the article source into real links.
+function richEl(tag, className, text) {
+  const node = makeEl(tag, className);
+  const parts = String(text).split(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/);
+  for (let i = 0; i < parts.length; i += 3) {
+    if (parts[i]) node.append(parts[i]);
+    if (parts[i + 1]) {
+      const link = makeEl('a', '', parts[i + 1]);
+      link.href = parts[i + 2];
+      link.rel = 'noopener';
+      node.append(link);
+    }
+  }
+  return node;
+}
+
 function renderBlock(block) {
   switch (block.type) {
     case 'ul':
     case 'ol': {
       const list = makeEl(block.type, 'lesson-list');
-      block.items.forEach((item) => list.append(makeEl('li', '', item)));
+      block.items.forEach((item) => list.append(richEl('li', '', item)));
       return list;
     }
     case 'note':
-      return makeEl('p', 'lesson-note', block.text);
+      return richEl('p', 'lesson-note', block.text);
     case 'table': {
       const wrap = makeEl('div', 'table-wrap');
       wrap.tabIndex = 0;
@@ -553,7 +569,7 @@ function renderBlock(block) {
       return wrap;
     }
     default:
-      return makeEl('p', '', block.text);
+      return richEl('p', '', block.text);
   }
 }
 
@@ -601,7 +617,7 @@ function injectArticleSchema(lesson) {
       headline: lesson.title,
       description: lesson.summary,
       dateModified: lesson.updated,
-      author: { '@type': 'Organization', name: 'RiskIris Editorial Team' },
+      author: { '@type': 'Person', name: 'Abeyzura', jobTitle: 'Economics lecturer' },
       publisher: { '@type': 'Organization', name: 'RiskIris' },
       mainEntityOfPage: `${SITE_URL}/lesson/${lesson.id}`,
     },

@@ -3,7 +3,7 @@ id: emergency-fund-guide
 category: basics
 title: How to build an emergency fund that actually holds up
 summary: How much to save, where to keep it and how to get there on a tight budget, with a worked example.
-minutes: 6
+minutes: 3
 updated: 2026-12-29
 ---
 ## What an emergency fund is for
@@ -29,8 +29,9 @@ You need safety and quick access. A separate savings account with deposit insura
 Spending the fund on a real emergency is success, not failure. Afterward, pause extra investing if needed, restart the automatic transfer and set a date to be back at your target. Revisit the target once a year and after major changes such as a move, a new child or a career switch.
 ## Author’s note
 Among students I often see one broken laptop, an illness or a trip home turn straight into borrowing or a credit card bill. A small fund set up before that moment changes the choices available.
-## Official sources
-Deposit insurance limits: fdic.gov in the United States. Budgeting and savings guidance: consumerfinance.gov.
+## Official sources and further reading
+- [CFPB: an essential guide to building an emergency fund](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
+- [FDIC: deposit insurance](https://www.fdic.gov/resources/deposit-insurance)
 ## FAQ
 Q: Can a credit card replace an emergency fund?
 A: No. A limit can be reduced by the lender, and a balance you cannot repay quickly becomes costly.

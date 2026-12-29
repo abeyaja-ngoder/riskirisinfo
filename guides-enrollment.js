@@ -7,7 +7,7 @@ export const ENROLLMENT_GUIDES = [
     "summary": "What the December 2026 rate increase means for savers, and a 20-minute check of your own account.",
     "category": "enrollment",
     "minutes": 8,
-    "updated": "2026-12-22",
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "What changed",
@@ -321,16 +321,18 @@ export const ENROLLMENT_GUIDES = [
         ]
       },
       {
-        "heading": "Official sources",
+        "heading": "Official sources and further reading",
         "blocks": [
           {
-            "type": "p",
-            "text": "Federal Reserve statement of December 9, 2026: federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm. Deposit insurance: fdic.gov and ncua.gov."
+            "type": "ul",
+            "items": [
+              "[Federal Reserve statement, December 9, 2026](https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf)",
+              "[FDIC: deposit insurance](https://www.fdic.gov/resources/deposit-insurance)",
+              "[NCUA: credit union share insurance](https://mycreditunion.gov/protect-your-money/share-insurance)"
+            ]
           }
         ],
-        "paragraphs": [
-          "Federal Reserve statement of December 9, 2026: federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm. Deposit insurance: fdic.gov and ncua.gov."
-        ]
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -455,15 +457,9 @@ export const ENROLLMENT_GUIDES = [
               "Look up first-time buyer programs in your area and read their conditions.",
               "Request written loan estimates from several lenders and compare total costs."
             ]
-          },
-          {
-            "type": "p",
-            "text": "Official guidance: the home buying section of consumerfinance.gov explains loan estimates and closing costs."
           }
         ],
-        "paragraphs": [
-          "Official guidance: the home buying section of consumerfinance.gov explains loan estimates and closing costs."
-        ]
+        "paragraphs": []
       },
       {
         "heading": "Ten percent or twenty percent down",
@@ -535,6 +531,19 @@ export const ENROLLMENT_GUIDES = [
               "The payment only works if overtime or a bonus continues.",
               "You expect to move within a few years, so buying and selling costs have little time to be recovered.",
               "High-interest debt is still growing."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[CFPB: how to read a Loan Estimate](https://www.consumerfinance.gov/owning-a-home/loan-estimate/)",
+              "[HelpWithMyBank.gov (OCC): removing private mortgage insurance](https://helpwithmybank.gov/help-topics/mortgages-home-equity/private-mortgage-insurance/pmi-removal.html)"
             ]
           }
         ],

@@ -340,16 +340,18 @@ export const CLAIMS_GUIDES = [
         ]
       },
       {
-        "heading": "Official sources",
+        "heading": "Official sources and further reading",
         "blocks": [
           {
-            "type": "p",
-            "text": "Buy now, pay later guidance: consumerfinance.gov. Free US credit reports: AnnualCreditReport.com."
+            "type": "ul",
+            "items": [
+              "[CFPB: what is a buy now, pay later loan?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-buy-now-pay-later-bnpl-loan-en-2119/)",
+              "[FICO: credit scores that include BNPL data](https://www.fico.com/en/newsroom/fico-unveils-groundbreaking-credit-scores-incorporate-buy-now-pay-later-data)",
+              "[AnnualCreditReport.com: free US credit reports](https://www.annualcreditreport.com/index.action)"
+            ]
           }
         ],
-        "paragraphs": [
-          "Buy now, pay later guidance: consumerfinance.gov. Free US credit reports: AnnualCreditReport.com."
-        ]
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -377,7 +379,7 @@ export const CLAIMS_GUIDES = [
     "summary": "See how APR becomes a monthly charge and how much a bigger payment saves.",
     "category": "claims",
     "minutes": 8,
-    "updated": "2026-12-22",
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "Why the Fed matters to your card",
@@ -740,16 +742,17 @@ export const CLAIMS_GUIDES = [
         ]
       },
       {
-        "heading": "Official sources",
+        "heading": "Official sources and further reading",
         "blocks": [
           {
-            "type": "p",
-            "text": "Credit card agreements, interest and payment rules: consumerfinance.gov."
+            "type": "ul",
+            "items": [
+              "[CFPB: what a credit card APR means](https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-card-interest-rate-what-does-apr-mean-en-44/)",
+              "[Federal Reserve statement, December 9, 2026](https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf)"
+            ]
           }
         ],
-        "paragraphs": [
-          "Credit card agreements, interest and payment rules: consumerfinance.gov."
-        ]
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -776,7 +779,7 @@ export const CLAIMS_GUIDES = [
     "title": "Fixed or adjustable mortgage when rates are rising?",
     "summary": "Compare payment risk with a worked example and ask lenders the right questions.",
     "category": "claims",
-    "minutes": 3,
+    "minutes": 4,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -816,6 +819,58 @@ export const CLAIMS_GUIDES = [
         ]
       },
       {
+        "heading": "How long you stay changes the answer",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Compare two invented offers on $300,000 over 30 years: a fixed rate of 6.5%, and an ARM at 5.75% for five years that then moves to 8% and stays there. The monthly payment is about $1,896 fixed, and about $1,751 then $2,148 on the ARM."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Sell after",
+              "Interest, fixed",
+              "Interest, ARM"
+            ],
+            "rows": [
+              [
+                "4 years",
+                "$76,197",
+                "$67,176"
+              ],
+              [
+                "10 years",
+                "$181,873",
+                "$190,701"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Leaving after four years, the ARM saves about $9,000. Staying ten years, it costs about $8,800 more. Had the ARM stayed at 5.75%, its ten-year interest would have been $159,447, so the result depends on a rate nobody knows today. These totals cover interest only; add each lender's fees and points before comparing."
+          }
+        ],
+        "paragraphs": [
+          "Compare two invented offers on $300,000 over 30 years: a fixed rate of 6.5%, and an ARM at 5.75% for five years that then moves to 8% and stays there. The monthly payment is about $1,896 fixed, and about $1,751 then $2,148 on the ARM.",
+          "Leaving after four years, the ARM saves about $9,000. Staying ten years, it costs about $8,800 more. Had the ARM stayed at 5.75%, its ten-year interest would have been $159,447, so the result depends on a rate nobody knows today. These totals cover interest only; add each lender's fees and points before comparing."
+        ]
+      },
+      {
+        "heading": "Mistakes that are costly to undo",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Comparing only the first monthly payment.",
+              "Assuming you will move before the reset without a plan for the case where you cannot.",
+              "Reading the lifetime cap as unlikely instead of checking the payment at that rate.",
+              "Choosing the largest loan a lender approves, which leaves no room for a higher payment."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
         "heading": "Questions for every lender",
         "blocks": [
           {
@@ -830,11 +885,11 @@ export const CLAIMS_GUIDES = [
           },
           {
             "type": "p",
-            "text": "Request written estimates from at least three lenders. Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages."
+            "text": "Request written estimates from at least three lenders."
           }
         ],
         "paragraphs": [
-          "Request written estimates from at least three lenders. Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages."
+          "Request written estimates from at least three lenders."
         ]
       },
       {
@@ -896,6 +951,18 @@ export const CLAIMS_GUIDES = [
         "paragraphs": [
           "Points are an upfront fee for a lower rate. Suppose they cost $3,000 and save $50 a month. Simple break-even is 60 months. If you sell or refinance sooner, you lose on the deal. The true break-even is later once you count what the $3,000 could have earned elsewhere."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[CFPB: consumer handbook on adjustable-rate mortgages](https://files.consumerfinance.gov/f/documents/cfpb_charm_booklet.pdf)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -910,7 +977,7 @@ export const CLAIMS_GUIDES = [
     "title": "AI voice scams: a family plan to protect your money",
     "summary": "Cloned voices and convincing messages make urgency more dangerous. Agree on your checks before a call comes.",
     "category": "claims",
-    "minutes": 3,
+    "minutes": 4,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -1010,6 +1077,95 @@ export const CLAIMS_GUIDES = [
         "paragraphs": [
           "Use a different password for email and banking, turn on multi-factor authentication and never read a one-time code to a caller. Email matters most, because it is often used to reset other passwords."
         ]
+      },
+      {
+        "heading": "A worked case: the call about an accident",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "This case is invented to show the decisions. Rita gets a call at 9.40 pm. A voice like her son Ben says he has had an accident, his phone is damaged and a lawyer needs $2,500 tonight. A second caller then gives payment details."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Moment",
+              "What the caller wants",
+              "What Rita's plan says"
+            ],
+            "rows": [
+              [
+                "The voice asks for help",
+                "React before thinking",
+                "Say \"I will call you back\" and hang up"
+              ],
+              [
+                "The new number is offered",
+                "Keep her on their channel",
+                "Dial Ben's saved number, not the new one"
+              ],
+              [
+                "Ben does not answer",
+                "Fill the silence with urgency",
+                "Call the second relative named in the plan"
+              ],
+              [
+                "The \"lawyer\" says it cannot wait",
+                "Stop her checking",
+                "Send nothing until someone she knows confirms"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "A missed call from Ben does not prove the story. It only means she has not checked yet. A genuine emergency can survive ten minutes of verification through a hospital, a relative or the police on a number she looks up herself."
+          }
+        ],
+        "paragraphs": [
+          "This case is invented to show the decisions. Rita gets a call at 9.40 pm. A voice like her son Ben says he has had an accident, his phone is damaged and a lawyer needs $2,500 tonight. A second caller then gives payment details.",
+          "A missed call from Ben does not prove the story. It only means she has not checked yet. A genuine emergency can survive ten minutes of verification through a hospital, a relative or the police on a number she looks up herself."
+        ]
+      },
+      {
+        "heading": "Mistakes that help the scammer",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Asking the caller a question whose answer is on social media, such as a pet's name or a school.",
+              "Saying the family code word first and asking the caller to confirm it. Let them say it.",
+              "Calling back with the redial button, which may return you to the scammer.",
+              "Staying on the line while opening a banking app, so the caller can coach each step.",
+              "Hiding the loss out of embarrassment, which delays the bank report."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "When this plan is not enough",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A code word fails if it was shared in a chat that someone else can read, or if a frightened relative cannot remember it. Change it after any suspected use. The plan also covers only calls that reach a family member. A takeover of your email or phone number needs account recovery with the provider, and payments at work should follow the employer's own approval steps. If you sent the money yourself, do not assume either that it is gone or that it will be refunded: ask your bank what it can reverse."
+          }
+        ],
+        "paragraphs": [
+          "A code word fails if it was shared in a chat that someone else can read, or if a frightened relative cannot remember it. Change it after any suspected use. The plan also covers only calls that reach a family member. A takeover of your email or phone number needs account recovery with the provider, and payments at work should follow the employer's own approval steps. If you sent the money yourself, do not assume either that it is gone or that it will be refunded: ask your bank what it can reverse."
+        ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[FTC: scammers use AI to enhance family emergency schemes](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)",
+              "[FTC: scammers use fake emergencies to steal your money](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money)",
+              "[FTC: credit freeze or fraud alert](https://consumer.ftc.gov/articles/credit-freeze-or-fraud-alert-whats-right-your-credit-report)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -1028,7 +1184,7 @@ export const CLAIMS_GUIDES = [
     "title": "The hidden interest rate in paying monthly instead of yearly",
     "summary": "A small monthly surcharge can equal an expensive loan. How to work out the rate before you choose.",
     "category": "claims",
-    "minutes": 4,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -1149,6 +1305,18 @@ export const CLAIMS_GUIDES = [
         "paragraphs": [
           "This is opportunity cost. Money used to prepay cannot do anything else, so the discount has to be weighed against its best other use. Keeping $1,090 in savings that earn a few percent does not make up for a financing cost above 20%."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[CFPB: loan interest rate compared with APR](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-loan-interest-rate-and-the-apr-en-733/)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -1325,6 +1493,19 @@ export const CLAIMS_GUIDES = [
         "paragraphs": [
           "Some people spend cash that stays visible. A separate account with a named purpose can help. Others feel uneasy with any debt and will keep prepaying. If so, set a minimum reserve first and do not go below it. A plan you can follow is worth more than one that only looks best on a spreadsheet."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[CFPB: what is a prepayment penalty?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957)",
+              "[CFPB: an essential guide to building an emergency fund](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [

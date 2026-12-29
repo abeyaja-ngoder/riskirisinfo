@@ -26,7 +26,6 @@ Money needed within a few years should not depend on the stock market. Consider 
 3. Ask lenders what documents they need for your income type.
 4. Look up first-time buyer programs in your area and read their conditions.
 5. Request written loan estimates from several lenders and compare total costs.
-Official guidance: the home buying section of consumerfinance.gov explains loan estimates and closing costs.
 ## Ten percent or twenty percent down
 For a separate comparison, take a $300,000 home and assume a 30-year fixed loan at 6.5%. Principal and interest only:
 | Down payment | Loan | Monthly payment |
@@ -41,6 +40,9 @@ A home brings repairs that a landlord once paid for. A bigger down payment that 
 - The payment only works if overtime or a bonus continues.
 - You expect to move within a few years, so buying and selling costs have little time to be recovered.
 - High-interest debt is still growing.
+## Official sources and further reading
+- [CFPB: how to read a Loan Estimate](https://www.consumerfinance.gov/owning-a-home/loan-estimate/)
+- [HelpWithMyBank.gov (OCC): removing private mortgage insurance](https://helpwithmybank.gov/help-topics/mortgages-home-equity/private-mortgage-insurance/pmi-removal.html)
 ## FAQ
 Q: Do I need 20% down?
 A: Not always. Many loans allow less, but a smaller down payment usually means a larger loan and may add mortgage insurance.

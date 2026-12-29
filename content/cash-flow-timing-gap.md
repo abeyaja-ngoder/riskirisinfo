@@ -3,7 +3,7 @@ id: cash-flow-timing-gap
 category: basics
 title: Enough income, empty account: fixing the cash-flow timing gap
 summary: A monthly budget can balance while your account still runs short. A dated calendar shows where.
-minutes: 4
+minutes: 3
 updated: 2026-12-29
 ---
 ## A budget has no dates
@@ -28,6 +28,14 @@ Find the lowest balance in the calendar and add a margin for surprises. In the o
 - Split a large bill by setting money aside from the earlier pay.
 - Contact the biller before a missed payment and ask about options.
 - Compare the full fee and interest cost before using any short-term credit.
+## A harder case: irregular income
+Suppose essential bills are $2,000 every month, you start with $1,500 and four months of income total $8,500. Each month's balance is shown after income and bills, for two different arrival orders.
+| Month | Strong month first | Weak months first |
+| 1 | $3,000 | $300 |
+| 2 | $1,800 | -$500 |
+| 3 | $1,000 | $500 |
+| 4 | $2,000 | $2,000 |
+The monthly amounts are $3,500, $800, $1,200 and $3,000 in the first column, and $800, $1,200, $3,000 and $3,500 in the second. Both end at $2,000, yet the second runs out in month two. With irregular income, plan from the weak months: here you would need more than $500 extra at the start. An average monthly income of $2,125 would have hidden the problem.
 ## Build yours in twenty minutes
 1. Write today's balance.
 2. List every expected deposit and bill by date.
@@ -37,6 +45,8 @@ Find the lowest balance in the calendar and add a margin for surprises. In the o
 If income is irregular, use the latest realistic date and a low amount for each payment you expect.
 ## Author’s note
 Many students only realise where they stand when the balance hits zero. Forgotten subscriptions and frequent small purchases make this worse, so put both on your calendar.
+## Official sources and further reading
+- [CFPB: Your Money, Your Goals toolkit](https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/)
 ## FAQ
 Q: How often should I update the calendar?
 A: Each payday is a practical time, and whenever a bill changes.

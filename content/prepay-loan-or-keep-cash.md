@@ -37,6 +37,9 @@ In the example above, prepaying gains $174 in a year without an emergency and lo
 | Savings rate after tax close to the loan rate | Keeping cash |
 ## Behaviour matters too
 Some people spend cash that stays visible. A separate account with a named purpose can help. Others feel uneasy with any debt and will keep prepaying. If so, set a minimum reserve first and do not go below it. A plan you can follow is worth more than one that only looks best on a spreadsheet.
+## Official sources and further reading
+- [CFPB: what is a prepayment penalty?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957)
+- [CFPB: an essential guide to building an emergency fund](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 ## FAQ
 Q: Does prepaying lower my monthly payment?
 A: Not always. Many loans keep the payment and shorten the term. Ask your lender.

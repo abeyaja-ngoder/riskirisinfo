@@ -6,7 +6,7 @@ export const MEDICARE_GUIDES = [
     "title": "2027 401(k) and IRA limits: what to change before January",
     "summary": "The new IRS numbers, what they mean per paycheck and how to prioritize.",
     "category": "medicare",
-    "minutes": 8,
+    "minutes": 7,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -324,12 +324,12 @@ export const MEDICARE_GUIDES = [
         ]
       },
       {
-        "heading": "Sources",
+        "heading": "Official sources and further reading",
         "blocks": [
           {
             "type": "ul",
             "items": [
-              "IRS news release IR-2026-136: irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+              "[IRS news release IR-2026-136: 2027 limits](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500)"
             ]
           }
         ],
@@ -360,7 +360,7 @@ export const MEDICARE_GUIDES = [
     "title": "Social Security's 3.6% raise for 2027: how to budget the real increase",
     "summary": "What the COLA means, why your deposit may differ and how to plan it.",
     "category": "medicare",
-    "minutes": 3,
+    "minutes": 4,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -460,18 +460,6 @@ export const MEDICARE_GUIDES = [
         ]
       },
       {
-        "heading": "A sample January budget",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "On a $2,000 gross benefit, 3.6% adds $72. If deductions rose by an assumed $20 and rent by $40, only $12 would remain. Replace these assumptions with the figures in your own notice."
-          }
-        ],
-        "paragraphs": [
-          "On a $2,000 gross benefit, 3.6% adds $72. If deductions rose by an assumed $20 and rent by $40, only $12 would remain. Replace these assumptions with the figures in your own notice."
-        ]
-      },
-      {
         "heading": "How the adjustment is calculated",
         "blocks": [
           {
@@ -508,13 +496,83 @@ export const MEDICARE_GUIDES = [
         ]
       },
       {
-        "heading": "Sources",
+        "heading": "A worked case with the real Medicare premium",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The standard Medicare Part B premium is $209.40 a month in 2027, up $6.50 from $202.90 in 2026. For someone who pays the standard premium from their benefit, the increase uses part of the COLA."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Monthly benefit",
+              "3.6% increase",
+              "Left after premium rise"
+            ],
+            "rows": [
+              [
+                "$1,200",
+                "$43.20",
+                "$36.70"
+              ],
+              [
+                "$2,000",
+                "$72.00",
+                "$65.50"
+              ],
+              [
+                "$3,000",
+                "$108.00",
+                "$101.50"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The last column subtracts the $6.50 premium increase from the raise. These figures ignore rounding, tax withholding and drug plan premiums. Now suppose a retiree on $2,000 also pays $40 more in rent: $25.50 of the raise remains, before higher food or utility costs. The Part B annual deductible also rises, from $283 to $292."
+          }
+        ],
+        "paragraphs": [
+          "The standard Medicare Part B premium is $209.40 a month in 2027, up $6.50 from $202.90 in 2026. For someone who pays the standard premium from their benefit, the increase uses part of the COLA.",
+          "The last column subtracts the $6.50 premium increase from the raise. These figures ignore rounding, tax withholding and drug plan premiums. Now suppose a retiree on $2,000 also pays $40 more in rent: $25.50 of the raise remains, before higher food or utility costs. The Part B annual deductible also rises, from $283 to $292."
+        ]
+      },
+      {
+        "heading": "Before you spend the raise",
         "blocks": [
           {
             "type": "ul",
             "items": [
-              "Social Security Administration press release: ssa.gov/news/en/press/releases/2026-10-14.html",
-              "ssa.gov/cola for the adjustment and medicare.gov for premiums"
+              "Budgeting the full 3.6% before reading the January notice.",
+              "Treating the average increase of about $75 as your own figure.",
+              "Forgetting that a deductible resets each January, so early medical bills can be higher."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "When this example does not apply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "People with higher incomes pay more than the standard premium. Some people pay Part B directly, have it paid through a state program or are not enrolled yet, so their deposit changes differently. SSI follows its own payment dates. Check the notice for your own benefit instead of copying a row from this table."
+          }
+        ],
+        "paragraphs": [
+          "People with higher incomes pay more than the standard premium. Some people pay Part B directly, have it paid through a state program or are not enrolled yet, so their deposit changes differently. SSI follows its own payment dates. Check the notice for your own benefit instead of copying a row from this table."
+        ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[Social Security Administration: 2027 cost-of-living adjustment](https://www.ssa.gov/news/en/press/releases/2026-10-14.html)",
+              "[CMS: 2027 Medicare Part B premium and deductible](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)",
+              "[IRS Publication 915: taxation of Social Security benefits](https://www.irs.gov/publications/p915)",
+              "[Medicare.gov: Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs)"
             ]
           }
         ],
@@ -590,6 +648,58 @@ export const MEDICARE_GUIDES = [
         ]
       },
       {
+        "heading": "Ten years, the same returns reversed",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Now stretch the test. Each retiree starts with $500,000 and takes $30,000 at the start of every year. The assumed returns for the first retiree are -15%, -10%, 2%, 6%, 8%, 10%, 12%, 14%, 15% and 18%. The second gets exactly the same returns in reverse order."
+          },
+          {
+            "type": "table",
+            "head": [
+              "End of year",
+              "Bad years first",
+              "Good years first"
+            ],
+            "rows": [
+              [
+                "1",
+                "$399,500",
+                "$554,600"
+              ],
+              [
+                "3",
+                "$308,601",
+                "$653,551"
+              ],
+              [
+                "5",
+                "$286,542",
+                "$735,214"
+              ],
+              [
+                "7",
+                "$282,460",
+                "$775,529"
+              ],
+              [
+                "10",
+                "$314,441",
+                "$533,287"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "After ten years the difference is $218,846. Without any withdrawals both would finish with the same $851,249, so the gap comes entirely from taking money out while the order differs. Notice also that the first retiree's strong later years barely repair the damage, because less money was left to grow. The figures ignore inflation, tax and fees, and the return paths are invented to isolate the effect."
+          }
+        ],
+        "paragraphs": [
+          "Now stretch the test. Each retiree starts with $500,000 and takes $30,000 at the start of every year. The assumed returns for the first retiree are -15%, -10%, 2%, 6%, 8%, 10%, 12%, 14%, 15% and 18%. The second gets exactly the same returns in reverse order.",
+          "After ten years the difference is $218,846. Without any withdrawals both would finish with the same $851,249, so the gap comes entirely from taking money out while the order differs. Notice also that the first retiree's strong later years barely repair the damage, because less money was left to grow. The figures ignore inflation, tax and fees, and the return paths are invented to isolate the effect."
+        ]
+      },
+      {
         "heading": "Ways to build flexibility",
         "blocks": [
           {
@@ -616,15 +726,10 @@ export const MEDICARE_GUIDES = [
           {
             "type": "p",
             "text": "In the United States, required minimum distributions from many retirement accounts begin at age 73 for people born from 1951 to 1959, and at 75 for those born in 1960 or later. Roth IRAs do not require them for the original owner. Confirm current rules with the IRS or a tax professional."
-          },
-          {
-            "type": "p",
-            "text": "Official guidance: Investor.gov for retirement planning and irs.gov for required minimum distributions."
           }
         ],
         "paragraphs": [
-          "In the United States, required minimum distributions from many retirement accounts begin at age 73 for people born from 1951 to 1959, and at 75 for those born in 1960 or later. Roth IRAs do not require them for the original owner. Confirm current rules with the IRS or a tax professional.",
-          "Official guidance: Investor.gov for retirement planning and irs.gov for required minimum distributions."
+          "In the United States, required minimum distributions from many retirement accounts begin at age 73 for people born from 1951 to 1959, and at 75 for those born in 1960 or later. Roth IRAs do not require them for the original owner. Confirm current rules with the IRS or a tax professional."
         ]
       },
       {
@@ -662,6 +767,19 @@ export const MEDICARE_GUIDES = [
         "paragraphs": [
           "Compare the planned withdrawal with your current balance, update reliable income such as pensions, and decide in advance what you would cut in a bad year."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[IRS: required minimum distribution questions](https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs)",
+              "[Investor.gov: beginners’ guide to asset allocation, diversification and rebalancing](https://www.investor.gov/sites/investorgov/files/2019-02/Beginners-Guide-to-Asset-Allocation.pdf)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [

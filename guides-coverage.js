@@ -45,15 +45,9 @@ export const COVERAGE_GUIDES = [
               "Compare funds: two funds with different names may hold the same companies.",
               "Include company shares you own directly and any employer stock."
             ]
-          },
-          {
-            "type": "p",
-            "text": "Official guidance: see diversification and fund fees at Investor.gov."
           }
         ],
-        "paragraphs": [
-          "Official guidance: see diversification and fund fees at Investor.gov."
-        ]
+        "paragraphs": []
       },
       {
         "heading": "Options if you are too concentrated",
@@ -110,6 +104,97 @@ export const COVERAGE_GUIDES = [
         "paragraphs": [
           "Recovering from a loss takes a larger percentage gain: a 20% fall needs 25%, and a 50% fall needs 100%."
         ]
+      },
+      {
+        "heading": "Three places, one company",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The funds and weights here are invented. Dana holds $40,000 and also works for a company called Northco."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Holding and value",
+              "Northco share",
+              "In Northco"
+            ],
+            "rows": [
+              [
+                "Large company fund, $20,000",
+                "6%",
+                "$1,200"
+              ],
+              [
+                "Technology fund, $12,000",
+                "15%",
+                "$1,800"
+              ],
+              [
+                "Work shares, $8,000",
+                "100%",
+                "$8,000"
+              ],
+              [
+                "Total, $40,000",
+                "27.5%",
+                "$11,000"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Neither fund looks extreme on its own, yet more than a quarter of the money depends on one firm. A 40% fall in Northco would take $4,400 from this portfolio, or 11%, before any other price moved. Dana's salary depends on the same employer."
+          },
+          {
+            "type": "p",
+            "text": "One response is to direct new contributions elsewhere. Adding $10,000 outside Northco, and assuming no price changes, lowers the share from 27.5% to 22%. Selling is faster but may create tax. If $3,000 of a sale were taxable gain at an assumed 15%, the tax would be $450."
+          }
+        ],
+        "paragraphs": [
+          "The funds and weights here are invented. Dana holds $40,000 and also works for a company called Northco.",
+          "Neither fund looks extreme on its own, yet more than a quarter of the money depends on one firm. A 40% fall in Northco would take $4,400 from this portfolio, or 11%, before any other price moved. Dana's salary depends on the same employer.",
+          "One response is to direct new contributions elsewhere. Adding $10,000 outside Northco, and assuming no price changes, lowers the share from 27.5% to 22%. Selling is faster but may create tax. If $3,000 of a sale were taxable gain at an assumed 15%, the tax would be $450."
+        ]
+      },
+      {
+        "heading": "How overlap gets missed",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Counting funds instead of looking through to what they hold.",
+              "Assuming two index funds are different because their providers are different.",
+              "Reading the fund's own country as the place where its companies earn their money.",
+              "Selling everything at once without checking tax, trading restrictions or employee share rules."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "When concentration may be acceptable",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A top holding of a few percent inside a broad fund is normal for funds weighted by company size. A concentrated position can also be a deliberate choice if losing much of it would not affect essential goals. This check does not tell you which company will fall. It only shows how much would depend on it if one did."
+          }
+        ],
+        "paragraphs": [
+          "A top holding of a few percent inside a broad fund is normal for funds weighted by company size. A concentrated position can also be a deliberate choice if losing much of it would not affect essential goals. This check does not tell you which company will fall. It only shows how much would depend on it if one did."
+        ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[Investor.gov: beginners’ guide to asset allocation, diversification and rebalancing](https://www.investor.gov/sites/investorgov/files/2019-02/Beginners-Guide-to-Asset-Allocation.pdf)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -128,7 +213,7 @@ export const COVERAGE_GUIDES = [
     "title": "Why bond funds can fall when interest rates rise",
     "summary": "Duration explained with simple numbers, plus how to match bonds to the date you need money.",
     "category": "coverage",
-    "minutes": 3,
+    "minutes": 4,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -195,15 +280,9 @@ export const COVERAGE_GUIDES = [
               "Money needed in several years: a fund with duration close to or below your time horizon reduces the mismatch.",
               "A known date: an individual high-quality bond held to maturity can return its face value, if the issuer pays."
             ]
-          },
-          {
-            "type": "p",
-            "text": "Official guidance: Investor.gov explains bond risks, and TreasuryDirect.gov describes US government securities."
           }
         ],
-        "paragraphs": [
-          "Official guidance: Investor.gov explains bond risks, and TreasuryDirect.gov describes US government securities."
-        ]
+        "paragraphs": []
       },
       {
         "heading": "Check credit risk too",
@@ -254,6 +333,83 @@ export const COVERAGE_GUIDES = [
           }
         ],
         "paragraphs": []
+      },
+      {
+        "heading": "Tuition due in two years",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Omar has $20,000 for tuition due in two years and compares two invented bond funds. Rates then rise by one percentage point."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Fund and duration",
+              "Price change",
+              "Value left"
+            ],
+            "rows": [
+              [
+                "Short-term, 2",
+                "-$400",
+                "$19,600"
+              ],
+              [
+                "Longer, 6",
+                "-$1,200",
+                "$18,800"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Values are estimates before interest. Interest received over the following months offsets part of each fall, but the longer fund has less time to recover before the bill arrives. A higher yield on the longer fund does not remove that mismatch. If rates fall by one point instead, the estimate reverses and the longer fund gains more. Omar cannot know which will happen, and the tuition date does not move."
+          }
+        ],
+        "paragraphs": [
+          "Omar has $20,000 for tuition due in two years and compares two invented bond funds. Rates then rise by one percentage point.",
+          "Values are estimates before interest. Interest received over the following months offsets part of each fall, but the longer fund has less time to recover before the bill arrives. A higher yield on the longer fund does not remove that mismatch. If rates fall by one point instead, the estimate reverses and the longer fund gains more. Omar cannot know which will happen, and the tuition date does not move."
+        ]
+      },
+      {
+        "heading": "Misreadings to avoid",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Reading the yield as a promised return. A fund's price can fall by more than a year of income.",
+              "Using average maturity and duration as if they were the same number.",
+              "Assuming \"government\" means the price cannot fall.",
+              "Choosing by last year's return, which may mostly reflect which way rates moved."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "When these rules fit less well",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An individual bond held to maturity still moves in price along the way, but if the issuer pays you receive the face value on the date, so interim prices matter mainly if you must sell. Duration is an estimate that becomes less accurate for large rate changes and for bonds that can be repaid early. An investor with a long horizon who keeps reinvesting may accept the fall in exchange for higher future income."
+          }
+        ],
+        "paragraphs": [
+          "An individual bond held to maturity still moves in price along the way, but if the issuer pays you receive the face value on the date, so interim prices matter mainly if you must sell. Duration is an estimate that becomes less accurate for large rate changes and for bonds that can be repaid early. An investor with a long horizon who keeps reinvesting may accept the fall in exchange for higher future income."
+        ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[SEC investor bulletin: interest rate risk and bond prices](https://www.sec.gov/files/ib_interestraterisk.pdf)",
+              "[TreasuryDirect: US Treasury marketable securities](https://www.treasurydirect.gov/marketable-securities/)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -272,7 +428,7 @@ export const COVERAGE_GUIDES = [
     "title": "Stress test your portfolio before the market does",
     "summary": "Turn percentages into money to find a level of risk you can actually hold.",
     "category": "coverage",
-    "minutes": 3,
+    "minutes": 4,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -322,16 +478,11 @@ export const COVERAGE_GUIDES = [
           {
             "type": "p",
             "text": "Real downturns can be deeper, and bonds can fall at the same time. After a 28% loss, you need a gain of about 39% to return to the starting point."
-          },
-          {
-            "type": "p",
-            "text": "Official guidance: Investor.gov covers asset allocation."
           }
         ],
         "paragraphs": [
           "Take a $20,000 portfolio and suppose shares fall 35% while the rest holds its value.",
-          "Real downturns can be deeper, and bonds can fall at the same time. After a 28% loss, you need a gain of about 39% to return to the starting point.",
-          "Official guidance: Investor.gov covers asset allocation."
+          "Real downturns can be deeper, and bonds can fall at the same time. After a 28% loss, you need a gain of about 39% to return to the starting point."
         ]
       },
       {
@@ -380,6 +531,75 @@ export const COVERAGE_GUIDES = [
         ]
       },
       {
+        "heading": "One portfolio, two deadlines",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sam has $30,000, with 70% in shares, and needs $12,000 of it for a home deposit in 18 months. Assume shares fall 35% and the rest holds its value."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Approach",
+              "Loss",
+              "Left in total"
+            ],
+            "rows": [
+              [
+                "Everything in one mix",
+                "$7,350",
+                "$22,650"
+              ],
+              [
+                "Deposit kept in cash",
+                "$4,410",
+                "$25,590"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The first approach holds $21,000 in shares, the second $12,600. After paying the deposit, $10,650 is left in the first case and $13,590 in the second. In the first row Sam can still pay the deposit, but only by selling shares after the fall. In the second, the deposit is already there and the shares can be left alone. The smaller loss comes from holding less in shares overall, so it would also mean smaller gains if markets rose."
+          },
+          {
+            "type": "p",
+            "text": "Now add a job loss. If essential spending is $2,000 a month and there is no separate emergency fund, three months without pay needs another $6,000. That can turn a tolerable loss into a forced sale."
+          }
+        ],
+        "paragraphs": [
+          "Sam has $30,000, with 70% in shares, and needs $12,000 of it for a home deposit in 18 months. Assume shares fall 35% and the rest holds its value.",
+          "The first approach holds $21,000 in shares, the second $12,600. After paying the deposit, $10,650 is left in the first case and $13,590 in the second. In the first row Sam can still pay the deposit, but only by selling shares after the fall. In the second, the deposit is already there and the shares can be left alone. The smaller loss comes from holding less in shares overall, so it would also mean smaller gains if markets rose.",
+          "Now add a job loss. If essential spending is $2,000 a month and there is no separate emergency fund, three months without pay needs another $6,000. That can turn a tolerable loss into a forced sale."
+        ]
+      },
+      {
+        "heading": "How this test goes wrong",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Testing only the percentage, not the dollar amount.",
+              "Answering a risk questionnaire during a strong market and never repeating it.",
+              "Counting the same cash twice, as both the emergency fund and the deposit.",
+              "Writing \"I will hold\" without checking whether a bill would force a sale."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Limits of this test",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "One assumed fall is not the worst case. Real downturns can be deeper or last for years, bonds can fall at the same time, and a single currency or company adds risks this table leaves out. Someone with a pension that covers essentials and no near deadline may have more capacity than the same numbers suggest for someone with irregular income."
+          }
+        ],
+        "paragraphs": [
+          "One assumed fall is not the worst case. Real downturns can be deeper or last for years, bonds can fall at the same time, and a single currency or company adds risks this table leaves out. Someone with a pension that covers essentials and no near deadline may have more capacity than the same numbers suggest for someone with irregular income."
+        ]
+      },
+      {
         "heading": "Author’s note",
         "blocks": [
           {
@@ -390,6 +610,18 @@ export const COVERAGE_GUIDES = [
         "paragraphs": [
           "I often see people enter crypto, shares or get-rich-quick schemes because a friend or influencer did. Understand the risk before you decide how much of it you can bear."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[Investor.gov: beginners’ guide to asset allocation, diversification and rebalancing](https://www.investor.gov/sites/investorgov/files/2019-02/Beginners-Guide-to-Asset-Allocation.pdf)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -560,6 +792,18 @@ export const COVERAGE_GUIDES = [
         "paragraphs": [
           "When you project savings, use a compound rate and test a lower one. Entering a simple average into a compound growth calculator overstates the ending balance when returns vary. The longer the period, the larger that error can become in money terms."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[SEC: guide to mutual funds, including fees and past performance](https://www.sec.gov/investor/pubs/sec-guide-to-mutual-funds.pdf)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [

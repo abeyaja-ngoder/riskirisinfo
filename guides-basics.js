@@ -6,7 +6,7 @@ export const BASICS_GUIDES = [
     "title": "How to build an emergency fund that actually holds up",
     "summary": "How much to save, where to keep it and how to get there on a tight budget, with a worked example.",
     "category": "basics",
-    "minutes": 6,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -127,16 +127,17 @@ export const BASICS_GUIDES = [
         ]
       },
       {
-        "heading": "Official sources",
+        "heading": "Official sources and further reading",
         "blocks": [
           {
-            "type": "p",
-            "text": "Deposit insurance limits: fdic.gov in the United States. Budgeting and savings guidance: consumerfinance.gov."
+            "type": "ul",
+            "items": [
+              "[CFPB: an essential guide to building an emergency fund](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)",
+              "[FDIC: deposit insurance](https://www.fdic.gov/resources/deposit-insurance)"
+            ]
           }
         ],
-        "paragraphs": [
-          "Deposit insurance limits: fdic.gov in the United States. Budgeting and savings guidance: consumerfinance.gov."
-        ]
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -155,7 +156,7 @@ export const BASICS_GUIDES = [
     "title": "Inflation and your money: protecting your buying power",
     "summary": "Understand real returns and decide where short-term and long-term money should sit.",
     "category": "basics",
-    "minutes": 3,
+    "minutes": 4,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -230,15 +231,9 @@ export const BASICS_GUIDES = [
               "Build skills that support your earning power.",
               "Avoid rushing into risky products sold as inflation-proof."
             ]
-          },
-          {
-            "type": "p",
-            "text": "Official source: the Consumer Price Index from the Bureau of Labor Statistics (bls.gov). Outside the US, use your national statistics office."
           }
         ],
-        "paragraphs": [
-          "Official source: the Consumer Price Index from the Bureau of Labor Statistics (bls.gov). Outside the US, use your national statistics office."
-        ]
+        "paragraphs": []
       },
       {
         "heading": "Why prices rise",
@@ -328,6 +323,87 @@ export const BASICS_GUIDES = [
         "paragraphs": [
           "The official inflation figure is an average, so it may not match what a student experiences. When food, rent for a room and transport take most of your money, it is more useful to work out how much your own costs have risen."
         ]
+      },
+      {
+        "heading": "A worked case: a goal that moves",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Nadia needs $10,000 of today's goods in five years. This case assumes prices rise a steady 3% a year and interest is earned monthly, with no tax."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Assumption",
+              "Target in five years",
+              "Needed each month"
+            ],
+            "rows": [
+              [
+                "Ignoring inflation, no interest",
+                "$10,000",
+                "$167"
+              ],
+              [
+                "Including inflation, no interest",
+                "$11,593",
+                "$193"
+              ],
+              [
+                "Including inflation, 3% a year on savings",
+                "$11,593",
+                "$179"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The second row is the one people often miss: aiming at $10,000 leaves her about $1,600 short of the goods she planned to buy. Interest reduces the monthly amount but, after tax, would reduce it by less than shown. She should recheck the price of the actual item once a year, because one product can rise much faster or slower than the average."
+          }
+        ],
+        "paragraphs": [
+          "Nadia needs $10,000 of today's goods in five years. This case assumes prices rise a steady 3% a year and interest is earned monthly, with no tax.",
+          "The second row is the one people often miss: aiming at $10,000 leaves her about $1,600 short of the goods she planned to buy. Interest reduces the monthly amount but, after tax, would reduce it by less than shown. She should recheck the price of the actual item once a year, because one product can rise much faster or slower than the average."
+        ]
+      },
+      {
+        "heading": "Three traps",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Subtracting last month's price change from a yearly savings rate. Compare annual figures with annual figures.",
+              "Treating lower inflation as lower prices. Prices are then still rising, only more slowly.",
+              "Moving next year's rent into shares to \"beat inflation\". A large fall can cost far more than a year of rising prices."
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "When beating inflation is not the goal",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Money for bills in the next few weeks has one job: to be there. Paying down a card at 24% usually matters more than finding an investment that stays ahead of 3% inflation. A fixed payment on an existing loan does not rise with prices, but that helps only if your income keeps up and the payment stays affordable."
+          }
+        ],
+        "paragraphs": [
+          "Money for bills in the next few weeks has one job: to be there. Paying down a card at 24% usually matters more than finding an investment that stays ahead of 3% inflation. A fixed payment on an existing loan does not rise with prices, but that helps only if your income keeps up and the payment stays affordable."
+        ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[Bureau of Labor Statistics: Consumer Price Index questions and answers](https://www.bls.gov/cpi/questions-and-answers.htm)",
+              "[Bureau of Labor Statistics: latest CPI release](https://www.bls.gov/news.release/cpi.htm)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -346,7 +422,7 @@ export const BASICS_GUIDES = [
     "title": "Enough income, empty account: fixing the cash-flow timing gap",
     "summary": "A monthly budget can balance while your account still runs short. A dated calendar shows where.",
     "category": "basics",
-    "minutes": 4,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -463,6 +539,53 @@ export const BASICS_GUIDES = [
         "paragraphs": []
       },
       {
+        "heading": "A harder case: irregular income",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suppose essential bills are $2,000 every month, you start with $1,500 and four months of income total $8,500. Each month's balance is shown after income and bills, for two different arrival orders."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Month",
+              "Strong month first",
+              "Weak months first"
+            ],
+            "rows": [
+              [
+                "1",
+                "$3,000",
+                "$300"
+              ],
+              [
+                "2",
+                "$1,800",
+                "-$500"
+              ],
+              [
+                "3",
+                "$1,000",
+                "$500"
+              ],
+              [
+                "4",
+                "$2,000",
+                "$2,000"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The monthly amounts are $3,500, $800, $1,200 and $3,000 in the first column, and $800, $1,200, $3,000 and $3,500 in the second. Both end at $2,000, yet the second runs out in month two. With irregular income, plan from the weak months: here you would need more than $500 extra at the start. An average monthly income of $2,125 would have hidden the problem."
+          }
+        ],
+        "paragraphs": [
+          "Suppose essential bills are $2,000 every month, you start with $1,500 and four months of income total $8,500. Each month's balance is shown after income and bills, for two different arrival orders.",
+          "The monthly amounts are $3,500, $800, $1,200 and $3,000 in the first column, and $800, $1,200, $3,000 and $3,500 in the second. Both end at $2,000, yet the second runs out in month two. With irregular income, plan from the weak months: here you would need more than $500 extra at the start. An average monthly income of $2,125 would have hidden the problem."
+        ]
+      },
+      {
         "heading": "Build yours in twenty minutes",
         "blocks": [
           {
@@ -495,6 +618,18 @@ export const BASICS_GUIDES = [
         "paragraphs": [
           "Many students only realise where they stand when the balance hits zero. Forgotten subscriptions and frequent small purchases make this worse, so put both on your calendar."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[CFPB: Your Money, Your Goals toolkit](https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -513,7 +648,7 @@ export const BASICS_GUIDES = [
     "title": "Did your raise make you richer? Test it after tax and inflation",
     "summary": "A simple calculation that separates a bigger number on your payslip from more purchasing power.",
     "category": "basics",
-    "minutes": 4,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -608,6 +743,18 @@ export const BASICS_GUIDES = [
         ]
       },
       {
+        "heading": "When a raise can leave you behind",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Some benefits or allowances shrink as income rises. Take the same example, where the raise adds $1,500 after tax, but assume it also removes a $900 yearly allowance. Take-home income becomes $32,600. In last year's prices that is about $31,346, a real fall of about 2% despite a 5% raise. This is an invented rule, so check whether your own childcare support, housing allowance or other benefit has an income limit. It is not a reason to refuse a raise without doing the full calculation, including pension and future pay effects."
+          }
+        ],
+        "paragraphs": [
+          "Some benefits or allowances shrink as income rises. Take the same example, where the raise adds $1,500 after tax, but assume it also removes a $900 yearly allowance. Take-home income becomes $32,600. In last year's prices that is about $31,346, a real fall of about 2% despite a 5% raise. This is an invented rule, so check whether your own childcare support, housing allowance or other benefit has an income limit. It is not a reason to refuse a raise without doing the full calculation, including pension and future pay effects."
+        ]
+      },
+      {
         "heading": "Using it in a pay talk",
         "blocks": [
           {
@@ -630,6 +777,19 @@ export const BASICS_GUIDES = [
         "paragraphs": [
           "If your real pay rose, decide where the increase goes before spending habits absorb it. You could send half to savings or debt and keep half to enjoy. This is an example of a rule, not a requirement."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[Bureau of Labor Statistics: Consumer Price Index questions and answers](https://www.bls.gov/cpi/questions-and-answers.htm)",
+              "[Shafir, Diamond and Tversky (1997), “Money Illusion”, Quarterly Journal of Economics](https://ideas.repec.org/a/oup/qjecon/v112y1997i2p341-374..html)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -648,7 +808,7 @@ export const BASICS_GUIDES = [
     "title": "10 money mistakes I see among students and young people",
     "summary": "An economics lecturer’s observations, with one practical fix for each.",
     "category": "basics",
-    "minutes": 5,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -656,11 +816,11 @@ export const BASICS_GUIDES = [
         "blocks": [
           {
             "type": "p",
-            "text": "These are the habits I see most often among students and people around me. They are observations, not survey results. None of them requires a large income to begin fixing."
+            "text": "These are the habits I see most often among students and people around me. They are observations, not survey results. None of them requires a large income to begin fixing. The habits are not tied to one country’s rules. One example below uses Indonesian rupiah; replace it with your own currency and prices."
           }
         ],
         "paragraphs": [
-          "These are the habits I see most often among students and people around me. They are observations, not survey results. None of them requires a large income to begin fixing."
+          "These are the habits I see most often among students and people around me. They are observations, not survey results. None of them requires a large income to begin fixing. The habits are not tied to one country’s rules. One example below uses Indonesian rupiah; replace it with your own currency and prices."
         ]
       },
       {
@@ -704,11 +864,11 @@ export const BASICS_GUIDES = [
         "blocks": [
           {
             "type": "p",
-            "text": "A broken laptop, illness or an unplanned trip home leads straight to borrowing. Fix: start with a small fixed target in a separate account and refill it after use."
+            "text": "With no cash set aside, even a modest surprise has to be borrowed. Fix: start with a small fixed target in a separate account and refill it after use."
           }
         ],
         "paragraphs": [
-          "A broken laptop, illness or an unplanned trip home leads straight to borrowing. Fix: start with a small fixed target in a separate account and refill it after use."
+          "With no cash set aside, even a modest surprise has to be borrowed. Fix: start with a small fixed target in a separate account and refill it after use."
         ]
       },
       {
@@ -728,11 +888,11 @@ export const BASICS_GUIDES = [
         "blocks": [
           {
             "type": "p",
-            "text": "Some enter crypto, shares or get-rich-quick schemes because a friend or influencer did, without understanding the risk. Fix: if you cannot explain how it earns money and how you could lose, do not put money in. Check that the provider is licensed."
+            "text": "Some enter crypto, shares or get-rich-quick schemes because a friend or influencer did, without understanding the risk. Fix: if you cannot explain how it earns money and how you could lose, do not put money in. Check that the provider is licensed by your country’s financial regulator; in Indonesia that is the OJK."
           }
         ],
         "paragraphs": [
-          "Some enter crypto, shares or get-rich-quick schemes because a friend or influencer did, without understanding the risk. Fix: if you cannot explain how it earns money and how you could lose, do not put money in. Check that the provider is licensed."
+          "Some enter crypto, shares or get-rich-quick schemes because a friend or influencer did, without understanding the risk. Fix: if you cannot explain how it earns money and how you could lose, do not put money in. Check that the provider is licensed by your country’s financial regulator; in Indonesia that is the OJK."
         ]
       },
       {
@@ -794,6 +954,19 @@ export const BASICS_GUIDES = [
         "paragraphs": [
           "Do not try all ten at once. Record two weeks of spending, then pick the mistake that costs you most."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[CFPB: an essential guide to building an emergency fund](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)",
+              "[OJK (Indonesia, in Indonesian): how to check that an investment offer is licensed](https://pasarmodal.ojk.go.id/News/Detail/20374)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -969,6 +1142,18 @@ export const BASICS_GUIDES = [
         "paragraphs": [
           "Saved time has an opportunity cost: it could go to rest, study, family or paid work. Do not automatically price every free hour at your wage, since you may not be able to sell it. Ask instead what you would actually do with 16 extra hours a month and what that is worth to you."
         ]
+      },
+      {
+        "heading": "Official sources and further reading",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "[US Department of Labor: what counts as hours worked](https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked)"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [

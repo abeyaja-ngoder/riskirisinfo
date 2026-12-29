@@ -36,6 +36,8 @@ Returns multiply; they do not add. A gain and a loss of the same percentage act 
 Take yearly returns of 15%, -10%, 20%, -5% and 10%. Their simple average is 6%. Multiplying 1.15, 0.90, 1.20, 0.95 and 1.10 gives about 1.298, so $10,000 ends near $12,978. The compound rate is about 5.4% a year. Had $10,000 grown at a steady 6%, it would have reached about $13,382.
 ## Use it in planning
 When you project savings, use a compound rate and test a lower one. Entering a simple average into a compound growth calculator overstates the ending balance when returns vary. The longer the period, the larger that error can become in money terms.
+## Official sources and further reading
+- [SEC: guide to mutual funds, including fees and past performance](https://www.sec.gov/investor/pubs/sec-guide-to-mutual-funds.pdf)
 ## FAQ
 Q: Does this apply if I add money every month?
 A: Yes, but your personal result also depends on the timing of deposits, so it can differ from the fund's published rate.

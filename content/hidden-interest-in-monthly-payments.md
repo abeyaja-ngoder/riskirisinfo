@@ -3,7 +3,7 @@ id: hidden-interest-in-monthly-payments
 category: claims
 title: The hidden interest rate in paying monthly instead of yearly
 summary: A small monthly surcharge can equal an expensive loan. How to work out the rate before you choose.
-minutes: 4
+minutes: 3
 updated: 2026-12-29
 ---
 ## A price choice that is really a loan
@@ -30,6 +30,8 @@ For the last row, enter this formula: =RATE(11, -110, 1200-110)*12. The first nu
 5. If yearly is cheaper but hard to afford now, save one twelfth each month and switch at the next renewal.
 ## The economics behind it
 This is opportunity cost. Money used to prepay cannot do anything else, so the discount has to be weighed against its best other use. Keeping $1,090 in savings that earn a few percent does not make up for a financing cost above 20%.
+## Official sources and further reading
+- [CFPB: loan interest rate compared with APR](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-loan-interest-rate-and-the-apr-en-733/)
 ## FAQ
 Q: Is every monthly plan expensive?
 A: No. If twelve payments equal the annual price and there are no fees, paying monthly costs nothing extra.

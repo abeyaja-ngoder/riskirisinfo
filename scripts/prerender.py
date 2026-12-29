@@ -7,13 +7,14 @@ G = [b.parse(p) for p in sorted(glob.glob('content/*.md'))]
 E = html.escape
 def view(n): return re.search(r'<section data-view="%s".*?(?=\n\s*<!--|\n\s*</main>)' % n, T, re.S)[0]
 def links(): return '<ul>' + ''.join(f'<li><a href="/lesson/{g["id"]}">{E(g["title"])}</a>: {E(g["summary"])}</li>' for g in G) + '</ul>'
+def rich(v): return re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', r'<a href="\2" rel="noopener">\1</a>', E(v))
 def block(x):
     t = x['type']
-    if t in ('ul', 'ol'): return f'<{t} class="lesson-list">' + ''.join(f'<li>{E(i)}</li>' for i in x['items']) + f'</{t}>'
+    if t in ('ul', 'ol'): return f'<{t} class="lesson-list">' + ''.join(f'<li>{rich(i)}</li>' for i in x['items']) + f'</{t}>'
     if t == 'table':
         row = lambda r, c: '<tr>' + ''.join(f'<{c}>{E(v)}</{c}>' for v in r) + '</tr>'
         return '<div class="table-wrap"><table><thead>' + row(x['head'], 'th') + '</thead><tbody>' + ''.join(row(r, 'td') for r in x['rows']) + '</tbody></table></div>'
-    return f'<p{" class=lesson-note" if t == "note" else ""}>{E(x["text"])}</p>'
+    return f'<p{" class=lesson-note" if t == "note" else ""}>{rich(x["text"])}</p>'
 def page(path, body, title, desc, out, js=False, ads=False):
     s = re.sub(r'(<main[^>]*>).*(</main>)', lambda m: m[1] + body + m[2], T, flags=re.S)
     s = re.sub(r'<title.*?</title>', lambda m: f'<title>{E(title)}</title>', s)
@@ -33,7 +34,7 @@ page('/contact', home.replace('aria-labelledby="home-title"', 'aria-labelledby="
 for n in ('about', 'editorial', 'privacy', 'terms', 'disclaimer'):
     page('/' + n, show(view(n)), f'{n.title()} | RiskIris', f'RiskIris {n} page.', n + '.html')
 for g in G:
-    body = f'<article><a class="back-link" href="/lessons">Back to guides</a><h1>{E(g["title"])}</h1><p class="meta">{g["minutes"]} min read · Updated {g["updated"]}</p><p class="meta">Written by <a href="/about">Abeyzura</a>, economics lecturer · Reviewed by the RiskIris team</p><p class="lead">{E(g["summary"])}</p><div class="lesson-body">'
+    body = f'<article><a class="back-link" href="/lessons">Back to guides</a><h1>{E(g["title"])}</h1><p class="meta">{g["minutes"]} min read · Updated {g["updated"]}</p><p class="meta">Written by <a href="/about">Abeyzura</a>, economics lecturer · Reviewed by Alberto, RiskIris team</p><p class="lead">{E(g["summary"])}</p><div class="lesson-body">'
     body += ''.join(f'<h2>{E(s["heading"])}</h2>' + ''.join(map(block, s['blocks'])) for s in g['sections'])
     body += '<h2>Frequently asked questions</h2>' + ''.join(f'<h3>{E(f["q"])}</h3><p>{E(f["a"])}</p>' for f in g['faq'])
     rel = [x for x in G if x['category'] == g['category'] and x is not g][:3]

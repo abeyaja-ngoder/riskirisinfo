@@ -75,8 +75,10 @@ Choose one day each month to open every provider's app and your bank statement. 
 ## Author’s note
 What I see most is paylater used for gadgets, clothes or holidays without adding up the total cost or thinking about the months that follow.
 In my view, the problem with paylater is not only interest. It also uses up next month’s income before you receive it. Before buying, look at the total you will pay and the money left after all instalments.
-## Official sources
-Buy now, pay later guidance: consumerfinance.gov. Free US credit reports: AnnualCreditReport.com.
+## Official sources and further reading
+- [CFPB: what is a buy now, pay later loan?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-buy-now-pay-later-bnpl-loan-en-2119/)
+- [FICO: credit scores that include BNPL data](https://www.fico.com/en/newsroom/fico-unveils-groundbreaking-credit-scores-incorporate-buy-now-pay-later-data)
+- [AnnualCreditReport.com: free US credit reports](https://www.annualcreditreport.com/index.action)
 ## FAQ
 Q: Is zero interest really free?
 A: It can be if you pay on time and there are no fees. Late, account or bank fees can change that.
