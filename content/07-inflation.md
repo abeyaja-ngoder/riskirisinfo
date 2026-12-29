@@ -21,13 +21,6 @@ Higher potential return brings a risk of loss, and no investment is certain to b
 - Review your budget when essential costs change.
 - Build skills that support your earning power.
 - Avoid rushing into risky products sold as inflation-proof.
-## Find your own inflation rate
-Pick your five largest spending categories and compare what you paid over the last three months with the same months a year earlier. For example, if the same basket of essentials rose from $2,000 to $2,100, your increase was 5%. A 4% savings yield would not keep pace with that before tax. Use the result to renegotiate bills, adjust sinking funds and review your income, rather than taking more investment risk with money you need soon.
-## What 3% does over ten years
-If prices rise 3% a year, $10,000 held in cash for ten years buys about what $7,400 buys today. If savings earn 4% while prices rise 3%, the real gain before tax is only about 1% a year.
-1. Compare your spending now with the same month last year.
-2. Separate price increases from extra purchases.
-3. Review the rate on your savings.
 Official source: the Consumer Price Index from the Bureau of Labor Statistics (bls.gov). Outside the US, use your national statistics office.
 ## Why prices rise
 Economists often describe three forces. Demand can grow faster than the economy can supply goods. Production costs, such as energy or wages, can rise and be passed on. Expectations matter too: firms and workers who expect higher prices may set prices and pay accordingly. These forces often act together, so one price jump rarely has a single cause.
@@ -41,6 +34,8 @@ Weight each price change by its share of your spending. The figures below are in
 | Total | 100% | | 3.55% |
 ## Do not forget tax
 If savings pay 4% and interest is taxed at 20%, you keep 3.2%. With 3% inflation, purchasing power grows only about 0.2%. A balance can rise every year while what it buys barely changes.
+## Author’s view
+The official inflation figure is an average, so it may not match what a student experiences. When food, rent for a room and transport take most of your money, it is more useful to work out how much your own costs have risen.
 ## FAQ
 Q: Should I stop holding cash?
 A: No. Emergency money needs to be available even if inflation slowly erodes it.

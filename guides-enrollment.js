@@ -319,6 +319,18 @@ export const ENROLLMENT_GUIDES = [
         "paragraphs": [
           "The Federal Reserve sets conditions for US dollar rates. Your own central bank, deposit insurer and tax rules decide what applies to savings in your currency. The method on this page still works: find your real yield, subtract fees and tax, confirm the insurance limit and compare. Do not convert money into another currency only to chase a higher headline rate, because an exchange rate move can erase a year of interest quickly."
         ]
+      },
+      {
+        "heading": "Official sources",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Federal Reserve statement of December 9, 2026: federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm. Deposit insurance: fdic.gov and ncua.gov."
+          }
+        ],
+        "paragraphs": [
+          "Federal Reserve statement of December 9, 2026: federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm. Deposit insurance: fdic.gov and ncua.gov."
+        ]
       }
     ],
     "faq": [
@@ -345,7 +357,7 @@ export const ENROLLMENT_GUIDES = [
     "title": "Down payment plan for 2027: budget for the cash you need, not just 10% or 20%",
     "summary": "Add closing costs and a cushion to your target, then turn it into a monthly savings figure.",
     "category": "enrollment",
-    "minutes": 4,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -443,41 +455,6 @@ export const ENROLLMENT_GUIDES = [
               "Look up first-time buyer programs in your area and read their conditions.",
               "Request written loan estimates from several lenders and compare total costs."
             ]
-          }
-        ],
-        "paragraphs": []
-      },
-      {
-        "heading": "A three-year target",
-        "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Part",
-              "Amount"
-            ],
-            "rows": [
-              [
-                "10% down on a $300,000 home",
-                "$30,000"
-              ],
-              [
-                "Closing costs, assumed at 3%",
-                "$9,000"
-              ],
-              [
-                "Cash reserve",
-                "$6,000"
-              ],
-              [
-                "Total",
-                "$45,000"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "With $9,000 already saved, the $36,000 gap over 36 months is $1,000 a month. If that is too much, extend the date or lower the price and recalculate."
           },
           {
             "type": "p",
@@ -485,7 +462,6 @@ export const ENROLLMENT_GUIDES = [
           }
         ],
         "paragraphs": [
-          "With $9,000 already saved, the $36,000 gap over 36 months is $1,000 a month. If that is too much, extend the date or lower the price and recalculate.",
           "Official guidance: the home buying section of consumerfinance.gov explains loan estimates and closing costs."
         ]
       },
@@ -494,7 +470,7 @@ export const ENROLLMENT_GUIDES = [
         "blocks": [
           {
             "type": "p",
-            "text": "On a $300,000 home, assume a 30-year fixed loan at 6.5%. Principal and interest only:"
+            "text": "For a separate comparison, take a $300,000 home and assume a 30-year fixed loan at 6.5%. Principal and interest only:"
           },
           {
             "type": "table",
@@ -522,7 +498,7 @@ export const ENROLLMENT_GUIDES = [
           }
         ],
         "paragraphs": [
-          "On a $300,000 home, assume a 30-year fixed loan at 6.5%. Principal and interest only:",
+          "For a separate comparison, take a $300,000 home and assume a 30-year fixed loan at 6.5%. Principal and interest only:",
           "The larger deposit lowers the payment by about $190, but uses another $30,000. In the United States, a conventional loan with less than 20% down usually also requires private mortgage insurance (PMI). You can generally ask to cancel it when the balance is scheduled to reach 80% of the original value, subject to conditions. Ask for the PMI cost in writing. Other countries and loan programs have different rules."
         ]
       },

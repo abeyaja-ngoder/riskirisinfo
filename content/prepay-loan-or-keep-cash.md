@@ -3,7 +3,7 @@ id: prepay-loan-or-keep-cash
 category: claims
 title: Prepay a loan or keep the cash? Put a price on flexibility
 summary: Paying early saves interest, but money sent to a lender may not come back when you need it.
-minutes: 4
+minutes: 3
 updated: 2026-12-29
 ---
 ## The trade-off
@@ -26,6 +26,17 @@ Suppose you prepaid, then needed $3,000 and could only borrow on a card at 27%. 
 Keep a starter reserve, then prepay part of the surplus. Review every few months. If the debt carries a very high rate, such as many card balances, reducing it usually deserves priority once a basic buffer exists.
 ## Do it safely
 Ask the lender for the payoff effect in writing, label the extra payment as principal where possible and check the next statement. Never stop required instalments because you paid extra earlier unless the lender confirms it.
+## The break-even view
+In the example above, prepaying gains $174 in a year without an emergency and loses $540 compared with keeping cash if a $3,000 borrowing need lasts the whole year. If you treat those as the only two outcomes, they balance when the chance of the emergency is about 24%: 174 divided by the sum of 174 and 540. This ignores timing and the value people place on feeling secure, but it shows that a modest risk can outweigh a certain-looking saving.
+## What changes the answer
+| Situation | Leans toward |
+| Stable income and another cash reserve | Prepaying |
+| Irregular income or possible job loss | Keeping cash |
+| High loan rate and no penalty | Prepaying |
+| Expensive backup borrowing | Keeping cash |
+| Savings rate after tax close to the loan rate | Keeping cash |
+## Behaviour matters too
+Some people spend cash that stays visible. A separate account with a named purpose can help. Others feel uneasy with any debt and will keep prepaying. If so, set a minimum reserve first and do not go below it. A plan you can follow is worth more than one that only looks best on a spreadsheet.
 ## FAQ
 Q: Does prepaying lower my monthly payment?
 A: Not always. Many loans keep the payment and shorten the term. Ask your lender.

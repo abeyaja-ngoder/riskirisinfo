@@ -18,16 +18,11 @@ Suppose an ARM stays at 6% for five years, then resets to 8%. You would still ow
 - What are the caps for the first reset, each later reset and the life of the loan?
 - Is there a prepayment penalty?
 - What are the points, fees and total cost over the years you expect to stay?
+Request written estimates from at least three lenders. Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages.
 ## Do not count on refinancing
 A plan to refinance before the reset assumes that rates will be favorable, your home will hold its value and you will still qualify. Any of these can fail. Choose a loan you could keep.
 ## Which may suit you
 A fixed rate suits buyers who value a predictable payment and expect to stay for years. An ARM may suit someone who will very likely sell before the reset and can afford the worst case allowed by the caps if plans change.
-## See the payment difference
-For a $250,000, 30-year loan, principal and interest are about $1,499 a month at 6% and about $1,834 at 8%. Taxes and insurance are extra. An adjustable loan's later payment depends on the remaining balance and its own terms, so ask the lender for the highest possible payment in writing.
-1. Request loan estimates from at least three lenders on the same day.
-2. Compare rate, fees, caps and first adjustment date.
-3. Test the highest payment against your budget.
-Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages.
 ## Where an early payment goes
 On $250,000 at 6% over 30 years, the payment is about $1,499. In the first month, about $1,250 is interest and only $249 reduces the loan. The interest share falls as the balance falls. Over the full term, interest would total roughly $290,000 if you never prepaid or refinanced.
 ## How an adjustable rate is set
@@ -37,5 +32,3 @@ Points are an upfront fee for a lower rate. Suppose they cost $3,000 and save $5
 ## FAQ
 Q: Does a fixed rate mean my total housing payment never changes?
 A: No. Property taxes, insurance and association fees can still rise.
-Q: Are discount points worth paying?
-A: Divide their cost by the monthly saving to find the break-even month. Selling or refinancing earlier means you lose part of the benefit.

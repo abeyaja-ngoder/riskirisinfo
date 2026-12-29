@@ -4,7 +4,7 @@ category: claims
 title: Buy now, pay later and your credit score: what to check before you tap
 summary: Small instalments can add up. How to track them and why they may appear on your credit file.
 minutes: 8
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 ## Why it deserves a second look
 Buy now, pay later (BNPL) splits a purchase into instalments, often four payments over six weeks. One plan is easy to manage. Five overlapping plans with different due dates are not.
@@ -72,6 +72,11 @@ Parents can use the same table to show teenagers that splitting a price does not
 The end of the year is when small plans tend to pile up: gifts in December, travel soon after and sale items in between. Before January, list everything still owed and add it to your budget for the next two months. If the total is uncomfortable, pause new plans until it is paid. You can also start a sinking fund in January for next December, putting aside one twelfth of your gift budget each month. A $600 budget becomes $50 a month, with no instalments and no late fees.
 ## A monthly ten-minute review
 Choose one day each month to open every provider's app and your bank statement. Match each collection to an item on your list and remove the plans that are finished. Look for duplicate charges, refunds that have not arrived and purchases you do not recognize. Then total what is still owed. If that number is higher than last month for the third time in a row, stop using new plans until it falls. Turn on payment reminders, and delete saved cards from shops where buying on impulse has been a problem.
+## Author’s note
+What I see most is paylater used for gadgets, clothes or holidays without adding up the total cost or thinking about the months that follow.
+In my view, the problem with paylater is not only interest. It also uses up next month’s income before you receive it. Before buying, look at the total you will pay and the money left after all instalments.
+## Official sources
+Buy now, pay later guidance: consumerfinance.gov. Free US credit reports: AnnualCreditReport.com.
 ## FAQ
 Q: Is zero interest really free?
 A: It can be if you pay on time and there are no fees. Late, account or bank fees can change that.

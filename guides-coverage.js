@@ -14,11 +14,11 @@ export const COVERAGE_GUIDES = [
         "blocks": [
           {
             "type": "p",
-            "text": "Many popular index funds weight companies by market value. The larger a company becomes, the more of each new dollar goes to it. A fund can own hundreds of names while a small group, sometimes from one industry, drives much of its result."
+            "text": "Many popular index funds weight companies by market value. The larger a company becomes, the more of each new dollar goes to it. A fund can own hundreds of names while a small group, sometimes from one industry, drives much of its result. A rising share price raises a company’s weight without any decision by you."
           }
         ],
         "paragraphs": [
-          "Many popular index funds weight companies by market value. The larger a company becomes, the more of each new dollar goes to it. A fund can own hundreds of names while a small group, sometimes from one industry, drives much of its result."
+          "Many popular index funds weight companies by market value. The larger a company becomes, the more of each new dollar goes to it. A fund can own hundreds of names while a small group, sometimes from one industry, drives much of its result. A rising share price raises a company’s weight without any decision by you."
         ]
       },
       {
@@ -45,9 +45,15 @@ export const COVERAGE_GUIDES = [
               "Compare funds: two funds with different names may hold the same companies.",
               "Include company shares you own directly and any employer stock."
             ]
+          },
+          {
+            "type": "p",
+            "text": "Official guidance: see diversification and fund fees at Investor.gov."
           }
         ],
-        "paragraphs": []
+        "paragraphs": [
+          "Official guidance: see diversification and fund fees at Investor.gov."
+        ]
       },
       {
         "heading": "Options if you are too concentrated",
@@ -79,43 +85,6 @@ export const COVERAGE_GUIDES = [
         ],
         "paragraphs": [
           "On $10,000, an annual expense ratio of 0.05% is about $5 and 0.75% is about $75. The gap grows with your balance and compounds over time."
-        ]
-      },
-      {
-        "heading": "An illustration",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Suppose the ten largest companies make up 40% of a fund. If they fell 25% while everything else stayed flat, the fund would drop about 10%. On $20,000 that is $2,000. These figures are assumptions, not a forecast."
-          },
-          {
-            "type": "ol",
-            "items": [
-              "Open the fund fact sheet and find the top ten holdings and their total weight.",
-              "Repeat for your other funds and look for the same names.",
-              "Decide on a limit before changing anything, and consider taxes and costs."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Official guidance: see diversification and fund fees at Investor.gov."
-          }
-        ],
-        "paragraphs": [
-          "Suppose the ten largest companies make up 40% of a fund. If they fell 25% while everything else stayed flat, the fund would drop about 10%. On $20,000 that is $2,000. These figures are assumptions, not a forecast.",
-          "Official guidance: see diversification and fund fees at Investor.gov."
-        ]
-      },
-      {
-        "heading": "Why indexes become concentrated",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Many large indexes weight companies by market value. As a company's share price rises faster than the rest, its weight rises too, without any decision by you. An equal weighted index spreads money differently, but it trades more and may cost more. Neither method is always better."
-          }
-        ],
-        "paragraphs": [
-          "Many large indexes weight companies by market value. As a company's share price rises faster than the rest, its weight rises too, without any decision by you. An equal weighted index spreads money differently, but it trades more and may cost more. Neither method is always better."
         ]
       },
       {
@@ -163,15 +132,15 @@ export const COVERAGE_GUIDES = [
     "updated": "2026-12-29",
     "sections": [
       {
-        "heading": "The seesaw",
+        "heading": "Why prices and yields move in opposite directions",
         "blocks": [
           {
             "type": "p",
-            "text": "A bond pays fixed interest. When new bonds offer more, older lower-paying bonds become less attractive, so their market price falls. Bond funds hold many bonds and show those price changes daily."
+            "text": "Imagine a $1,000 bond paying $40 a year for five years. If new bonds of similar risk start paying 5%, nobody will pay full price for your 4% bond. Its price would fall to about $957, so that a buyer also earns roughly 5%."
           }
         ],
         "paragraphs": [
-          "A bond pays fixed interest. When new bonds offer more, older lower-paying bonds become less attractive, so their market price falls. Bond funds hold many bonds and show those price changes daily."
+          "Imagine a $1,000 bond paying $40 a year for five years. If new bonds of similar risk start paying 5%, nobody will pay full price for your 4% bond. Its price would fall to about $957, so that a buyer also earns roughly 5%."
         ]
       },
       {
@@ -226,9 +195,15 @@ export const COVERAGE_GUIDES = [
               "Money needed in several years: a fund with duration close to or below your time horizon reduces the mismatch.",
               "A known date: an individual high-quality bond held to maturity can return its face value, if the issuer pays."
             ]
+          },
+          {
+            "type": "p",
+            "text": "Official guidance: Investor.gov explains bond risks, and TreasuryDirect.gov describes US government securities."
           }
         ],
-        "paragraphs": []
+        "paragraphs": [
+          "Official guidance: Investor.gov explains bond risks, and TreasuryDirect.gov describes US government securities."
+        ]
       },
       {
         "heading": "Check credit risk too",
@@ -252,43 +227,6 @@ export const COVERAGE_GUIDES = [
         ],
         "paragraphs": [
           "As bonds mature, a fund can reinvest at higher yields, which raises future income. That recovery takes time, which is why your horizon matters."
-        ]
-      },
-      {
-        "heading": "Duration with numbers",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "A bond fund with a duration of 6 may fall about 6% if yields rise by one percentage point, roughly $600 on $10,000. It may rise by a similar amount if yields fall. This is an estimate that ignores interest income and larger-move effects."
-          },
-          {
-            "type": "ol",
-            "items": [
-              "Write down when you will need the money.",
-              "Find the fund's duration and credit quality in its fact sheet.",
-              "Avoid relying on a long-duration fund for a bill due soon."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Official guidance: Investor.gov explains bond risks, and TreasuryDirect.gov describes US government securities."
-          }
-        ],
-        "paragraphs": [
-          "A bond fund with a duration of 6 may fall about 6% if yields rise by one percentage point, roughly $600 on $10,000. It may rise by a similar amount if yields fall. This is an estimate that ignores interest income and larger-move effects.",
-          "Official guidance: Investor.gov explains bond risks, and TreasuryDirect.gov describes US government securities."
-        ]
-      },
-      {
-        "heading": "Why prices and yields move in opposite directions",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Imagine a $1,000 bond paying $40 a year for five years. If new bonds of similar risk start paying 5%, nobody will pay full price for your 4% bond. Its price would fall to about $957, so that a buyer also earns roughly 5%."
-          }
-        ],
-        "paragraphs": [
-          "Imagine a $1,000 bond paying $40 a year for five years. If new bonds of similar risk start paying 5%, nobody will pay full price for your 4% bond. Its price would fall to about $957, so that a buyer also earns roughly 5%."
         ]
       },
       {
@@ -342,11 +280,11 @@ export const COVERAGE_GUIDES = [
         "blocks": [
           {
             "type": "p",
-            "text": "Risk tolerance is how much loss you can bear emotionally. Risk capacity is how much you can afford given your income, savings and deadline. Your plan should respect the lower of the two."
+            "text": "Risk tolerance is how much loss you can bear emotionally. Risk capacity is how much you can afford given your income, savings and deadline. Your plan should respect the lower of the two. A third question is need, the return your goal requires. If it calls for more risk than you can bear, consider saving more, moving the date or lowering the target."
           }
         ],
         "paragraphs": [
-          "Risk tolerance is how much loss you can bear emotionally. Risk capacity is how much you can afford given your income, savings and deadline. Your plan should respect the lower of the two."
+          "Risk tolerance is how much loss you can bear emotionally. Risk capacity is how much you can afford given your income, savings and deadline. Your plan should respect the lower of the two. A third question is need, the return your goal requires. If it calls for more risk than you can bear, consider saving more, moving the date or lowering the target."
         ]
       },
       {
@@ -384,11 +322,16 @@ export const COVERAGE_GUIDES = [
           {
             "type": "p",
             "text": "Real downturns can be deeper, and bonds can fall at the same time. After a 28% loss, you need a gain of about 39% to return to the starting point."
+          },
+          {
+            "type": "p",
+            "text": "Official guidance: Investor.gov covers asset allocation."
           }
         ],
         "paragraphs": [
           "Take a $20,000 portfolio and suppose shares fall 35% while the rest holds its value.",
-          "Real downturns can be deeper, and bonds can fall at the same time. After a 28% loss, you need a gain of about 39% to return to the starting point."
+          "Real downturns can be deeper, and bonds can fall at the same time. After a 28% loss, you need a gain of about 39% to return to the starting point.",
+          "Official guidance: Investor.gov covers asset allocation."
         ]
       },
       {
@@ -417,11 +360,11 @@ export const COVERAGE_GUIDES = [
         "blocks": [
           {
             "type": "p",
-            "text": "Record your target mix, the date you will review it and how far it may drift before you rebalance, for example five percentage points. Add what you will do in a sharp fall, such as wait 48 hours and reread the plan. Written rules make hurried decisions less likely."
+            "text": "Record your target mix, the date you will review it and how far it may drift before you rebalance, for example five percentage points. Add what you will do in a sharp fall, such as wait 48 hours and reread the plan. Written rules make hurried decisions less likely. For example: “Money needed within three years stays out of stocks.” Adjust the period to your goals."
           }
         ],
         "paragraphs": [
-          "Record your target mix, the date you will review it and how far it may drift before you rebalance, for example five percentage points. Add what you will do in a sharp fall, such as wait 48 hours and reread the plan. Written rules make hurried decisions less likely."
+          "Record your target mix, the date you will review it and how far it may drift before you rebalance, for example five percentage points. Add what you will do in a sharp fall, such as wait 48 hours and reread the plan. Written rules make hurried decisions less likely. For example: “Money needed within three years stays out of stocks.” Adjust the period to your goals."
         ]
       },
       {
@@ -437,86 +380,15 @@ export const COVERAGE_GUIDES = [
         ]
       },
       {
-        "heading": "A loss in dollars",
+        "heading": "Author’s note",
         "blocks": [
           {
             "type": "p",
-            "text": "You have $20,000 with 60% in stocks. If stocks fell 40% and the rest held steady, you would lose $4,800 and have $15,200. Other assets can also fall."
-          },
-          {
-            "type": "p",
-            "text": "Ask whether you could leave the money invested and still pay your bills. If not, review your emergency cash, time horizon and stock share while markets are calm."
-          },
-          {
-            "type": "p",
-            "text": "Official guidance: Investor.gov covers asset allocation and offers questions to ask before investing."
+            "text": "I often see people enter crypto, shares or get-rich-quick schemes because a friend or influencer did. Understand the risk before you decide how much of it you can bear."
           }
         ],
         "paragraphs": [
-          "You have $20,000 with 60% in stocks. If stocks fell 40% and the rest held steady, you would lose $4,800 and have $15,200. Other assets can also fall.",
-          "Ask whether you could leave the money invested and still pay your bills. If not, review your emergency cash, time horizon and stock share while markets are calm.",
-          "Official guidance: Investor.gov covers asset allocation and offers questions to ask before investing."
-        ]
-      },
-      {
-        "heading": "Willingness, capacity and need",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Willingness is how much movement you can stand emotionally. Capacity is how much loss your finances can absorb. Need is the return your goal requires. When the three disagree, do not let optimism decide: consider saving more, moving the date or lowering the target."
-          }
-        ],
-        "paragraphs": [
-          "Willingness is how much movement you can stand emotionally. Capacity is how much loss your finances can absorb. Need is the return your goal requires. When the three disagree, do not let optimism decide: consider saving more, moving the date or lowering the target."
-        ]
-      },
-      {
-        "heading": "Compare three mixes",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "This assumes $20,000, a 40% fall in stocks and no change in other holdings."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Share in stocks",
-              "Loss",
-              "Value left"
-            ],
-            "rows": [
-              [
-                "30%",
-                "$2,400",
-                "$17,600"
-              ],
-              [
-                "60%",
-                "$4,800",
-                "$15,200"
-              ],
-              [
-                "90%",
-                "$7,200",
-                "$12,800"
-              ]
-            ]
-          }
-        ],
-        "paragraphs": [
-          "This assumes $20,000, a 40% fall in stocks and no change in other holdings."
-        ]
-      },
-      {
-        "heading": "A written rule to copy",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "\"Money needed within three years stays out of stocks. I review my mix once a year. I do not sell only because of a headline.\" Treat the three years as an example and adjust it to your goals."
-          }
-        ],
-        "paragraphs": [
-          "\"Money needed within three years stays out of stocks. I review my mix once a year. I do not sell only because of a headline.\" Treat the three years as an example and adjust it to your goals."
+          "I often see people enter crypto, shares or get-rich-quick schemes because a friend or influencer did. Understand the risk before you decide how much of it you can bear."
         ]
       }
     ],
@@ -536,7 +408,7 @@ export const COVERAGE_GUIDES = [
     "title": "Why an average return of zero can still lose you money",
     "summary": "The gap between the simple average and the compound return, and why big swings matter.",
     "category": "coverage",
-    "minutes": 4,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -651,6 +523,42 @@ export const COVERAGE_GUIDES = [
         ],
         "paragraphs": [
           "Lower volatility is not automatically better. A steady investment with a very low return can lag a more variable one over long periods, and may not keep up with inflation. Compare the likely return, the size of possible losses and when you need the money."
+        ]
+      },
+      {
+        "heading": "Why the gap appears",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Returns multiply; they do not add. A gain and a loss of the same percentage act on different balances. A rough rule is that the compound return is close to the simple average minus half the variance of returns. With a 6% simple average and 15% standard deviation, the estimate is about 4.9%. It is an approximation that works best for moderate swings."
+          }
+        ],
+        "paragraphs": [
+          "Returns multiply; they do not add. A gain and a loss of the same percentage act on different balances. A rough rule is that the compound return is close to the simple average minus half the variance of returns. With a 6% simple average and 15% standard deviation, the estimate is about 4.9%. It is an approximation that works best for moderate swings."
+        ]
+      },
+      {
+        "heading": "A five-year check",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Take yearly returns of 15%, -10%, 20%, -5% and 10%. Their simple average is 6%. Multiplying 1.15, 0.90, 1.20, 0.95 and 1.10 gives about 1.298, so $10,000 ends near $12,978. The compound rate is about 5.4% a year. Had $10,000 grown at a steady 6%, it would have reached about $13,382."
+          }
+        ],
+        "paragraphs": [
+          "Take yearly returns of 15%, -10%, 20%, -5% and 10%. Their simple average is 6%. Multiplying 1.15, 0.90, 1.20, 0.95 and 1.10 gives about 1.298, so $10,000 ends near $12,978. The compound rate is about 5.4% a year. Had $10,000 grown at a steady 6%, it would have reached about $13,382."
+        ]
+      },
+      {
+        "heading": "Use it in planning",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "When you project savings, use a compound rate and test a lower one. Entering a simple average into a compound growth calculator overstates the ending balance when returns vary. The longer the period, the larger that error can become in money terms."
+          }
+        ],
+        "paragraphs": [
+          "When you project savings, use a compound rate and test a lower one. Entering a simple average into a compound growth calculator overstates the ending balance when returns vary. The longer the period, the larger that error can become in money terms."
         ]
       }
     ],

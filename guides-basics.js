@@ -7,7 +7,7 @@ export const BASICS_GUIDES = [
     "summary": "How much to save, where to keep it and how to get there on a tight budget, with a worked example.",
     "category": "basics",
     "minutes": 6,
-    "updated": "2026-12-22",
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "What an emergency fund is for",
@@ -113,6 +113,30 @@ export const BASICS_GUIDES = [
         "paragraphs": [
           "Spending the fund on a real emergency is success, not failure. Afterward, pause extra investing if needed, restart the automatic transfer and set a date to be back at your target. Revisit the target once a year and after major changes such as a move, a new child or a career switch."
         ]
+      },
+      {
+        "heading": "Author’s note",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Among students I often see one broken laptop, an illness or a trip home turn straight into borrowing or a credit card bill. A small fund set up before that moment changes the choices available."
+          }
+        ],
+        "paragraphs": [
+          "Among students I often see one broken laptop, an illness or a trip home turn straight into borrowing or a credit card bill. A small fund set up before that moment changes the choices available."
+        ]
+      },
+      {
+        "heading": "Official sources",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Deposit insurance limits: fdic.gov in the United States. Budgeting and savings guidance: consumerfinance.gov."
+          }
+        ],
+        "paragraphs": [
+          "Deposit insurance limits: fdic.gov in the United States. Budgeting and savings guidance: consumerfinance.gov."
+        ]
       }
     ],
     "faq": [
@@ -206,36 +230,6 @@ export const BASICS_GUIDES = [
               "Build skills that support your earning power.",
               "Avoid rushing into risky products sold as inflation-proof."
             ]
-          }
-        ],
-        "paragraphs": []
-      },
-      {
-        "heading": "Find your own inflation rate",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Pick your five largest spending categories and compare what you paid over the last three months with the same months a year earlier. For example, if the same basket of essentials rose from $2,000 to $2,100, your increase was 5%. A 4% savings yield would not keep pace with that before tax. Use the result to renegotiate bills, adjust sinking funds and review your income, rather than taking more investment risk with money you need soon."
-          }
-        ],
-        "paragraphs": [
-          "Pick your five largest spending categories and compare what you paid over the last three months with the same months a year earlier. For example, if the same basket of essentials rose from $2,000 to $2,100, your increase was 5%. A 4% savings yield would not keep pace with that before tax. Use the result to renegotiate bills, adjust sinking funds and review your income, rather than taking more investment risk with money you need soon."
-        ]
-      },
-      {
-        "heading": "What 3% does over ten years",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "If prices rise 3% a year, $10,000 held in cash for ten years buys about what $7,400 buys today. If savings earn 4% while prices rise 3%, the real gain before tax is only about 1% a year."
-          },
-          {
-            "type": "ol",
-            "items": [
-              "Compare your spending now with the same month last year.",
-              "Separate price increases from extra purchases.",
-              "Review the rate on your savings."
-            ]
           },
           {
             "type": "p",
@@ -243,7 +237,6 @@ export const BASICS_GUIDES = [
           }
         ],
         "paragraphs": [
-          "If prices rise 3% a year, $10,000 held in cash for ten years buys about what $7,400 buys today. If savings earn 4% while prices rise 3%, the real gain before tax is only about 1% a year.",
           "Official source: the Consumer Price Index from the Bureau of Labor Statistics (bls.gov). Outside the US, use your national statistics office."
         ]
       },
@@ -322,6 +315,18 @@ export const BASICS_GUIDES = [
         ],
         "paragraphs": [
           "If savings pay 4% and interest is taxed at 20%, you keep 3.2%. With 3% inflation, purchasing power grows only about 0.2%. A balance can rise every year while what it buys barely changes."
+        ]
+      },
+      {
+        "heading": "Author’s view",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The official inflation figure is an average, so it may not match what a student experiences. When food, rent for a room and transport take most of your money, it is more useful to work out how much your own costs have risen."
+          }
+        ],
+        "paragraphs": [
+          "The official inflation figure is an average, so it may not match what a student experiences. When food, rent for a room and transport take most of your money, it is more useful to work out how much your own costs have risen."
         ]
       }
     ],
@@ -478,6 +483,18 @@ export const BASICS_GUIDES = [
         "paragraphs": [
           "If income is irregular, use the latest realistic date and a low amount for each payment you expect."
         ]
+      },
+      {
+        "heading": "Author’s note",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Many students only realise where they stand when the balance hits zero. Forgotten subscriptions and frequent small purchases make this worse, so put both on your calendar."
+          }
+        ],
+        "paragraphs": [
+          "Many students only realise where they stand when the balance hits zero. Forgotten subscriptions and frequent small purchases make this worse, so put both on your calendar."
+        ]
       }
     ],
     "faq": [
@@ -627,11 +644,175 @@ export const BASICS_GUIDES = [
     ]
   },
   {
+    "id": "student-money-mistakes",
+    "title": "10 money mistakes I see among students and young people",
+    "summary": "An economics lecturer’s observations, with one practical fix for each.",
+    "category": "basics",
+    "minutes": 5,
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "heading": "Why I wrote this",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "These are the habits I see most often among students and people around me. They are observations, not survey results. None of them requires a large income to begin fixing."
+          }
+        ],
+        "paragraphs": [
+          "These are the habits I see most often among students and people around me. They are observations, not survey results. None of them requires a large income to begin fixing."
+        ]
+      },
+      {
+        "heading": "1. Having no budget at all",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Money comes in and is gone without anyone knowing where. Many students notice only when the balance reaches zero. Fix: on the day money arrives, list fixed costs, set a weekly spending limit and check the balance once a week."
+          }
+        ],
+        "paragraphs": [
+          "Money comes in and is gone without anyone knowing where. Many students notice only when the balance reaches zero. Fix: on the day money arrives, list fixed costs, set a weekly spending limit and check the balance once a week."
+        ]
+      },
+      {
+        "heading": "2. Spending to fit in",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Hanging out, buying coffee or splitting an expensive bill so as not to look stingy is one of the biggest leaks. Fix: decide a monthly social budget and suggest a cheaper plan early. “That is not in my budget this month” is a complete answer."
+          }
+        ],
+        "paragraphs": [
+          "Hanging out, buying coffee or splitting an expensive bill so as not to look stingy is one of the biggest leaks. Fix: decide a monthly social budget and suggest a cheaper plan early. “That is not in my budget this month” is a complete answer."
+        ]
+      },
+      {
+        "heading": "3. Using instalments or paylater for consumption",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Gadgets, clothes or holidays are bought without adding up the total cost or the effect on later months. Fix: before agreeing, write down the total to be paid and every due date."
+          }
+        ],
+        "paragraphs": [
+          "Gadgets, clothes or holidays are bought without adding up the total cost or the effect on later months. Fix: before agreeing, write down the total to be paid and every due date."
+        ]
+      },
+      {
+        "heading": "4. Having no emergency fund",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A broken laptop, illness or an unplanned trip home leads straight to borrowing. Fix: start with a small fixed target in a separate account and refill it after use."
+          }
+        ],
+        "paragraphs": [
+          "A broken laptop, illness or an unplanned trip home leads straight to borrowing. Fix: start with a small fixed target in a separate account and refill it after use."
+        ]
+      },
+      {
+        "heading": "5. Paying for unused subscriptions",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Streaming, gym and app charges continue after people stop using them. Fix: once a month, read your statement and cancel anything you have not used."
+          }
+        ],
+        "paragraphs": [
+          "Streaming, gym and app charges continue after people stop using them. Fix: once a month, read your statement and cancel anything you have not used."
+        ]
+      },
+      {
+        "heading": "6. Investing by following others",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Some enter crypto, shares or get-rich-quick schemes because a friend or influencer did, without understanding the risk. Fix: if you cannot explain how it earns money and how you could lose, do not put money in. Check that the provider is licensed."
+          }
+        ],
+        "paragraphs": [
+          "Some enter crypto, shares or get-rich-quick schemes because a friend or influencer did, without understanding the risk. Fix: if you cannot explain how it earns money and how you could lose, do not put money in. Check that the provider is licensed."
+        ]
+      },
+      {
+        "heading": "7. Treating savings as leftovers",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If you save only what remains, there is usually nothing left. Fix: move a set amount to savings as soon as money arrives."
+          }
+        ],
+        "paragraphs": [
+          "If you save only what remains, there is usually nothing left. Fix: move a set amount to savings as soon as money arrives."
+        ]
+      },
+      {
+        "heading": "8. Ignoring small expenses",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Coffee, snacks and fares are small but frequent. As an illustration, a Rp25,000 coffee bought 20 times a month is Rp500,000, or Rp6,000,000 a year. Fix: record every purchase for two weeks, then choose which ones are worth it."
+          }
+        ],
+        "paragraphs": [
+          "Coffee, snacks and fares are small but frequent. As an illustration, a Rp25,000 coffee bought 20 times a month is Rp500,000, or Rp6,000,000 a year. Fix: record every purchase for two weeks, then choose which ones are worth it."
+        ]
+      },
+      {
+        "heading": "9. Lending to friends without a record",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It can damage the friendship, and the money often does not come back. Fix: agree the amount and date in a short message, and lend only what you could afford to lose."
+          }
+        ],
+        "paragraphs": [
+          "It can damage the friendship, and the money often does not come back. Fix: agree the amount and date in a short message, and lend only what you could afford to lose."
+        ]
+      },
+      {
+        "heading": "10. Putting off learning about money",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "“I will learn once I am established” is a common thought. Habits formed young are the hardest to change. Fix: learn one concept a week and apply it to your own money."
+          }
+        ],
+        "paragraphs": [
+          "“I will learn once I am established” is a common thought. Habits formed young are the hardest to change. Fix: learn one concept a week and apply it to your own money."
+        ]
+      },
+      {
+        "heading": "Where to start",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Do not try all ten at once. Record two weeks of spending, then pick the mistake that costs you most."
+          }
+        ],
+        "paragraphs": [
+          "Do not try all ten at once. Record two weeks of spending, then pick the mistake that costs you most."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What if my income is very small or irregular?",
+        "a": "Start by recording it. Set limits from a low month, and save a small amount you can sustain."
+      },
+      {
+        "q": "Do I need an app?",
+        "a": "No. A notebook or a simple spreadsheet is enough if you use it regularly."
+      }
+    ]
+  },
+  {
     "id": "true-hourly-pay-job-offer",
     "title": "Compare job offers by true hourly pay, not salary",
     "summary": "Commuting time and work costs can make the smaller salary the better deal.",
     "category": "basics",
-    "minutes": 4,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -752,6 +933,42 @@ export const BASICS_GUIDES = [
           }
         ],
         "paragraphs": []
+      },
+      {
+        "heading": "Find the salary that would level the offers",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Using the example, Job A takes 198 hours a month. To match Job B's $11.70 an hour, it would need about $2,317 left after work costs, or about $2,567 in take-home pay. That is $167 a month more than offered. This gives you a concrete figure to bring to a negotiation, or a price for a remote working day."
+          }
+        ],
+        "paragraphs": [
+          "Using the example, Job A takes 198 hours a month. To match Job B's $11.70 an hour, it would need about $2,317 left after work costs, or about $2,567 in take-home pay. That is $167 a month more than offered. This gives you a concrete figure to bring to a negotiation, or a price for a remote working day."
+        ]
+      },
+      {
+        "heading": "Test your assumptions",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Small changes can reverse the ranking. If Job B's promised remote days disappear and its hours and costs match Job A's, its lower salary leaves it clearly behind. Calculate a likely case and a bad case, and write down which promise each result depends on."
+          }
+        ],
+        "paragraphs": [
+          "Small changes can reverse the ranking. If Job B's promised remote days disappear and its hours and costs match Job A's, its lower salary leaves it clearly behind. Calculate a likely case and a bad case, and write down which promise each result depends on."
+        ]
+      },
+      {
+        "heading": "The value of the hours you save",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Saved time has an opportunity cost: it could go to rest, study, family or paid work. Do not automatically price every free hour at your wage, since you may not be able to sell it. Ask instead what you would actually do with 16 extra hours a month and what that is worth to you."
+          }
+        ],
+        "paragraphs": [
+          "Saved time has an opportunity cost: it could go to rest, study, family or paid work. Do not automatically price every free hour at your wage, since you may not be able to sell it. Ask instead what you would actually do with 16 extra hours a month and what that is worth to you."
+        ]
       }
     ],
     "faq": [

@@ -3,7 +3,7 @@ id: average-return-vs-actual-return
 category: coverage
 title: Why an average return of zero can still lose you money
 summary: The gap between the simple average and the compound return, and why big swings matter.
-minutes: 4
+minutes: 3
 updated: 2026-12-29
 ---
 ## A puzzle
@@ -30,6 +30,12 @@ In a spreadsheet, with returns as decimals in A1 to A5, use =PRODUCT(1+A1:A5)^(1
 - How large were the worst falls along the way?
 ## What this does not mean
 Lower volatility is not automatically better. A steady investment with a very low return can lag a more variable one over long periods, and may not keep up with inflation. Compare the likely return, the size of possible losses and when you need the money.
+## Why the gap appears
+Returns multiply; they do not add. A gain and a loss of the same percentage act on different balances. A rough rule is that the compound return is close to the simple average minus half the variance of returns. With a 6% simple average and 15% standard deviation, the estimate is about 4.9%. It is an approximation that works best for moderate swings.
+## A five-year check
+Take yearly returns of 15%, -10%, 20%, -5% and 10%. Their simple average is 6%. Multiplying 1.15, 0.90, 1.20, 0.95 and 1.10 gives about 1.298, so $10,000 ends near $12,978. The compound rate is about 5.4% a year. Had $10,000 grown at a steady 6%, it would have reached about $13,382.
+## Use it in planning
+When you project savings, use a compound rate and test a lower one. Entering a simple average into a compound growth calculator overstates the ending balance when returns vary. The longer the period, the larger that error can become in money terms.
 ## FAQ
 Q: Does this apply if I add money every month?
 A: Yes, but your personal result also depends on the timing of deposits, so it can differ from the fund's published rate.

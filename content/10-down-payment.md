@@ -3,7 +3,7 @@ id: down-payment-plan-2027
 category: enrollment
 title: Down payment plan for 2027: budget for the cash you need, not just 10% or 20%
 summary: Add closing costs and a cushion to your target, then turn it into a monthly savings figure.
-minutes: 4
+minutes: 3
 updated: 2026-12-29
 ---
 ## The down payment is only part of it
@@ -26,16 +26,9 @@ Money needed within a few years should not depend on the stock market. Consider 
 3. Ask lenders what documents they need for your income type.
 4. Look up first-time buyer programs in your area and read their conditions.
 5. Request written loan estimates from several lenders and compare total costs.
-## A three-year target
-| Part | Amount |
-| 10% down on a $300,000 home | $30,000 |
-| Closing costs, assumed at 3% | $9,000 |
-| Cash reserve | $6,000 |
-| Total | $45,000 |
-With $9,000 already saved, the $36,000 gap over 36 months is $1,000 a month. If that is too much, extend the date or lower the price and recalculate.
 Official guidance: the home buying section of consumerfinance.gov explains loan estimates and closing costs.
 ## Ten percent or twenty percent down
-On a $300,000 home, assume a 30-year fixed loan at 6.5%. Principal and interest only:
+For a separate comparison, take a $300,000 home and assume a 30-year fixed loan at 6.5%. Principal and interest only:
 | Down payment | Loan | Monthly payment |
 | 10% ($30,000) | $270,000 | about $1,707 |
 | 20% ($60,000) | $240,000 | about $1,517 |

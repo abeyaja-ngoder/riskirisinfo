@@ -99,18 +99,6 @@ export const MEDICARE_GUIDES = [
         "paragraphs": []
       },
       {
-        "heading": "Sources",
-        "blocks": [
-          {
-            "type": "ul",
-            "items": [
-              "IRS news release IR-2026-136: irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
-            ]
-          }
-        ],
-        "paragraphs": []
-      },
-      {
         "heading": "Traditional or Roth",
         "blocks": [
           {
@@ -334,6 +322,18 @@ export const MEDICARE_GUIDES = [
           "The third is treating the account as an emergency fund. Loans and early withdrawals may be available in some plans, but they can carry taxes, penalties or repayment terms, and money taken out stops growing. Leaving a job with an outstanding plan loan can also create a deadline you did not expect. Building even a small cash reserve alongside retirement saving lowers the chance that you will need to touch it.",
           "The last is copying a colleague's choice. Two people with the same salary can have different debts, dependents, pensions and timelines, so the right contribution rate can differ widely."
         ]
+      },
+      {
+        "heading": "Sources",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "IRS news release IR-2026-136: irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+            ]
+          }
+        ],
+        "paragraphs": []
       }
     ],
     "faq": [
@@ -465,15 +465,10 @@ export const MEDICARE_GUIDES = [
           {
             "type": "p",
             "text": "On a $2,000 gross benefit, 3.6% adds $72. If deductions rose by an assumed $20 and rent by $40, only $12 would remain. Replace these assumptions with the figures in your own notice."
-          },
-          {
-            "type": "p",
-            "text": "Official sources: ssa.gov/cola for the adjustment and medicare.gov for premiums."
           }
         ],
         "paragraphs": [
-          "On a $2,000 gross benefit, 3.6% adds $72. If deductions rose by an assumed $20 and rent by $40, only $12 would remain. Replace these assumptions with the figures in your own notice.",
-          "Official sources: ssa.gov/cola for the adjustment and medicare.gov for premiums."
+          "On a $2,000 gross benefit, 3.6% adds $72. If deductions rose by an assumed $20 and rent by $40, only $12 would remain. Replace these assumptions with the figures in your own notice."
         ]
       },
       {
@@ -493,11 +488,11 @@ export const MEDICARE_GUIDES = [
         "blocks": [
           {
             "type": "p",
-            "text": "Depending on your other income and filing status, up to 85% of benefits can be subject to federal income tax. This is the taxable share, not a tax rate. A higher benefit can slightly raise taxable income. You can ask for federal tax to be withheld using Form W-4V. See irs.gov, and check state rules separately."
+            "text": "Depending on your other income and filing status, up to 85% of benefits can be subject to federal income tax. This is the taxable share, not a tax rate. The share depends on combined income: adjusted gross income, plus tax-free interest, plus half of your benefits. For single filers, benefits can start to be taxable above $25,000 and up to 85% above $34,000. For joint filers the figures are $32,000 and $44,000. IRS Publication 915 has the worksheet. A higher benefit can slightly raise taxable income. You can ask for federal tax to be withheld using Form W-4V. See irs.gov, and check state rules separately."
           }
         ],
         "paragraphs": [
-          "Depending on your other income and filing status, up to 85% of benefits can be subject to federal income tax. This is the taxable share, not a tax rate. A higher benefit can slightly raise taxable income. You can ask for federal tax to be withheld using Form W-4V. See irs.gov, and check state rules separately."
+          "Depending on your other income and filing status, up to 85% of benefits can be subject to federal income tax. This is the taxable share, not a tax rate. The share depends on combined income: adjusted gross income, plus tax-free interest, plus half of your benefits. For single filers, benefits can start to be taxable above $25,000 and up to 85% above $34,000. For joint filers the figures are $32,000 and $44,000. IRS Publication 915 has the worksheet. A higher benefit can slightly raise taxable income. You can ask for federal tax to be withheld using Form W-4V. See irs.gov, and check state rules separately."
         ]
       },
       {
@@ -518,7 +513,8 @@ export const MEDICARE_GUIDES = [
           {
             "type": "ul",
             "items": [
-              "Social Security Administration press release: ssa.gov/news/en/press/releases/2026-10-14.html"
+              "Social Security Administration press release: ssa.gov/news/en/press/releases/2026-10-14.html",
+              "ssa.gov/cola for the adjustment and medicare.gov for premiums"
             ]
           }
         ],
@@ -604,20 +600,14 @@ export const MEDICARE_GUIDES = [
               "Count guaranteed income, such as Social Security or a pension, before deciding what savings must cover.",
               "Review the withdrawal amount every year instead of raising it automatically."
             ]
-          }
-        ],
-        "paragraphs": []
-      },
-      {
-        "heading": "About the 4% rule",
-        "blocks": [
+          },
           {
             "type": "p",
-            "text": "It is a research-based starting point that used particular assumptions about markets and a retirement of about 30 years. It is not a guarantee. Fees, taxes, early retirement and a long life can call for a different figure."
+            "text": "Before retiring, list essential spending, reliable income and which expenses could be paused in a bad year."
           }
         ],
         "paragraphs": [
-          "It is a research-based starting point that used particular assumptions about markets and a retirement of about 30 years. It is not a guarantee. Fees, taxes, early retirement and a long life can call for a different figure."
+          "Before retiring, list essential spending, reliable income and which expenses could be paused in a bad year."
         ]
       },
       {
@@ -626,39 +616,6 @@ export const MEDICARE_GUIDES = [
           {
             "type": "p",
             "text": "In the United States, required minimum distributions from many retirement accounts begin at age 73 for people born from 1951 to 1959, and at 75 for those born in 1960 or later. Roth IRAs do not require them for the original owner. Confirm current rules with the IRS or a tax professional."
-          }
-        ],
-        "paragraphs": [
-          "In the United States, required minimum distributions from many retirement accounts begin at age 73 for people born from 1951 to 1959, and at 75 for those born in 1960 or later. Roth IRAs do not require them for the original owner. Confirm current rules with the IRS or a tax professional."
-        ]
-      },
-      {
-        "heading": "Order of returns, worked through",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Start with $500,000 and withdraw $25,000 at the end of each year."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Order of returns",
-              "After two years"
-            ],
-            "rows": [
-              [
-                "20% loss, then 25% gain",
-                "$443,750"
-              ],
-              [
-                "25% gain, then 20% loss",
-                "$455,000"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "The returns are the same, but an early loss leaves $11,250 less. Before retiring, list essential spending, reliable income and which expenses could be paused in a bad year."
           },
           {
             "type": "p",
@@ -666,8 +623,7 @@ export const MEDICARE_GUIDES = [
           }
         ],
         "paragraphs": [
-          "Start with $500,000 and withdraw $25,000 at the end of each year.",
-          "The returns are the same, but an early loss leaves $11,250 less. Before retiring, list essential spending, reliable income and which expenses could be paused in a bad year.",
+          "In the United States, required minimum distributions from many retirement accounts begin at age 73 for people born from 1951 to 1959, and at 75 for those born in 1960 or later. Roth IRAs do not require them for the original owner. Confirm current rules with the IRS or a tax professional.",
           "Official guidance: Investor.gov for retirement planning and irs.gov for required minimum distributions."
         ]
       },
@@ -688,11 +644,11 @@ export const MEDICARE_GUIDES = [
         "blocks": [
           {
             "type": "p",
-            "text": "A cash reserve can cover spending during a fall. Two years of $25,000 withdrawals is $50,000, but holding that much cash may lower long term returns. Flexible spending is another option: cutting a $25,000 withdrawal by 10% leaves $22,500 and keeps $2,500 invested."
+            "text": "A cash reserve can cover spending during a fall. Two years of $20,000 withdrawals is $40,000, but holding that much cash may lower long term returns. Flexible spending is another option: cutting a $20,000 withdrawal by 10% leaves $18,000 and keeps $2,000 invested."
           }
         ],
         "paragraphs": [
-          "A cash reserve can cover spending during a fall. Two years of $25,000 withdrawals is $50,000, but holding that much cash may lower long term returns. Flexible spending is another option: cutting a $25,000 withdrawal by 10% leaves $22,500 and keeps $2,500 invested."
+          "A cash reserve can cover spending during a fall. Two years of $20,000 withdrawals is $40,000, but holding that much cash may lower long term returns. Flexible spending is another option: cutting a $20,000 withdrawal by 10% leaves $18,000 and keeps $2,000 invested."
         ]
       },
       {

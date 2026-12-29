@@ -27,7 +27,7 @@ home = view('home').replace('<div id="category-sections"></div>', '<div id="cate
 lessons = view('lessons').replace('id="lesson-list"></div>', 'id="lesson-list">' + links() + '</div>')
 D = 'Plain-English personal finance guides with worked examples.'
 show = lambda s: s.replace(' hidden>', '>', 1)
-page('/', home + lessons, 'RiskIris – Plain-English Personal Finance Guides', D, 'index.html', True, True)
+page('/', home + lessons, 'RiskIris – Plain-English Personal Finance Guides', D, 'index.html', True)
 page('/lessons', home.replace('aria-labelledby="home-title"', 'aria-labelledby="home-title" hidden') + show(lessons), 'All guides | RiskIris', D, 'lessons.html', True)
 page('/contact', home.replace('aria-labelledby="home-title"', 'aria-labelledby="home-title" hidden') + lessons + show(view('contact')), 'Contact | RiskIris', 'Contact RiskIris.', 'contact.html', True)
 for n in ('about', 'editorial', 'privacy', 'terms', 'disclaimer'):

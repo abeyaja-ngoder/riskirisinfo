@@ -35,6 +35,8 @@ Find the lowest balance in the calendar and add a margin for surprises. In the o
 4. Circle the lowest point.
 5. Repeat for the next two months, including yearly bills.
 If income is irregular, use the latest realistic date and a low amount for each payment you expect.
+## Author’s note
+Many students only realise where they stand when the balance hits zero. Forgotten subscriptions and frequent small purchases make this worse, so put both on your calendar.
 ## FAQ
 Q: How often should I update the calendar?
 A: Each payday is a practical time, and whenever a bill changes.

@@ -71,6 +71,8 @@ The most common setback is paying a card down and then filling it again. Remove 
 This is often worth considering, because savings usually earn far less than a card charges. On $2,000, a 4% yield is about $80 a year while 24% interest is about $480. Still, do not empty the account. Keep enough for the surprises that are most likely in your household, such as a car repair or a medical bill, and use the amount above that. If your income is unstable or a job loss looks possible, hold a larger cushion and pay the card from monthly cash flow instead.
 ## Signs the plan needs a change
 Review after three months. If the balance has not fallen, check whether new purchases are replacing repayments, whether the fixed payment is being made and whether the APR has risen. If you are using the card for food or rent, a repayment target alone will not solve the gap. Revisit your budget, look for support you qualify for and speak with a nonprofit counselor early, while you still have more options.
+## Official sources
+Credit card agreements, interest and payment rules: consumerfinance.gov.
 ## FAQ
 Q: Is it better to pay twice a month?
 A: It can reduce the average daily balance slightly. Paying more in total matters far more.

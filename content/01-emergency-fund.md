@@ -4,7 +4,7 @@ category: basics
 title: How to build an emergency fund that actually holds up
 summary: How much to save, where to keep it and how to get there on a tight budget, with a worked example.
 minutes: 6
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 ## What an emergency fund is for
 An emergency fund is cash set aside for costs you cannot schedule: a job loss, a medical bill, an urgent car or roof repair. Its job is not to earn a high return. Its job is to keep one bad month from turning into years of expensive debt.
@@ -27,6 +27,10 @@ If you also carry high-interest debt, build a small starter fund first, then att
 You need safety and quick access. A separate savings account with deposit insurance usually fits; check the coverage limit and confirm the bank is insured. Money market deposit accounts can work too. Avoid stocks and crypto for this money, because prices can fall exactly when you lose your job. Be careful with term deposits that charge a penalty for early withdrawal.
 ## Using it and refilling it
 Spending the fund on a real emergency is success, not failure. Afterward, pause extra investing if needed, restart the automatic transfer and set a date to be back at your target. Revisit the target once a year and after major changes such as a move, a new child or a career switch.
+## Author’s note
+Among students I often see one broken laptop, an illness or a trip home turn straight into borrowing or a credit card bill. A small fund set up before that moment changes the choices available.
+## Official sources
+Deposit insurance limits: fdic.gov in the United States. Budgeting and savings guidance: consumerfinance.gov.
 ## FAQ
 Q: Can a credit card replace an emergency fund?
 A: No. A limit can be reduced by the lender, and a balance you cannot repay quickly becomes costly.

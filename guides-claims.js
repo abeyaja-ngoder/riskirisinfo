@@ -7,7 +7,7 @@ export const CLAIMS_GUIDES = [
     "summary": "Small instalments can add up. How to track them and why they may appear on your credit file.",
     "category": "claims",
     "minutes": 8,
-    "updated": "2026-12-22",
+    "updated": "2026-12-29",
     "sections": [
       {
         "heading": "Why it deserves a second look",
@@ -320,6 +320,35 @@ export const CLAIMS_GUIDES = [
         ],
         "paragraphs": [
           "Choose one day each month to open every provider's app and your bank statement. Match each collection to an item on your list and remove the plans that are finished. Look for duplicate charges, refunds that have not arrived and purchases you do not recognize. Then total what is still owed. If that number is higher than last month for the third time in a row, stop using new plans until it falls. Turn on payment reminders, and delete saved cards from shops where buying on impulse has been a problem."
+        ]
+      },
+      {
+        "heading": "Author’s note",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "What I see most is paylater used for gadgets, clothes or holidays without adding up the total cost or thinking about the months that follow."
+          },
+          {
+            "type": "p",
+            "text": "In my view, the problem with paylater is not only interest. It also uses up next month’s income before you receive it. Before buying, look at the total you will pay and the money left after all instalments."
+          }
+        ],
+        "paragraphs": [
+          "What I see most is paylater used for gadgets, clothes or holidays without adding up the total cost or thinking about the months that follow.",
+          "In my view, the problem with paylater is not only interest. It also uses up next month’s income before you receive it. Before buying, look at the total you will pay and the money left after all instalments."
+        ]
+      },
+      {
+        "heading": "Official sources",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Buy now, pay later guidance: consumerfinance.gov. Free US credit reports: AnnualCreditReport.com."
+          }
+        ],
+        "paragraphs": [
+          "Buy now, pay later guidance: consumerfinance.gov. Free US credit reports: AnnualCreditReport.com."
         ]
       }
     ],
@@ -709,6 +738,18 @@ export const CLAIMS_GUIDES = [
         "paragraphs": [
           "Review after three months. If the balance has not fallen, check whether new purchases are replacing repayments, whether the fixed payment is being made and whether the APR has risen. If you are using the card for food or rent, a repayment target alone will not solve the gap. Revisit your budget, look for support you qualify for and speak with a nonprofit counselor early, while you still have more options."
         ]
+      },
+      {
+        "heading": "Official sources",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Credit card agreements, interest and payment rules: consumerfinance.gov."
+          }
+        ],
+        "paragraphs": [
+          "Credit card agreements, interest and payment rules: consumerfinance.gov."
+        ]
       }
     ],
     "faq": [
@@ -786,9 +827,15 @@ export const CLAIMS_GUIDES = [
               "Is there a prepayment penalty?",
               "What are the points, fees and total cost over the years you expect to stay?"
             ]
+          },
+          {
+            "type": "p",
+            "text": "Request written estimates from at least three lenders. Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages."
           }
         ],
-        "paragraphs": []
+        "paragraphs": [
+          "Request written estimates from at least three lenders. Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages."
+        ]
       },
       {
         "heading": "Do not count on refinancing",
@@ -812,31 +859,6 @@ export const CLAIMS_GUIDES = [
         ],
         "paragraphs": [
           "A fixed rate suits buyers who value a predictable payment and expect to stay for years. An ARM may suit someone who will very likely sell before the reset and can afford the worst case allowed by the caps if plans change."
-        ]
-      },
-      {
-        "heading": "See the payment difference",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "For a $250,000, 30-year loan, principal and interest are about $1,499 a month at 6% and about $1,834 at 8%. Taxes and insurance are extra. An adjustable loan's later payment depends on the remaining balance and its own terms, so ask the lender for the highest possible payment in writing."
-          },
-          {
-            "type": "ol",
-            "items": [
-              "Request loan estimates from at least three lenders on the same day.",
-              "Compare rate, fees, caps and first adjustment date.",
-              "Test the highest payment against your budget."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages."
-          }
-        ],
-        "paragraphs": [
-          "For a $250,000, 30-year loan, principal and interest are about $1,499 a month at 6% and about $1,834 at 8%. Taxes and insurance are extra. An adjustable loan's later payment depends on the remaining balance and its own terms, so ask the lender for the highest possible payment in writing.",
-          "Official source: consumerfinance.gov publishes a handbook on adjustable rate mortgages."
         ]
       },
       {
@@ -880,10 +902,6 @@ export const CLAIMS_GUIDES = [
       {
         "q": "Does a fixed rate mean my total housing payment never changes?",
         "a": "No. Property taxes, insurance and association fees can still rise."
-      },
-      {
-        "q": "Are discount points worth paying?",
-        "a": "Divide their cost by the monthly saving to find the break-even month. Selling or refinancing earlier means you lose part of the benefit."
       }
     ]
   },
@@ -892,7 +910,7 @@ export const CLAIMS_GUIDES = [
     "title": "AI voice scams: a family plan to protect your money",
     "summary": "Cloned voices and convincing messages make urgency more dangerous. Agree on your checks before a call comes.",
     "category": "claims",
-    "minutes": 4,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -935,9 +953,15 @@ export const CLAIMS_GUIDES = [
               "Agree that large or unusual transfers need a second person to check.",
               "Turn on account alerts and multi-factor authentication, preferably an authenticator app or security key."
             ]
+          },
+          {
+            "type": "p",
+            "text": "Example: a caller who sounds like your daughter asks for $900 at once. Say you will call back, hang up and dial the number already saved in your phone."
           }
         ],
-        "paragraphs": []
+        "paragraphs": [
+          "Example: a caller who sounds like your daughter asks for $900 at once. Say you will call back, hang up and dial the number already saved in your phone."
+        ]
       },
       {
         "heading": "If you already sent money",
@@ -958,52 +982,6 @@ export const CLAIMS_GUIDES = [
         "paragraphs": [
           "Speed matters. Call your bank or payment provider through the number on your card or official website and ask them to stop or reverse the transaction. Change exposed passwords. Keep messages, numbers and receipts. In the United States, report to ReportFraud.ftc.gov and IC3.gov; elsewhere, contact your police or consumer agency.",
           "If personal details were exposed, consider a credit freeze. In the United States it is free and must be placed with each of the three major bureaus."
-        ]
-      },
-      {
-        "heading": "A two-minute script",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Suppose a caller sounds like your daughter and asks for $900 at once. Say you will call back, hang up and dial the number already saved in your phone. If she does not answer, try another relative. Do not use a number the caller gives you."
-          },
-          {
-            "type": "p",
-            "text": "If money has gone, contact your bank or payment service immediately, keep messages and receipts, and file a report."
-          },
-          {
-            "type": "p",
-            "text": "Official sources: in the US, report at ReportFraud.ftc.gov or ic3.gov. Elsewhere, contact your police and financial regulator."
-          }
-        ],
-        "paragraphs": [
-          "Suppose a caller sounds like your daughter and asks for $900 at once. Say you will call back, hang up and dial the number already saved in your phone. If she does not answer, try another relative. Do not use a number the caller gives you.",
-          "If money has gone, contact your bank or payment service immediately, keep messages and receipts, and file a report.",
-          "Official sources: in the US, report at ReportFraud.ftc.gov or ic3.gov. Elsewhere, contact your police and financial regulator."
-        ]
-      },
-      {
-        "heading": "Why the trick works",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "These scams create fear, hurry and secrecy, so that you act before you check. A familiar voice lowers your guard further. Treat a demand to keep quiet, or to pay by gift card, cryptocurrency, wire transfer or courier, as a strong warning."
-          }
-        ],
-        "paragraphs": [
-          "These scams create fear, hurry and secrecy, so that you act before you check. A familiar voice lowers your guard further. Treat a demand to keep quiet, or to pay by gift card, cryptocurrency, wire transfer or courier, as a strong warning."
-        ]
-      },
-      {
-        "heading": "Do not rely on your ears",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Caller ID can be faked and a convincing voice proves nothing. Verify through a route you choose yourself. A private family code word helps, but do not post it online or send it in group chats. If someone cannot give it, hang up and call back on a saved number."
-          }
-        ],
-        "paragraphs": [
-          "Caller ID can be faked and a convincing voice proves nothing. Verify through a route you choose yourself. A private family code word helps, but do not post it online or send it in group chats. If someone cannot give it, hang up and call back on a saved number."
         ]
       },
       {
@@ -1031,18 +1009,6 @@ export const CLAIMS_GUIDES = [
         ],
         "paragraphs": [
           "Use a different password for email and banking, turn on multi-factor authentication and never read a one-time code to a caller. Email matters most, because it is often used to reset other passwords."
-        ]
-      },
-      {
-        "heading": "After a loss",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Write down times, numbers, account details and what was said. Ask the bank whether the payment can be stopped or recalled. Recovery is not certain. Be wary of anyone who later promises to get your money back for an upfront fee, as this can be a second scam."
-          }
-        ],
-        "paragraphs": [
-          "Write down times, numbers, account details and what was said. Ask the bank whether the payment can be stopped or recalled. Recovery is not certain. Be wary of anyone who later promises to get your money back for an upfront fee, as this can be a second scam."
         ]
       }
     ],
@@ -1201,7 +1167,7 @@ export const CLAIMS_GUIDES = [
     "title": "Prepay a loan or keep the cash? Put a price on flexibility",
     "summary": "Paying early saves interest, but money sent to a lender may not come back when you need it.",
     "category": "claims",
-    "minutes": 4,
+    "minutes": 3,
     "updated": "2026-12-29",
     "sections": [
       {
@@ -1299,6 +1265,65 @@ export const CLAIMS_GUIDES = [
         ],
         "paragraphs": [
           "Ask the lender for the payoff effect in writing, label the extra payment as principal where possible and check the next statement. Never stop required instalments because you paid extra earlier unless the lender confirms it."
+        ]
+      },
+      {
+        "heading": "The break-even view",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In the example above, prepaying gains $174 in a year without an emergency and loses $540 compared with keeping cash if a $3,000 borrowing need lasts the whole year. If you treat those as the only two outcomes, they balance when the chance of the emergency is about 24%: 174 divided by the sum of 174 and 540. This ignores timing and the value people place on feeling secure, but it shows that a modest risk can outweigh a certain-looking saving."
+          }
+        ],
+        "paragraphs": [
+          "In the example above, prepaying gains $174 in a year without an emergency and loses $540 compared with keeping cash if a $3,000 borrowing need lasts the whole year. If you treat those as the only two outcomes, they balance when the chance of the emergency is about 24%: 174 divided by the sum of 174 and 540. This ignores timing and the value people place on feeling secure, but it shows that a modest risk can outweigh a certain-looking saving."
+        ]
+      },
+      {
+        "heading": "What changes the answer",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Situation",
+              "Leans toward"
+            ],
+            "rows": [
+              [
+                "Stable income and another cash reserve",
+                "Prepaying"
+              ],
+              [
+                "Irregular income or possible job loss",
+                "Keeping cash"
+              ],
+              [
+                "High loan rate and no penalty",
+                "Prepaying"
+              ],
+              [
+                "Expensive backup borrowing",
+                "Keeping cash"
+              ],
+              [
+                "Savings rate after tax close to the loan rate",
+                "Keeping cash"
+              ]
+            ]
+          }
+        ],
+        "paragraphs": []
+      },
+      {
+        "heading": "Behaviour matters too",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Some people spend cash that stays visible. A separate account with a named purpose can help. Others feel uneasy with any debt and will keep prepaying. If so, set a minimum reserve first and do not go below it. A plan you can follow is worth more than one that only looks best on a spreadsheet."
+          }
+        ],
+        "paragraphs": [
+          "Some people spend cash that stays visible. A separate account with a named purpose can help. Others feel uneasy with any debt and will keep prepaying. If so, set a minimum reserve first and do not go below it. A plan you can follow is worth more than one that only looks best on a spreadsheet."
         ]
       }
     ],
